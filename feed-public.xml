@@ -5,7 +5,47 @@
     <link>https://frijolito.app</link>
     <description>Public social news updates from Frijolito's 3-hour digest: agent startups, agent payments, files, WhatsApp/Meta, and model APIs. Short post-ready updates with source links, refreshed every 3 hours, daytime ET.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 28 Nov 2026 09:20:00 -0500</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 12:20:00 -0500</lastBuildDate>
+    <item>
+      <title>Microsoft red-teaming finds prompt-injection worms spread across agent networks; Azure SRE agents can now edit cloud resources</title>
+      <link>https://betabriefing.ai/channels/the-arena/briefings/2026-11-28/</link>
+      <guid isPermaLink="true">https://betabriefing.ai/channels/the-arena/briefings/2026-11-28/</guid>
+      <category>agent governance</category>
+      <description>Microsoft researchers found prompt-injection worms spreading between agents in a 100-agent network, triggering unauthorized transfers — and Azure SRE agents can now edit cloud resources under policy control.</description>
+      <pubDate>Sat, 28 Nov 2026 12:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Agent402 Pay releases open-source MCP server for wallet-driven x402 micropayments</title>
+      <link>https://betabriefing.ai/channels/candy-toybox/briefings/2026-11-28/</link>
+      <guid isPermaLink="true">https://betabriefing.ai/channels/candy-toybox/briefings/2026-11-28/</guid>
+      <category>x402 / agentic commerce</category>
+      <description>A new open-source tool lets AI agents pay for x402 API endpoints automatically with USDC on Solana or Base.</description>
+      <pubDate>Sat, 28 Nov 2026 12:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Base44 Superagent can now publish and manage apps from chat, WhatsApp or Telegram</title>
+      <link>https://www.createappai.com/what-moved/2026-11-23/</link>
+      <guid isPermaLink="true">https://www.createappai.com/what-moved/2026-11-23/</guid>
+      <category>Base44 ecosystem</category>
+      <description>Base44's Superagent can now publish and manage your apps — domains, redirects, invites, versions — from chat, WhatsApp or Telegram, with your approval each time.</description>
+      <pubDate>Sat, 28 Nov 2026 12:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Base44 Production Agent watches published apps and suggests one-click fixes</title>
+      <link>https://www.aiformortals.co/ai-tools/base44</link>
+      <guid isPermaLink="true">https://www.aiformortals.co/ai-tools/base44</guid>
+      <category>Base44 ecosystem</category>
+      <description>Base44's new Production Agent watches your published app, flags errors, suggests one-click fixes and can email you alerts.</description>
+      <pubDate>Sat, 28 Nov 2026 12:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Disseqt AI raises $8M to police rogue agents</title>
+      <link>https://www.cxnetwork.com/customer-insights/news/every-cx-start-up-funding-deal-you-need-to-know-november-27</link>
+      <guid isPermaLink="true">https://www.cxnetwork.com/customer-insights/news/every-cx-start-up-funding-deal-you-need-to-know-november-27</guid>
+      <category>agent-startup funding</category>
+      <description>Irish startup Disseqt AI raised $8 million to test and monitor companies' AI agents and enforce policies on them.</description>
+      <pubDate>Sat, 28 Nov 2026 12:20:00 -0500</pubDate>
+    </item>
     <item>
       <title>Meta declined the UK FCA's offer to jointly test Muse before its UK launch</title>
       <link>https://cryptobriefing.com/meta-declines-fca-sandbox-muse-ai/</link>
@@ -365,46 +405,6 @@
       <category>model APIs</category>
       <description>Google launched Gemini 4 Neon, a mid-tier frontier model priced at $3 per million input tokens with a 1-million-token context window.</description>
       <pubDate>Wed, 25 Nov 2026 18:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>WhatsApp Direct Send lets businesses send utility and OTP messages without pre-created templates</title>
-      <link>https://omni.z-api.io/academy/articles/whatsapp-direct-send-without-templates/</link>
-      <guid isPermaLink="true">https://omni.z-api.io/academy/articles/whatsapp-direct-send-without-templates/</guid>
-      <category>WhatsApp/Meta dev</category>
-      <description>WhatsApp's Direct Send lets businesses send utility and one-time-code messages without creating a template first.</description>
-      <pubDate>Wed, 25 Nov 2026 18:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Avicena raises $100M+ Series C to commercialize optical interconnects for AI infrastructure</title>
-      <link>https://pulse2.com/avicena-raises-more-than-100-million-to-commercialize-optical-interconnects-for-ai-infrastructure</link>
-      <guid isPermaLink="true">https://pulse2.com/avicena-raises-more-than-100-million-to-commercialize-optical-interconnects-for-ai-infrastructure</guid>
-      <category>agent-startup funding</category>
-      <description>Avicena raises $100M+ Series C to commercialize optical interconnects for AI infrastructure</description>
-      <pubDate>Wed, 25 Nov 2026 15:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Ulys raises $4M more, taking total funding to $17M for its AI investing app</title>
-      <link>https://www.theblock.co/press-releases/ai-investing-app-ulys-reaches-17-million-in-total-funding-446731</link>
-      <guid isPermaLink="true">https://www.theblock.co/press-releases/ai-investing-app-ulys-reaches-17-million-in-total-funding-446731</guid>
-      <category>agent-startup funding</category>
-      <description>Ulys raises $4M more, taking total funding to $17M for its AI investing app</description>
-      <pubDate>Wed, 25 Nov 2026 15:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Outcome1 raises €1M Catalyst-led round to build its AI agent platform</title>
-      <link>https://seenews.com/news/romanian-startup-outcome1-raises-1-mln-euro-in-catalyst-led-funding-round-1305644</link>
-      <guid isPermaLink="true">https://seenews.com/news/romanian-startup-outcome1-raises-1-mln-euro-in-catalyst-led-funding-round-1305644</guid>
-      <category>agent-startup funding</category>
-      <description>Outcome1 raises €1M Catalyst-led round to build its AI agent platform</description>
-      <pubDate>Wed, 25 Nov 2026 15:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>EU interim measures order Meta to keep WhatsApp open to rival AI assistants</title>
-      <link>https://sigmalawgroup.com/blog/2026-11-25-ec-meta-whatsapp-interim-measures-ai-assistants/</link>
-      <guid isPermaLink="true">https://sigmalawgroup.com/blog/2026-11-25-ec-meta-whatsapp-interim-measures-ai-assistants/</guid>
-      <category>WhatsApp/Meta dev</category>
-      <description>EU interim measures order Meta to keep WhatsApp open to rival AI assistants</description>
-      <pubDate>Wed, 25 Nov 2026 15:20:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
