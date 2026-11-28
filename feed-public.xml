@@ -5,7 +5,23 @@
     <link>https://frijolito.app</link>
     <description>Public social news updates from Frijolito's 3-hour digest: agent startups, agent payments, files, WhatsApp/Meta, and model APIs. Short post-ready updates with source links, refreshed every 3 hours, daytime ET.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 28 Nov 2026 12:20:00 -0500</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 15:20:00 -0500</lastBuildDate>
+    <item>
+      <title>OpenAI countersues Apple over AI-device trade secrets</title>
+      <link>https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/</guid>
+      <category>model APIs / agent ecosystem</category>
+      <description>OpenAI has countersued Apple, accusing it of stealing trade secrets and pressuring suppliers as the two companies race to build AI-powered devices.</description>
+      <pubDate>Sat, 28 Nov 2026 15:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>ProCogia picked for Canada's $1B AI Compute Access Fund</title>
+      <link>https://www.advertisingindustryreview.com/article/959473547-procogia-recognized-amongst-the-top-ai-innovators-in-canada-s-landmark-1-billion-initiative</link>
+      <guid isPermaLink="true">https://www.advertisingindustryreview.com/article/959473547-procogia-recognized-amongst-the-top-ai-innovators-in-canada-s-landmark-1-billion-initiative</guid>
+      <category>agent-startup funding</category>
+      <description>Canadian agentic-AI studio ProCogia is among 45 companies sharing funding from Canada's $1 billion AI Compute Access Fund.</description>
+      <pubDate>Sat, 28 Nov 2026 15:20:00 -0500</pubDate>
+    </item>
     <item>
       <title>Microsoft red-teaming finds prompt-injection worms spread across agent networks; Azure SRE agents can now edit cloud resources</title>
       <link>https://betabriefing.ai/channels/the-arena/briefings/2026-11-28/</link>
@@ -388,22 +404,6 @@
       <guid isPermaLink="true">https://www.wamda.com/en/2026/11/saudi-ai-startup-009-raises-1-4-million-pre-seed-led-outliers-venture-capital</guid>
       <category>agent-startup funding</category>
       <description>Riyadh AI startup 009 raised $1.4 million to build AI agents that automate administrative work for government agencies and industrial companies.</description>
-      <pubDate>Wed, 25 Nov 2026 18:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Anthropic ships Skills over MCP in public beta; MCP Tasks and Elicitation reach general availability</title>
-      <link>https://cryptobriefing.com/anthropic-skills-over-mcp-claude-beta/</link>
-      <guid isPermaLink="true">https://cryptobriefing.com/anthropic-skills-over-mcp-claude-beta/</guid>
-      <category>model APIs / agent frameworks</category>
-      <description>Anthropic's MCP now lets servers ship skills alongside tools, run long jobs in the background, and pause to ask a human before risky actions.</description>
-      <pubDate>Wed, 25 Nov 2026 18:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Google launches Gemini 4 Neon, a $3/$15 mid-tier frontier model</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/</link>
-      <guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/</guid>
-      <category>model APIs</category>
-      <description>Google launched Gemini 4 Neon, a mid-tier frontier model priced at $3 per million input tokens with a 1-million-token context window.</description>
       <pubDate>Wed, 25 Nov 2026 18:20:00 -0500</pubDate>
     </item>
   </channel>
