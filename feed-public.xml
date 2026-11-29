@@ -5,13 +5,37 @@
     <link>https://frijolito.app</link>
     <description>Public social news updates from Frijolito's 3-hour digest: agent startups, agent payments, files, WhatsApp/Meta, and model APIs. Short post-ready updates with source links, refreshed every 3 hours, daytime ET.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 12:20:00 -0500</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 15:20:00 -0500</lastBuildDate>
+    <item>
+      <title>Kenya's data regulator says AI agents need human approval before paying</title>
+      <link>https://ppc.land/kenyas-privacy-regulator-says-ai-agents-need-human-approval-before-paying/</link>
+      <guid isPermaLink="true">https://ppc.land/kenyas-privacy-regulator-says-ai-agents-need-human-approval-before-paying/</guid>
+      <category>agent governance</category>
+      <description>Kenya's data regulator says AI agents should not pay, move money, or suspend accounts without a documented human approval first — the first rule of its kind for agent payments.</description>
+      <pubDate>Sun, 29 Nov 2026 15:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Axios: OpenAI and Anthropic staff say unreleased models may outgrow current safety controls</title>
+      <link>https://www.agentbeam.com/blog/openai-anthropic-unreleased-frontier-models-safety-axios-november-2026</link>
+      <guid isPermaLink="true">https://www.agentbeam.com/blog/openai-anthropic-unreleased-frontier-models-safety-axios-november-2026</guid>
+      <category>model APIs</category>
+      <description>More than two dozen OpenAI and Anthropic employees told Axios that unreleased frontier models may have outgrown current safety and monitoring methods, with debate inside both labs over slowing releases.</description>
+      <pubDate>Sun, 29 Nov 2026 15:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>GPT-6.2 designed protein minibinders with a 10.9% wet-lab hit rate, OpenAI reports</title>
+      <link>https://businessanalyticsreview.com/archive/freemium-nvidias-se-asia-halt-meets</link>
+      <guid isPermaLink="true">https://businessanalyticsreview.com/archive/freemium-nvidias-se-asia-halt-meets</guid>
+      <category>model APIs</category>
+      <description>OpenAI says its GPT-6.2 model designed small target-binding proteins that hit a 10.9% success rate in wet-lab tests with research partner Onava.</description>
+      <pubDate>Sun, 29 Nov 2026 15:20:00 -0500</pubDate>
+    </item>
     <item>
       <title>Sber releases GigaChat 4, a 708B open-weight model with a 1M-token context under MIT</title>
       <link>https://www.techtimes.com/articles/331654/20261127/sber-releases-gigachat-4-1m-token-window-lists-35-coding-test-where-deepseek-gets-74.htm</link>
       <guid isPermaLink="true">https://www.techtimes.com/articles/331654/20261127/sber-releases-gigachat-4-1m-token-window-lists-35-coding-test-where-deepseek-gets-74.htm</guid>
       <category>model APIs</category>
-      <description>Sber released GigaChat 4, a 708-billion-parameter open-weight model with a one-million-token context window under the MIT license — though its own coding benchmarks trail DeepSeek, and compliance checks apply before downloading.</description>
+      <description>Sber releases GigaChat 4, a 708B open-weight model with a 1M-token context under MIT</description>
       <pubDate>Sun, 29 Nov 2026 12:20:00 -0500</pubDate>
     </item>
     <item>
@@ -19,7 +43,7 @@
       <link>https://developers.cloudflare.com/changelog/post/2026-11-25-search-for-agents/</link>
       <guid isPermaLink="true">https://developers.cloudflare.com/changelog/post/2026-11-25-search-for-agents/</guid>
       <category>agent infrastructure</category>
-      <description>Cloudflare launched Search for Agents — one toggle gives any site a search endpoint for AI agents at /.well-known/search, on every plan including Free, with usage billing starting December 1.</description>
+      <description>Cloudflare launches Search for Agents: one toggle makes any site searchable by AI agents</description>
       <pubDate>Sun, 29 Nov 2026 12:20:00 -0500</pubDate>
     </item>
     <item>
@@ -27,7 +51,7 @@
       <link>https://medium.com/@btibor91/the-week-in-openai-and-anthropic-news-vp-vnp-shirudo-claude-ship-openworks-week-48-2026-5bcd7fedf390</link>
       <guid isPermaLink="true">https://medium.com/@btibor91/the-week-in-openai-and-anthropic-news-vp-vnp-shirudo-claude-ship-openworks-week-48-2026-5bcd7fedf390</guid>
       <category>agent ecosystem</category>
-      <description>OpenAI launched OpenWorks, funding local AI experts to help US small businesses adopt AI at no cost to the owners.</description>
+      <description>OpenAI launches OpenWorks to fund local AI experts for US small businesses</description>
       <pubDate>Sun, 29 Nov 2026 12:20:00 -0500</pubDate>
     </item>
     <item>
@@ -35,7 +59,7 @@
       <link>https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/</link>
       <guid isPermaLink="true">https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/</guid>
       <category>WhatsApp/Meta dev</category>
-      <description>Meta's Muse personal AI agent is now live in the UK for adults, on iOS, Android, WhatsApp and the web, with 14 UK retail and travel partners including M&amp;S, ASOS and easyJet.</description>
+      <description>Meta's Muse personal AI agent launches in the UK with 14 local retail and travel partners</description>
       <pubDate>Sun, 29 Nov 2026 09:20:00 -0500</pubDate>
     </item>
     <item>
@@ -43,7 +67,7 @@
       <link>https://www.helpnetsecurity.com/2026/11/24/elastic-security-9-6-features/</link>
       <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/24/elastic-security-9-6-features/</guid>
       <category>agent governance</category>
-      <description>Elastic's new AlertZero puts AI agents to work on security alerts — triaging, hunting threats and tuning detection rules, with humans approving the calls.</description>
+      <description>Elastic launches AlertZero, an agentic SOC layer for Elastic Security 9.6</description>
       <pubDate>Sun, 29 Nov 2026 09:20:00 -0500</pubDate>
     </item>
     <item>
@@ -381,30 +405,6 @@
       <category>model APIs</category>
       <description>OpenAI says GPT-6.2 designed proteins that bound all five lab targets tested, with 35 of 322 candidates showing binding in partner lab tests.</description>
       <pubDate>Thu, 26 Nov 2026 12:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>SplitSecure launches StepAuth and MCP gateway for agents, raises $4.7M</title>
-      <link>https://www.agentbeam.com/blog/splitsecure-secret-splitting-stepauth-mcp-coding-agents-november-2026</link>
-      <guid isPermaLink="true">https://www.agentbeam.com/blog/splitsecure-secret-splitting-stepauth-mcp-coding-agents-november-2026</guid>
-      <category>agent-startup funding</category>
-      <description>SplitSecure launched StepAuth and an MCP gateway that stop AI agents approving their own high-risk actions, and raised $4.7 million.</description>
-      <pubDate>Thu, 26 Nov 2026 12:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Linq raises $90M led by Andreessen Horowitz to build the infrastructure platform for AI agents</title>
-      <link>https://theaiinsider.tech/2026/11/26/linq-raises-90m-in-new-funding-led-by-andreessen-horowitz-to-build-the-infrastructure-platform-for-ai-agents/</link>
-      <guid isPermaLink="true">https://theaiinsider.tech/2026/11/26/linq-raises-90m-in-new-funding-led-by-andreessen-horowitz-to-build-the-infrastructure-platform-for-ai-agents/</guid>
-      <category>agent-startup funding</category>
-      <description>Linq raised $90 million led by Andreessen Horowitz to build infrastructure for AI agents, with Ben Horowitz joining its board.</description>
-      <pubDate>Thu, 26 Nov 2026 09:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>XEBO.ai raises $10.5M Series A to expand agentic AI and experience analytics</title>
-      <link>https://www.thesaasnews.com/news/xebo-ai-raises-10-5m-series-a/</link>
-      <guid isPermaLink="true">https://www.thesaasnews.com/news/xebo-ai-raises-10-5m-series-a/</guid>
-      <category>agent-startup funding</category>
-      <description>XEBO.ai raised $10.5 million in a Series A led by Emirates Growth Fund to expand its AI-native experience platform and agentic AI features.</description>
-      <pubDate>Thu, 26 Nov 2026 09:20:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
