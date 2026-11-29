@@ -5,7 +5,47 @@
     <link>https://frijolito.app</link>
     <description>Public social news updates from Frijolito's 3-hour digest: agent startups, agent payments, files, WhatsApp/Meta, and model APIs. Short post-ready updates with source links, refreshed every 3 hours, daytime ET.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 28 Nov 2026 21:20:00 -0500</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 12:20:00 -0500</lastBuildDate>
+    <item>
+      <title>Sber releases GigaChat 4, a 708B open-weight model with a 1M-token context under MIT</title>
+      <link>https://www.techtimes.com/articles/331654/20261127/sber-releases-gigachat-4-1m-token-window-lists-35-coding-test-where-deepseek-gets-74.htm</link>
+      <guid isPermaLink="true">https://www.techtimes.com/articles/331654/20261127/sber-releases-gigachat-4-1m-token-window-lists-35-coding-test-where-deepseek-gets-74.htm</guid>
+      <category>model APIs</category>
+      <description>Sber released GigaChat 4, a 708-billion-parameter open-weight model with a one-million-token context window under the MIT license — though its own coding benchmarks trail DeepSeek, and compliance checks apply before downloading.</description>
+      <pubDate>Sun, 29 Nov 2026 12:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Cloudflare launches Search for Agents: one toggle makes any site searchable by AI agents</title>
+      <link>https://developers.cloudflare.com/changelog/post/2026-11-25-search-for-agents/</link>
+      <guid isPermaLink="true">https://developers.cloudflare.com/changelog/post/2026-11-25-search-for-agents/</guid>
+      <category>agent infrastructure</category>
+      <description>Cloudflare launched Search for Agents — one toggle gives any site a search endpoint for AI agents at /.well-known/search, on every plan including Free, with usage billing starting December 1.</description>
+      <pubDate>Sun, 29 Nov 2026 12:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>OpenAI launches OpenWorks to fund local AI experts for US small businesses</title>
+      <link>https://medium.com/@btibor91/the-week-in-openai-and-anthropic-news-vp-vnp-shirudo-claude-ship-openworks-week-48-2026-5bcd7fedf390</link>
+      <guid isPermaLink="true">https://medium.com/@btibor91/the-week-in-openai-and-anthropic-news-vp-vnp-shirudo-claude-ship-openworks-week-48-2026-5bcd7fedf390</guid>
+      <category>agent ecosystem</category>
+      <description>OpenAI launched OpenWorks, funding local AI experts to help US small businesses adopt AI at no cost to the owners.</description>
+      <pubDate>Sun, 29 Nov 2026 12:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Meta's Muse personal AI agent launches in the UK with 14 local retail and travel partners</title>
+      <link>https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/</link>
+      <guid isPermaLink="true">https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/</guid>
+      <category>WhatsApp/Meta dev</category>
+      <description>Meta's Muse personal AI agent is now live in the UK for adults, on iOS, Android, WhatsApp and the web, with 14 UK retail and travel partners including M&amp;S, ASOS and easyJet.</description>
+      <pubDate>Sun, 29 Nov 2026 09:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Elastic launches AlertZero, an agentic SOC layer for Elastic Security 9.6</title>
+      <link>https://www.helpnetsecurity.com/2026/11/24/elastic-security-9-6-features/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/24/elastic-security-9-6-features/</guid>
+      <category>agent governance</category>
+      <description>Elastic's new AlertZero puts AI agents to work on security alerts — triaging, hunting threats and tuning detection rules, with humans approving the calls.</description>
+      <pubDate>Sun, 29 Nov 2026 09:20:00 -0500</pubDate>
+    </item>
     <item>
       <title>Dante Security raises $10M seed to give enterprise AI agents human owners</title>
       <link>https://www.calcalistech.com/ctechnews/article/h18nob7kml</link>
@@ -365,46 +405,6 @@
       <category>agent-startup funding</category>
       <description>XEBO.ai raised $10.5 million in a Series A led by Emirates Growth Fund to expand its AI-native experience platform and agentic AI features.</description>
       <pubDate>Thu, 26 Nov 2026 09:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Anthropic moved its Messages API from Python to Rust, with Claude writing the new code</title>
-      <link>https://www.infoworld.com/article/4253460/anthropic-says-it-moved-its-claude-api-from-python-to-rust-with-no-downtime.html</link>
-      <guid isPermaLink="true">https://www.infoworld.com/article/4253460/anthropic-says-it-moved-its-claude-api-from-python-to-rust-with-no-downtime.html</guid>
-      <category>model APIs</category>
-      <description>Anthropic moved its Messages API from Python to Rust with Claude writing the new code, cutting CPU use per request by about 70%.</description>
-      <pubDate>Thu, 26 Nov 2026 09:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>OpenAI fixes GPT-6.2 billing bug — ChatGPT users hit limits up to 40% faster</title>
-      <link>https://www.notebookcheck.net/ChatGPT-users-hit-limits-up-to-40-sooner-after-OpenAI-billing-fix.1460643.0.html</link>
-      <guid isPermaLink="true">https://www.notebookcheck.net/ChatGPT-users-hit-limits-up-to-40-sooner-after-OpenAI-billing-fix.1460643.0.html</guid>
-      <category>model APIs</category>
-      <description>OpenAI fixed a billing error that had undercounted GPT-6.2 usage, so ChatGPT users now reach their limits up to 40% faster on Astra.</description>
-      <pubDate>Thu, 26 Nov 2026 09:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Perplexity launches Time Machine — search the web as it was on a past date</title>
-      <link>https://www.perplexity.ai/hub/blog/freeze-the-web-with-perplexity-time-machine</link>
-      <guid isPermaLink="true">https://www.perplexity.ai/hub/blog/freeze-the-web-with-perplexity-time-machine</guid>
-      <category>agent frameworks</category>
-      <description>Perplexity launched Time Machine, letting developers search the web as it was on a past date, up to a year back.</description>
-      <pubDate>Thu, 26 Nov 2026 09:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>ElevenLabs in early talks for 2027 funding round at $33B target valuation, ARR at $700M</title>
-      <link>https://www.pymnts.com/news/investment-tracker/2026/elevenlabs-targets-33-billion-valuation-in-early-2027-funding-round/</link>
-      <guid isPermaLink="true">https://www.pymnts.com/news/investment-tracker/2026/elevenlabs-targets-33-billion-valuation-in-early-2027-funding-round/</guid>
-      <category>agent-startup funding</category>
-      <description>ElevenLabs in early talks for 2027 funding round at $33B target valuation, ARR at $700M</description>
-      <pubDate>Wed, 25 Nov 2026 21:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>UK NCSC warns of marked rise in AI-assisted cyberattacks from agentic offensive frameworks</title>
-      <link>https://www.infosecurity-magazine.com/news/ncsc-tips-tackle-agentic-threat/</link>
-      <guid isPermaLink="true">https://www.infosecurity-magazine.com/news/ncsc-tips-tackle-agentic-threat/</guid>
-      <category>agent governance</category>
-      <description>UK NCSC warns of marked rise in AI-assisted cyberattacks from agentic offensive frameworks</description>
-      <pubDate>Wed, 25 Nov 2026 21:20:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
