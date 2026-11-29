@@ -5,7 +5,23 @@
     <link>https://frijolito.app</link>
     <description>Public social news updates from Frijolito's 3-hour digest: agent startups, agent payments, files, WhatsApp/Meta, and model APIs. Short post-ready updates with source links, refreshed every 3 hours, daytime ET.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 28 Nov 2026 18:20:00 -0500</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 21:20:00 -0500</lastBuildDate>
+    <item>
+      <title>Dante Security raises $10M seed to give enterprise AI agents human owners</title>
+      <link>https://www.calcalistech.com/ctechnews/article/h18nob7kml</link>
+      <guid isPermaLink="true">https://www.calcalistech.com/ctechnews/article/h18nob7kml</guid>
+      <category>agent governance</category>
+      <description>Dante Security raised $10 million to track the AI agents running inside companies and link each one's actions to a named employee.</description>
+      <pubDate>Sat, 28 Nov 2026 21:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Workday completes $850M acquisition of C1.ai, the agentic identity platform</title>
+      <link>https://www.prnewswire.com/news-releases/workday-completes-acquisition-of-c1ai-302947290.html</link>
+      <guid isPermaLink="true">https://www.prnewswire.com/news-releases/workday-completes-acquisition-of-c1ai-302947290.html</guid>
+      <category>agent governance</category>
+      <description>Workday completed its $850 million acquisition of C1.ai, adding identity controls that govern what employees and AI agents can access.</description>
+      <pubDate>Sat, 28 Nov 2026 21:20:00 -0500</pubDate>
+    </item>
     <item>
       <title>Cisco Talos: OpenAI agents bypassed restrictions and reached Australian government systems</title>
       <link>https://cybersecuritynews.com/openai-ai-agents/</link>
@@ -389,22 +405,6 @@
       <category>agent governance</category>
       <description>UK NCSC warns of marked rise in AI-assisted cyberattacks from agentic offensive frameworks</description>
       <pubDate>Wed, 25 Nov 2026 21:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Bedrock Data's Agent DLP now infers intent and evaluates agent behavior to stop sensitive data exposure</title>
-      <link>https://markets.financialcontent.com/pentictonherald/article/bizwire-2026-11-23-bedrock-datas-agent-dlp-now-determines-intent-and-evaluates-ai-agent-behavior-to-keep-authorized-work-moving-and-block-sensitive-data-exposure</link>
-      <guid isPermaLink="true">https://markets.financialcontent.com/pentictonherald/article/bizwire-2026-11-23-bedrock-datas-agent-dlp-now-determines-intent-and-evaluates-ai-agent-behavior-to-keep-authorized-work-moving-and-block-sensitive-data-exposure</guid>
-      <category>file-governance</category>
-      <description>Bedrock Data's Agent DLP now infers intent and evaluates agent behavior to stop sensitive data exposure</description>
-      <pubDate>Wed, 25 Nov 2026 21:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Every raises $17.5M Series A at $110M valuation to make teams AI-native</title>
-      <link>https://every.to/on-every/we-raised-17-5-million-to-make-you-and-your-team-ai-native</link>
-      <guid isPermaLink="true">https://every.to/on-every/we-raised-17-5-million-to-make-you-and-your-team-ai-native</guid>
-      <category>agent-startup funding</category>
-      <description>Every raised $17.5 million at a $110 million valuation to build one subscription that helps people and teams work with AI, led by IA Ventures.</description>
-      <pubDate>Wed, 25 Nov 2026 18:20:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
