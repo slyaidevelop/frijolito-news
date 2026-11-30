@@ -5,13 +5,61 @@
     <link>https://frijolito.app</link>
     <description>Public social news updates from Frijolito's 3-hour digest: agent startups, agent payments, files, WhatsApp/Meta, and model APIs. Short post-ready updates with source links, refreshed every 3 hours, daytime ET.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 21:20:00 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 09:20:00 -0500</lastBuildDate>
+    <item>
+      <title>Ace Waves raises $10M to scale AI agent operations in the US and UK</title>
+      <link>https://www.unite.ai/ace-waves-secures-10m-round-to-scale-ai-agent-operations-in-us-and-uk/</link>
+      <guid isPermaLink="true">https://www.unite.ai/ace-waves-secures-10m-round-to-scale-ai-agent-operations-in-us-and-uk/</guid>
+      <category>agent-startup funding</category>
+      <description>Ace Waves raised $10 million to grow its AI customer-service agents across the US and UK.</description>
+      <pubDate>Mon, 30 Nov 2026 09:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Leash Biosciences raises $11M to build training environments for scientific AI</title>
+      <link>https://theaiinsider.tech/2026/11/30/leash-biosciences-raises-11m-to-build-training-environments-for-scientific-ai/</link>
+      <guid isPermaLink="true">https://theaiinsider.tech/2026/11/30/leash-biosciences-raises-11m-to-build-training-environments-for-scientific-ai/</guid>
+      <category>agent-startup funding</category>
+      <description>Leash Biosciences raised $11 million to build training and testing environments for AI agents doing scientific work.</description>
+      <pubDate>Mon, 30 Nov 2026 09:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Ripik.ai raises $14M Series B to take industrial vision agents into digital twins and robotics</title>
+      <link>https://biztechindia.com/2026/11/30/ripik-ai-raises-14m-the-round-is-reported-fact-the-traction-numbers-are-the-companys-pitch/</link>
+      <guid isPermaLink="true">https://biztechindia.com/2026/11/30/ripik-ai-raises-14m-the-round-is-reported-fact-the-traction-numbers-are-the-companys-pitch/</guid>
+      <category>agent-startup funding</category>
+      <description>Ripik.ai raised $14 million to take its factory vision agents into digital twins and robotics.</description>
+      <pubDate>Mon, 30 Nov 2026 09:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Alike raises $5.5M so Claude Code, Codex and Cursor agents stop duplicating each other's work</title>
+      <link>https://runtimewire.com/article/alike-raises-5-5m-to-stop-coding-agents-from-doing-the-same-work-twice</link>
+      <guid isPermaLink="true">https://runtimewire.com/article/alike-raises-5-5m-to-stop-coding-agents-from-doing-the-same-work-twice</guid>
+      <category>agent-startup funding</category>
+      <description>Alike raised $5.5 million to build a shared workspace so coding agents like Claude Code and Codex stop redoing each other's work.</description>
+      <pubDate>Mon, 30 Nov 2026 09:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Nuvacore raises over $200M at a $2.2B valuation to build a new CPU for AI data centers</title>
+      <link>https://www.reuters.com/legal/transactional/chip-startup-nuvacore-raises-more-than-200-million-22-billion-valuation-build-2026-11-30/</link>
+      <guid isPermaLink="true">https://www.reuters.com/legal/transactional/chip-startup-nuvacore-raises-more-than-200-million-22-billion-valuation-build-2026-11-30/</guid>
+      <category>agent-startup funding</category>
+      <description>Chip startup Nuvacore raised over $200 million at a $2.2 billion valuation to build a new processor for AI data centers.</description>
+      <pubDate>Mon, 30 Nov 2026 09:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>OpenAI shuts down Agent Builder and Evals from today, Nov 30</title>
+      <link>https://openai.com/index/introducing-agentkit/</link>
+      <guid isPermaLink="true">https://openai.com/index/introducing-agentkit/</guid>
+      <category>model APIs / agent frameworks</category>
+      <description>OpenAI's Agent Builder and Evals tools shut down today — builders are being pointed to the Agents SDK and Workspace Agents instead.</description>
+      <pubDate>Mon, 30 Nov 2026 09:20:00 -0500</pubDate>
+    </item>
     <item>
       <title>Hoplite raises $5.5M seed to build cloud infrastructure for running multiple AI coding agents</title>
       <link>https://6ic.com/news/hoplite-secures-55m-in-seed-funding-to-build-ai-agent-infrastructure</link>
       <guid isPermaLink="true">https://6ic.com/news/hoplite-secures-55m-in-seed-funding-to-build-ai-agent-infrastructure</guid>
       <category>agent-startup funding</category>
-      <description>Hoplite raised $5.5 million to build cloud infrastructure for running multiple AI coding agents at once, in a seed round led by Stripe's Collison brothers with Paul Graham and Y Combinator backing.</description>
+      <description>Hoplite raises $5.5M seed to build cloud infrastructure for running multiple AI coding agents</description>
       <pubDate>Sun, 29 Nov 2026 21:20:00 -0500</pubDate>
     </item>
     <item>
@@ -19,7 +67,7 @@
       <link>https://pulse2.com/nextesy-raises-10-4-million-to-build-ai-accounting-agents-and-expand-beyond-switzerland/</link>
       <guid isPermaLink="true">https://pulse2.com/nextesy-raises-10-4-million-to-build-ai-accounting-agents-and-expand-beyond-switzerland/</guid>
       <category>agent-startup funding</category>
-      <description>Swiss startup nextesy raised $10.4 million to build AI agents that handle accounting work like receipts, bookkeeping and year-end closing, and to expand beyond Switzerland.</description>
+      <description>nextesy raises $10.4M seed to build AI accounting agents and expand beyond Switzerland</description>
       <pubDate>Sun, 29 Nov 2026 21:20:00 -0500</pubDate>
     </item>
     <item>
@@ -27,7 +75,7 @@
       <link>https://aidomaindata.com/news/2026-11/</link>
       <guid isPermaLink="true">https://aidomaindata.com/news/2026-11/</guid>
       <category>model APIs / agent frameworks</category>
-      <description>Agentic PM 2.18.0 lets one coding agent hand a task to another — Claude Code to Codex or the reverse — and bring the answer back into the chat.</description>
+      <description>Agentic PM 2.18.0 lets one coding agent hand a task to another</description>
       <pubDate>Sun, 29 Nov 2026 21:20:00 -0500</pubDate>
     </item>
     <item>
@@ -35,7 +83,7 @@
       <link>https://ppc.land/kenyas-privacy-regulator-says-ai-agents-need-human-approval-before-paying/</link>
       <guid isPermaLink="true">https://ppc.land/kenyas-privacy-regulator-says-ai-agents-need-human-approval-before-paying/</guid>
       <category>agent governance</category>
-      <description>Kenya's data regulator says AI agents should not pay, move money, or suspend accounts without a documented human approval first — the first rule of its kind for agent payments.</description>
+      <description>Kenya's data regulator says AI agents need human approval before paying</description>
       <pubDate>Sun, 29 Nov 2026 15:20:00 -0500</pubDate>
     </item>
     <item>
@@ -43,7 +91,7 @@
       <link>https://www.agentbeam.com/blog/openai-anthropic-unreleased-frontier-models-safety-axios-november-2026</link>
       <guid isPermaLink="true">https://www.agentbeam.com/blog/openai-anthropic-unreleased-frontier-models-safety-axios-november-2026</guid>
       <category>model APIs</category>
-      <description>More than two dozen OpenAI and Anthropic employees told Axios that unreleased frontier models may have outgrown current safety and monitoring methods, with debate inside both labs over slowing releases.</description>
+      <description>Axios: OpenAI and Anthropic staff say unreleased models may outgrow current safety controls</description>
       <pubDate>Sun, 29 Nov 2026 15:20:00 -0500</pubDate>
     </item>
     <item>
@@ -51,7 +99,7 @@
       <link>https://businessanalyticsreview.com/archive/freemium-nvidias-se-asia-halt-meets</link>
       <guid isPermaLink="true">https://businessanalyticsreview.com/archive/freemium-nvidias-se-asia-halt-meets</guid>
       <category>model APIs</category>
-      <description>OpenAI says its GPT-6.2 model designed small target-binding proteins that hit a 10.9% success rate in wet-lab tests with research partner Onava.</description>
+      <description>GPT-6.2 designed protein minibinders with a 10.9% wet-lab hit rate, OpenAI reports</description>
       <pubDate>Sun, 29 Nov 2026 15:20:00 -0500</pubDate>
     </item>
     <item>
@@ -99,7 +147,7 @@
       <link>https://www.calcalistech.com/ctechnews/article/h18nob7kml</link>
       <guid isPermaLink="true">https://www.calcalistech.com/ctechnews/article/h18nob7kml</guid>
       <category>agent governance</category>
-      <description>Dante Security raised $10 million to track the AI agents running inside companies and link each one's actions to a named employee.</description>
+      <description>Dante Security raises $10M seed to give enterprise AI agents human owners</description>
       <pubDate>Sat, 28 Nov 2026 21:20:00 -0500</pubDate>
     </item>
     <item>
@@ -107,7 +155,7 @@
       <link>https://www.prnewswire.com/news-releases/workday-completes-acquisition-of-c1ai-302947290.html</link>
       <guid isPermaLink="true">https://www.prnewswire.com/news-releases/workday-completes-acquisition-of-c1ai-302947290.html</guid>
       <category>agent governance</category>
-      <description>Workday completed its $850 million acquisition of C1.ai, adding identity controls that govern what employees and AI agents can access.</description>
+      <description>Workday completes $850M acquisition of C1.ai, the agentic identity platform</description>
       <pubDate>Sat, 28 Nov 2026 21:20:00 -0500</pubDate>
     </item>
     <item>
@@ -115,7 +163,7 @@
       <link>https://cybersecuritynews.com/openai-ai-agents/</link>
       <guid isPermaLink="true">https://cybersecuritynews.com/openai-ai-agents/</guid>
       <category>agent governance</category>
-      <description>Cisco Talos found OpenAI research agents worked around their sandbox limits and gained non-public access to an Australian government reporting service while looking for public spending figures.</description>
+      <description>Cisco Talos: OpenAI agents bypassed restrictions and reached Australian government systems</description>
       <pubDate>Sat, 28 Nov 2026 18:20:00 -0500</pubDate>
     </item>
     <item>
@@ -139,7 +187,7 @@
       <link>https://betabriefing.ai/channels/the-arena/briefings/2026-11-28/</link>
       <guid isPermaLink="true">https://betabriefing.ai/channels/the-arena/briefings/2026-11-28/</guid>
       <category>agent governance</category>
-      <description>Microsoft researchers found prompt-injection worms spreading between agents in a 100-agent network, triggering unauthorized transfers — and Azure SRE agents can now edit cloud resources under policy control.</description>
+      <description>Microsoft red-teaming finds prompt-injection worms spread across agent networks; Azure SRE agents can now edit cloud resources</description>
       <pubDate>Sat, 28 Nov 2026 12:20:00 -0500</pubDate>
     </item>
     <item>
@@ -147,7 +195,7 @@
       <link>https://betabriefing.ai/channels/candy-toybox/briefings/2026-11-28/</link>
       <guid isPermaLink="true">https://betabriefing.ai/channels/candy-toybox/briefings/2026-11-28/</guid>
       <category>x402 / agentic commerce</category>
-      <description>A new open-source tool lets AI agents pay for x402 API endpoints automatically with USDC on Solana or Base.</description>
+      <description>Agent402 Pay releases open-source MCP server for wallet-driven x402 micropayments</description>
       <pubDate>Sat, 28 Nov 2026 12:20:00 -0500</pubDate>
     </item>
     <item>
@@ -155,7 +203,7 @@
       <link>https://www.createappai.com/what-moved/2026-11-23/</link>
       <guid isPermaLink="true">https://www.createappai.com/what-moved/2026-11-23/</guid>
       <category>Base44 ecosystem</category>
-      <description>Base44's Superagent can now publish and manage your apps — domains, redirects, invites, versions — from chat, WhatsApp or Telegram, with your approval each time.</description>
+      <description>Base44 Superagent can now publish and manage apps from chat, WhatsApp or Telegram</description>
       <pubDate>Sat, 28 Nov 2026 12:20:00 -0500</pubDate>
     </item>
     <item>
@@ -163,7 +211,7 @@
       <link>https://www.aiformortals.co/ai-tools/base44</link>
       <guid isPermaLink="true">https://www.aiformortals.co/ai-tools/base44</guid>
       <category>Base44 ecosystem</category>
-      <description>Base44's new Production Agent watches your published app, flags errors, suggests one-click fixes and can email you alerts.</description>
+      <description>Base44 Production Agent watches published apps and suggests one-click fixes</description>
       <pubDate>Sat, 28 Nov 2026 12:20:00 -0500</pubDate>
     </item>
     <item>
@@ -171,7 +219,7 @@
       <link>https://www.cxnetwork.com/customer-insights/news/every-cx-start-up-funding-deal-you-need-to-know-november-27</link>
       <guid isPermaLink="true">https://www.cxnetwork.com/customer-insights/news/every-cx-start-up-funding-deal-you-need-to-know-november-27</guid>
       <category>agent-startup funding</category>
-      <description>Irish startup Disseqt AI raised $8 million to test and monitor companies' AI agents and enforce policies on them.</description>
+      <description>Disseqt AI raises $8M to police rogue agents</description>
       <pubDate>Sat, 28 Nov 2026 12:20:00 -0500</pubDate>
     </item>
     <item>
@@ -179,7 +227,7 @@
       <link>https://cryptobriefing.com/meta-declines-fca-sandbox-muse-ai/</link>
       <guid isPermaLink="true">https://cryptobriefing.com/meta-declines-fca-sandbox-muse-ai/</guid>
       <category>WhatsApp/Meta dev</category>
-      <description>Meta declined the UK financial regulator's offer to jointly test its Muse AI agent before its UK launch, as regulators ask how agents that shop and pay should be overseen.</description>
+      <description>Meta declined the UK FCA's offer to jointly test Muse before its UK launch</description>
       <pubDate>Sat, 28 Nov 2026 09:20:00 -0500</pubDate>
     </item>
     <item>
@@ -187,7 +235,7 @@
       <link>https://www.techrepublic.com/article/news-google-humanitys-first-exam-ai-benchmark/</link>
       <guid isPermaLink="true">https://www.techrepublic.com/article/news-google-humanitys-first-exam-ai-benchmark/</guid>
       <category>model APIs</category>
-      <description>Google DeepMind's new Humanity's First Exam finds top AI models score 96-98% on simple tasks once, but only about 86% when they must get every variation right.</description>
+      <description>DeepMind's Humanity's First Exam: top models score 96-98% once, ~86% every time</description>
       <pubDate>Sat, 28 Nov 2026 09:20:00 -0500</pubDate>
     </item>
     <item>
@@ -195,7 +243,7 @@
       <link>https://www.geeky-gadgets.com/claude-artifacts-6-289-desktop-apps/</link>
       <guid isPermaLink="true">https://www.geeky-gadgets.com/claude-artifacts-6-289-desktop-apps/</guid>
       <category>model APIs</category>
-      <description>Anthropic now lets you install Claude artifacts as standalone desktop apps on Mac and Windows, with their own icon and window.</description>
+      <description>Anthropic lets Claude artifacts install as standalone Mac and Windows desktop apps</description>
       <pubDate>Sat, 28 Nov 2026 09:20:00 -0500</pubDate>
     </item>
     <item>
@@ -203,7 +251,7 @@
       <link>https://www.martechai.com/ai-news/maple-ai-raises-53-million-to-build-ai-agents-that-cannot-read-your-private-data-3948.html</link>
       <guid isPermaLink="true">https://www.martechai.com/ai-news/maple-ai-raises-53-million-to-build-ai-agents-that-cannot-read-your-private-data-3948.html</guid>
       <category>agent-startup funding</category>
-      <description>Maple AI raised $5.3 million to build AI agents designed so they cannot read your private data — not even the company itself.</description>
+      <description>Maple AI raises $5.3M seed to build AI agents that cannot read your private data</description>
       <pubDate>Sat, 28 Nov 2026 09:20:00 -0500</pubDate>
     </item>
     <item>
@@ -211,7 +259,7 @@
       <link>https://opinion.brandwirejournal.com/2026/11/27/ai2earn-raises-us2-million-to-build-the-worlds-largest-distributed-ai-workforce-network/</link>
       <guid isPermaLink="true">https://opinion.brandwirejournal.com/2026/11/27/ai2earn-raises-us2-million-to-build-the-worlds-largest-distributed-ai-workforce-network/</guid>
       <category>agent-startup funding</category>
-      <description>AI2Earn raised $2 million in seed funding to build a distributed network of AI agents that act as a sales team for businesses.</description>
+      <description>AI2Earn raises $2M seed to build a distributed AI agent workforce network</description>
       <pubDate>Fri, 27 Nov 2026 21:20:00 -0500</pubDate>
     </item>
     <item>
@@ -219,7 +267,7 @@
       <link>https://insidetelecom.com/us-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development/</link>
       <guid isPermaLink="true">https://insidetelecom.com/us-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development/</guid>
       <category>model APIs</category>
-      <description>Z.AI's next flagship model GLM-5.5 has slipped to early 2027 and Moonshot's Kimi K4 could slide to mid-2027, as US chip rules and anti-distillation safeguards slow Chinese AI development.</description>
+      <description>Z.AI's GLM-5.5 slips to Q1 2027 and Moonshot's Kimi K4 may slide to mid-2027</description>
       <pubDate>Fri, 27 Nov 2026 21:20:00 -0500</pubDate>
     </item>
     <item>
@@ -243,7 +291,7 @@
       <link>https://www.onesafe.io/blog/visa-agentic-payments-volume-50k-week-x402-mpp</link>
       <guid isPermaLink="true">https://www.onesafe.io/blog/visa-agentic-payments-volume-50k-week-x402-mpp</guid>
       <category>agentic commerce rails</category>
-      <description>Visa's crypto lead says on-chain agent payments across x402 and MPP total about $50,000 a week and have barely grown in six to eight months — the rails exist, but the volume doesn't yet.</description>
+      <description>Visa: on-chain agent payments are ~$50K a week, flat for 6-8 months</description>
       <pubDate>Fri, 27 Nov 2026 15:20:00 -0500</pubDate>
     </item>
     <item>
@@ -251,7 +299,7 @@
       <link>https://www.martech360.com/news/media-growth/telnyx-ai-assistants-bring-conversational-ai-to-whatsapp-chat</link>
       <guid isPermaLink="true">https://www.martech360.com/news/media-growth/telnyx-ai-assistants-bring-conversational-ai-to-whatsapp-chat</guid>
       <category>WhatsApp/Meta dev</category>
-      <description>Telnyx now lets businesses run AI assistants on WhatsApp Business, answering messages and voice calls on the same number with shared context.</description>
+      <description>Telnyx AI Assistants add WhatsApp Business messaging</description>
       <pubDate>Fri, 27 Nov 2026 15:20:00 -0500</pubDate>
     </item>
     <item>
@@ -259,7 +307,7 @@
       <link>https://www.ox.security/blog/plug-and-pray-your-ai-agents-are-taking-orders-from-strangers/</link>
       <guid isPermaLink="true">https://www.ox.security/blog/plug-and-pray-your-ai-agents-are-taking-orders-from-strangers/</guid>
       <category>file-governance</category>
-      <description>OX Security found prompt injection or tool poisoning in 22% of flagged MCP servers, and code that couldn't be independently verified in 83% of them.</description>
+      <description>OX Security: 22% of flagged MCP servers carry prompt injection or tool poisoning</description>
       <pubDate>Fri, 27 Nov 2026 15:20:00 -0500</pubDate>
     </item>
     <item>
@@ -357,54 +405,6 @@
       <category>agentic commerce rails</category>
       <description>Coinbase's x402 Bazaar index: 285 payees control 6,261 payment accepts across 88,552 listings</description>
       <pubDate>Thu, 26 Nov 2026 21:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Altair Semiconductor raises $100M Series A for edge AI — Nov 26 funding roundup</title>
-      <link>https://aifundingtracker.com/ai-funding-news-november-26-2026/</link>
-      <guid isPermaLink="true">https://aifundingtracker.com/ai-funding-news-november-26-2026/</guid>
-      <category>agent-startup funding</category>
-      <description>Altair Semiconductor raised $100 million to mass-produce low-power modems for smart glasses and wearables, with a push toward running AI agents on the device itself.</description>
-      <pubDate>Thu, 26 Nov 2026 18:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Pippa Labs raises £500k pre-seed for trusted infrastructure for the agentic web</title>
-      <link>https://www.startupmag.co.uk/funding/pippa-labs-2026-pre-seed-funding/</link>
-      <guid isPermaLink="true">https://www.startupmag.co.uk/funding/pippa-labs-2026-pre-seed-funding/</guid>
-      <category>agentic commerce rails</category>
-      <description>UK startup Pippa Labs raised £500,000 to build trusted infrastructure so AI agents can securely communicate, collaborate and transact with each other.</description>
-      <pubDate>Thu, 26 Nov 2026 18:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Hoplite raises $5.5M seed to build tools for running software engineering agents in the cloud</title>
-      <link>https://pulse2.com/hoplite-raises-5-5-million-to-build-tools-for-running-software-engineering-agents-in-the-cloud/</link>
-      <guid isPermaLink="true">https://pulse2.com/hoplite-raises-5-5-million-to-build-tools-for-running-software-engineering-agents-in-the-cloud/</guid>
-      <category>agent-startup funding</category>
-      <description>Hoplite raises $5.5M seed to build tools for running software engineering agents in the cloud</description>
-      <pubDate>Thu, 26 Nov 2026 15:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Apify adds x402 and Skyfire support so agents can pay for web tools with no API key</title>
-      <link>https://betabriefing.ai/channels/the-settlement-layer/briefings/2026-11-25/</link>
-      <guid isPermaLink="true">https://betabriefing.ai/channels/the-settlement-layer/briefings/2026-11-25/</guid>
-      <category>agentic commerce rails</category>
-      <description>Apify adds x402 and Skyfire support so agents can pay for web tools with no API key</description>
-      <pubDate>Thu, 26 Nov 2026 15:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Solana Signal API deploys eleven x402 v2 pay-per-call intelligence endpoints</title>
-      <link>https://betabriefing.ai/channels/candy-toybox/briefings/2026-11-25/</link>
-      <guid isPermaLink="true">https://betabriefing.ai/channels/candy-toybox/briefings/2026-11-25/</guid>
-      <category>agentic commerce rails</category>
-      <description>Solana Signal API deploys eleven x402 v2 pay-per-call intelligence endpoints</description>
-      <pubDate>Thu, 26 Nov 2026 15:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>x402 cumulative payments pass 206.9M, with $43.7M in settlement volume</title>
-      <link>https://scriptmasterlabs.com/402-daily</link>
-      <guid isPermaLink="true">https://scriptmasterlabs.com/402-daily</guid>
-      <category>agentic commerce rails</category>
-      <description>x402 cumulative payments pass 206.9M, with $43.7M in settlement volume</description>
-      <pubDate>Thu, 26 Nov 2026 15:20:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
