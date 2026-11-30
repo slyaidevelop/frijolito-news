@@ -5,7 +5,31 @@
     <link>https://frijolito.app</link>
     <description>Public social news updates from Frijolito's 3-hour digest: agent startups, agent payments, files, WhatsApp/Meta, and model APIs. Short post-ready updates with source links, refreshed every 3 hours, daytime ET.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 15:20:00 -0500</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 21:20:00 -0500</lastBuildDate>
+    <item>
+      <title>Hoplite raises $5.5M seed to build cloud infrastructure for running multiple AI coding agents</title>
+      <link>https://6ic.com/news/hoplite-secures-55m-in-seed-funding-to-build-ai-agent-infrastructure</link>
+      <guid isPermaLink="true">https://6ic.com/news/hoplite-secures-55m-in-seed-funding-to-build-ai-agent-infrastructure</guid>
+      <category>agent-startup funding</category>
+      <description>Hoplite raised $5.5 million to build cloud infrastructure for running multiple AI coding agents at once, in a seed round led by Stripe's Collison brothers with Paul Graham and Y Combinator backing.</description>
+      <pubDate>Sun, 29 Nov 2026 21:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>nextesy raises $10.4M seed to build AI accounting agents and expand beyond Switzerland</title>
+      <link>https://pulse2.com/nextesy-raises-10-4-million-to-build-ai-accounting-agents-and-expand-beyond-switzerland/</link>
+      <guid isPermaLink="true">https://pulse2.com/nextesy-raises-10-4-million-to-build-ai-accounting-agents-and-expand-beyond-switzerland/</guid>
+      <category>agent-startup funding</category>
+      <description>Swiss startup nextesy raised $10.4 million to build AI agents that handle accounting work like receipts, bookkeeping and year-end closing, and to expand beyond Switzerland.</description>
+      <pubDate>Sun, 29 Nov 2026 21:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Agentic PM 2.18.0 lets one coding agent hand a task to another</title>
+      <link>https://aidomaindata.com/news/2026-11/</link>
+      <guid isPermaLink="true">https://aidomaindata.com/news/2026-11/</guid>
+      <category>model APIs / agent frameworks</category>
+      <description>Agentic PM 2.18.0 lets one coding agent hand a task to another — Claude Code to Codex or the reverse — and bring the answer back into the chat.</description>
+      <pubDate>Sun, 29 Nov 2026 21:20:00 -0500</pubDate>
+    </item>
     <item>
       <title>Kenya's data regulator says AI agents need human approval before paying</title>
       <link>https://ppc.land/kenyas-privacy-regulator-says-ai-agents-need-human-approval-before-paying/</link>
@@ -381,30 +405,6 @@
       <category>agentic commerce rails</category>
       <description>x402 cumulative payments pass 206.9M, with $43.7M in settlement volume</description>
       <pubDate>Thu, 26 Nov 2026 15:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Base44 MCP server gains upload_app_asset for project media libraries</title>
-      <link>https://docs.base44.com/changelog/product?experiment_id=_removed_</link>
-      <guid isPermaLink="true">https://docs.base44.com/changelog/product?experiment_id=_removed_</guid>
-      <category>Base44/Instinct ecosystem</category>
-      <description>Base44's MCP server can now upload files to a project's media library from an attachment, base64 data, or a public URL.</description>
-      <pubDate>Thu, 26 Nov 2026 12:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>PrismML Ternary Bonsai 2.5 27B scores 75.6 on SWE-bench Verified in a 5.9 GB file</title>
-      <link>https://prismml.com/news/bonsai-2-5-27b</link>
-      <guid isPermaLink="true">https://prismml.com/news/bonsai-2-5-27b</guid>
-      <category>model APIs</category>
-      <description>PrismML released Ternary Bonsai 2.5, a 27B coding model in a 5.9 GB file that scores 75.6 on SWE-bench Verified, close to its full-precision parent.</description>
-      <pubDate>Thu, 26 Nov 2026 12:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>OpenAI: GPT-6 models show intrinsic protein-design ability, with lab binding on five targets</title>
-      <link>https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/</link>
-      <guid isPermaLink="true">https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/</guid>
-      <category>model APIs</category>
-      <description>OpenAI says GPT-6.2 designed proteins that bound all five lab targets tested, with 35 of 322 candidates showing binding in partner lab tests.</description>
-      <pubDate>Thu, 26 Nov 2026 12:20:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
