@@ -5,7 +5,55 @@
     <link>https://frijolito.app</link>
     <description>Public social news updates from Frijolito's 3-hour digest: agent startups, agent payments, files, WhatsApp/Meta, and model APIs. Short post-ready updates with source links, refreshed every 3 hours, daytime ET.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 09:20:00 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 15:20:00 -0500</lastBuildDate>
+    <item>
+      <title>Vuon raises $10M seed to verify AI agents' work</title>
+      <link>https://dealroom.co/news/177175-ex-stripe-engineers-raise-10m-to-keep-ai-agents-in-line/</link>
+      <guid isPermaLink="true">https://dealroom.co/news/177175-ex-stripe-engineers-raise-10m-to-keep-ai-agents-in-line/</guid>
+      <category>agent-startup funding</category>
+      <description>Ex-Stripe founders raised $10M to build a verification layer that checks AI agents' numbers and blocks bad actions before they run.</description>
+      <pubDate>Mon, 30 Nov 2026 15:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Sqwish Labs raises $3M pre-seed for models trained on teams' own decisions</title>
+      <link>https://pulse2.com/sqwish-labs-raises-3-million-to-build-ai-models-teams-can-train-on-their-own-decisions/</link>
+      <guid isPermaLink="true">https://pulse2.com/sqwish-labs-raises-3-million-to-build-ai-models-teams-can-train-on-their-own-decisions/</guid>
+      <category>agent-startup funding</category>
+      <description>Cambridge startup Sqwish Labs raised $3M to build AI models teams can train on examples of their own decisions.</description>
+      <pubDate>Mon, 30 Nov 2026 15:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Pragmatik Labs raises funding at a $5 billion valuation</title>
+      <link>https://www.finsmes.com/2026/11/pragmatik-labs-raises-funding-at-5-billion-valuation.html</link>
+      <guid isPermaLink="true">https://www.finsmes.com/2026/11/pragmatik-labs-raises-funding-at-5-billion-valuation.html</guid>
+      <category>agent-startup funding</category>
+      <description>Shanghai agentic AI startup Pragmatik Labs raised new funding at a $5 billion valuation.</description>
+      <pubDate>Mon, 30 Nov 2026 15:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Nov 30 shutdown day: Claude Sonnet 4.5 retires, OpenAI closes Agent Builder, Antigravity drops five models</title>
+      <link>https://gptonline.ai/openai-anthropic-google-retire-ai-tools-november-30/</link>
+      <guid isPermaLink="true">https://gptonline.ai/openai-anthropic-google-retire-ai-tools-november-30/</guid>
+      <category>model APIs / agent frameworks</category>
+      <description>Three AI platforms retired tools today: Anthropic ended Claude Sonnet 4.5, OpenAI closed Agent Builder, and Google removed five models from Antigravity's free tier.</description>
+      <pubDate>Mon, 30 Nov 2026 12:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Informatica brings governed data into AWS agent surfaces at re:Invent</title>
+      <link>https://www.salesforce.com/news/stories/informatica-aws-enterprise-ai-workflows/?bc=OTH</link>
+      <guid isPermaLink="true">https://www.salesforce.com/news/stories/informatica-aws-enterprise-ai-workflows/?bc=OTH</guid>
+      <category>file-governance</category>
+      <description>Informatica brought governed enterprise data into AWS agent tools at re:Invent, so agents in Bedrock AgentCore and Kiro can now use trusted, catalogued data.</description>
+      <pubDate>Mon, 30 Nov 2026 12:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Meta moves WhatsApp marketing messages off the Cloud API into a dedicated Marketing Messages API</title>
+      <link>https://anuracode.com/blog/whatsapp-marketing-messages-cloud-api-sunset/</link>
+      <guid isPermaLink="true">https://anuracode.com/blog/whatsapp-marketing-messages-cloud-api-sunset/</guid>
+      <category>WhatsApp/Meta dev</category>
+      <description>Meta is moving WhatsApp marketing messages off the Cloud API — businesses must switch to the new Marketing Messages API by October 2027.</description>
+      <pubDate>Mon, 30 Nov 2026 12:20:00 -0500</pubDate>
+    </item>
     <item>
       <title>Ace Waves raises $10M to scale AI agent operations in the US and UK</title>
       <link>https://www.unite.ai/ace-waves-secures-10m-round-to-scale-ai-agent-operations-in-us-and-uk/</link>
@@ -357,54 +405,6 @@
       <category>agent-startup funding</category>
       <description>VirtualBrain raises €4M Series A to turn consulting expertise into AI agents</description>
       <pubDate>Fri, 27 Nov 2026 09:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Archive Intel launches MCP server and Claude Compliance API integration for financial firms</title>
-      <link>https://accessnorthga.com/ap_article/archive-intel-launches-model-context-protocol-mcp-and-claude-compliance-api-integration</link>
-      <guid isPermaLink="true">https://accessnorthga.com/ap_article/archive-intel-launches-model-context-protocol-mcp-and-claude-compliance-api-integration</guid>
-      <category>file-governance</category>
-      <description>Archive Intel launches MCP server and Claude Compliance API integration for financial firms</description>
-      <pubDate>Fri, 27 Nov 2026 09:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>OpenAI is testing Private Inference, confidential-computing inference with zero data retention</title>
-      <link>https://wordok.top/ai-daily/2026-11-26/</link>
-      <guid isPermaLink="true">https://wordok.top/ai-daily/2026-11-26/</guid>
-      <category>model APIs</category>
-      <description>OpenAI is testing Private Inference, confidential-computing inference with zero data retention</description>
-      <pubDate>Fri, 27 Nov 2026 09:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Altair Semiconductor raises $100M Series A to mass-produce low-power modems for AI glasses and wearables</title>
-      <link>https://www.calcalistech.com/ctechnews/article/m3h4xzamw</link>
-      <guid isPermaLink="true">https://www.calcalistech.com/ctechnews/article/m3h4xzamw</guid>
-      <category>agent-startup funding</category>
-      <description>Altair Semiconductor raises $100M Series A to mass-produce low-power modems for AI glasses and wearables</description>
-      <pubDate>Thu, 26 Nov 2026 21:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Nextesy raises $10.4M seed to automate SMB admin with AI agents</title>
-      <link>https://www.ai-market-watch.com/news/nextesy-raises-104-million-seed-round-for-ai-bookkeeping-r51m82</link>
-      <guid isPermaLink="true">https://www.ai-market-watch.com/news/nextesy-raises-104-million-seed-round-for-ai-bookkeeping-r51m82</guid>
-      <category>agent-startup funding</category>
-      <description>Nextesy raises $10.4M seed to automate SMB admin with AI agents</description>
-      <pubDate>Thu, 26 Nov 2026 21:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>WhatsApp moves to block third-party AI chatbots from its Business API</title>
-      <link>https://turbo.gadgets360.com/en/apps/whatsapp-blocks-ai-chatbots-business-solution-api-policy-changes-meta-ai-news-9491204</link>
-      <guid isPermaLink="true">https://turbo.gadgets360.com/en/apps/whatsapp-blocks-ai-chatbots-business-solution-api-policy-changes-meta-ai-news-9491204</guid>
-      <category>WhatsApp/Meta dev</category>
-      <description>WhatsApp moves to block third-party AI chatbots from its Business API</description>
-      <pubDate>Thu, 26 Nov 2026 21:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Coinbase's x402 Bazaar index: 285 payees control 6,261 payment accepts across 88,552 listings</title>
-      <link>https://www.crypto-currency-network.net/the-x402-bazaars-hidden-layers-what-coinbases-index-reveals--2026-11-26.html</link>
-      <guid isPermaLink="true">https://www.crypto-currency-network.net/the-x402-bazaars-hidden-layers-what-coinbases-index-reveals--2026-11-26.html</guid>
-      <category>agentic commerce rails</category>
-      <description>Coinbase's x402 Bazaar index: 285 payees control 6,261 payment accepts across 88,552 listings</description>
-      <pubDate>Thu, 26 Nov 2026 21:20:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
