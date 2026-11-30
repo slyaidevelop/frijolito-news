@@ -5,7 +5,31 @@
     <link>https://frijolito.app</link>
     <description>Public social news updates from Frijolito's 3-hour digest: agent startups, agent payments, files, WhatsApp/Meta, and model APIs. Short post-ready updates with source links, refreshed every 3 hours, daytime ET.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 15:20:00 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 18:20:00 -0500</lastBuildDate>
+    <item>
+      <title>Rival Security exits stealth with $10M seed for pay-per-success AI security agents</title>
+      <link>https://dealroom.co/news/177118-rival-exits-stealth-with-10m-to-build-defensive-ai-agent-swarms/</link>
+      <guid isPermaLink="true">https://dealroom.co/news/177118-rival-exits-stealth-with-10m-to-build-defensive-ai-agent-swarms/</guid>
+      <category>agent-startup funding</category>
+      <description>Rival Security came out of stealth with $10M to build AI security agents — and customers only pay when the agents' work succeeds.</description>
+      <pubDate>Mon, 30 Nov 2026 18:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Now Vision raises €2M pre-seed for AI agents that monitor construction sites</title>
+      <link>https://www.sesamers.com/funding/now-vision-raises-2m-pre-seed-construction-site-monitoring/</link>
+      <guid isPermaLink="true">https://www.sesamers.com/funding/now-vision-raises-2m-pre-seed-construction-site-monitoring/</guid>
+      <category>agent-startup funding</category>
+      <description>Italian startup Now Vision raised €2M to build AI agents that monitor construction sites.</description>
+      <pubDate>Mon, 30 Nov 2026 18:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Your coding agent's sandbox won't save you: locking down skills, MCP servers and local models</title>
+      <link>https://dev.to/nareshh74/your-coding-agents-sandbox-wont-save-you-locking-down-agent-skills-mcp-servers-and-local-gguf-2io8</link>
+      <guid isPermaLink="true">https://dev.to/nareshh74/your-coding-agents-sandbox-wont-save-you-locking-down-agent-skills-mcp-servers-and-local-gguf-2io8</guid>
+      <category>file-governance</category>
+      <description>New guide shows how to lock down coding agents' skills, MCP servers and local models after poisoned plugins and model files surfaced.</description>
+      <pubDate>Mon, 30 Nov 2026 18:20:00 -0500</pubDate>
+    </item>
     <item>
       <title>Vuon raises $10M seed to verify AI agents' work</title>
       <link>https://dealroom.co/news/177175-ex-stripe-engineers-raise-10m-to-keep-ai-agents-in-line/</link>
@@ -381,30 +405,6 @@
       <category>WhatsApp/Meta dev</category>
       <description>Meta Business Agent reaches Singapore small businesses via Meta One at SGD17.99/month</description>
       <pubDate>Fri, 27 Nov 2026 12:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Base44 ships Base Code updates: no setup PRs, repo skills, sessions across branches</title>
-      <link>https://base44.com/blog/inside-base-code-updates</link>
-      <guid isPermaLink="true">https://base44.com/blog/inside-base-code-updates</guid>
-      <category>Base44/Instinct ecosystem</category>
-      <description>Base44 ships Base Code updates: no setup PRs, repo skills, sessions across branches</description>
-      <pubDate>Fri, 27 Nov 2026 12:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>M raises $9M led by RTP Global to build an AI agent that runs the household</title>
-      <link>https://inc42.com/buzz/kabeer-biswas-m-raises-9-mn-led-by-rtp-global/</link>
-      <guid isPermaLink="true">https://inc42.com/buzz/kabeer-biswas-m-raises-9-mn-led-by-rtp-global/</guid>
-      <category>agent-startup funding</category>
-      <description>M raises $9M led by RTP Global to build an AI agent that runs the household</description>
-      <pubDate>Fri, 27 Nov 2026 09:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VirtualBrain raises €4M Series A to turn consulting expertise into AI agents</title>
-      <link>https://www.thesaasnews.com/news/virtualbrain-raises-4m-series-a/</link>
-      <guid isPermaLink="true">https://www.thesaasnews.com/news/virtualbrain-raises-4m-series-a/</guid>
-      <category>agent-startup funding</category>
-      <description>VirtualBrain raises €4M Series A to turn consulting expertise into AI agents</description>
-      <pubDate>Fri, 27 Nov 2026 09:20:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
