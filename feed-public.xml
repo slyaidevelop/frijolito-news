@@ -3,9 +3,57 @@
   <channel>
     <title>Frijolito Public News Updates</title>
     <link>https://frijolito.app</link>
-    <description>Public social news updates from Frijolito's 3-hour digest: agent startups, agent payments, files, WhatsApp/Meta, and model APIs. Short post-ready updates with source links, refreshed every 3 hours, daytime ET.</description>
+    <description>Public social news updates from Frijolito&#x27;s 3-hour digest: agent startups, agent payments, files, WhatsApp/Meta, and model APIs. Short post-ready updates with source links, refreshed every 3 hours, daytime ET.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 12:20:00 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 15:20:00 -0500</lastBuildDate>
+    <item>
+      <title>NeuralGarage raises $3M Series A to scale AI video editing and dubbing</title>
+      <link>https://www.thesaasnews.com/news/neuralgarage-raises-3m-series-a/</link>
+      <guid isPermaLink="true">https://www.thesaasnews.com/news/neuralgarage-raises-3m-series-a/</guid>
+      <category>agent-startup funding</category>
+      <description>Bengaluru AI startup NeuralGarage raised a $3M Series A to scale its AI video editing and dubbing tools for filmmakers.</description>
+      <pubDate>Tue, 01 Dec 2026 15:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Salt Security: open MCP registration could let one link take over accounts at three major services</title>
+      <link>https://www.einpresswire.com/article/960092025/research-shows-how-ai-integrations-at-three-major-online-services-could-have-allowed-one-click-account-takeovers</link>
+      <guid isPermaLink="true">https://www.einpresswire.com/article/960092025/research-shows-how-ai-integrations-at-three-major-online-services-could-have-allowed-one-click-account-takeovers</guid>
+      <category>file-governance</category>
+      <description>Salt Security found that open registration on MCP servers could let one malicious link take over user accounts at three major online services.</description>
+      <pubDate>Tue, 01 Dec 2026 15:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>WhatsApp rate cards change Jan 1, 2027; India-billed accounts face Dec 31 INR migration deadline</title>
+      <link>https://chatmaxima.com/blog/whatsapp-api-pricing-january-2027/</link>
+      <guid isPermaLink="true">https://chatmaxima.com/blog/whatsapp-api-pricing-january-2027/</guid>
+      <category>WhatsApp/Meta dev</category>
+      <description>Meta&#x27;s WhatsApp rate cards change on January 1, 2027, and India-billed accounts must switch to rupee billing by December 31 or their messages stop being delivered.</description>
+      <pubDate>Tue, 01 Dec 2026 15:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>OpenAI says it paused training of its most capable models in September for safety work</title>
+      <link>https://weightsandtakes.com/</link>
+      <guid isPermaLink="true">https://weightsandtakes.com/</guid>
+      <category>model APIs</category>
+      <description>OpenAI says it paused training of its most capable models in September for safety work, and Anthropic has also paused new frontier model releases.</description>
+      <pubDate>Tue, 01 Dec 2026 15:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>AWS launches Quick Docs, Sheets and Slides: agents inside the document, with their own cursor</title>
+      <link>https://www.veehivelabs.com/insights/agentic-ai-this-week-2026-12-01</link>
+      <guid isPermaLink="true">https://www.veehivelabs.com/insights/agentic-ai-this-week-2026-12-01</guid>
+      <category>model APIs / agent frameworks</category>
+      <description>AWS launched Quick Docs, Sheets and Slides — AI-native documents where agents edit, comment and make tracked changes right inside the file.</description>
+      <pubDate>Tue, 01 Dec 2026 15:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Base44 ships Production Agent for app monitoring and multi-repo support in Base Code</title>
+      <link>https://intel.parano.ai/vibe-coding-products</link>
+      <guid isPermaLink="true">https://intel.parano.ai/vibe-coding-products</guid>
+      <category>Base44/Instinct ecosystem</category>
+      <description>Base44 shipped Production Agent for app monitoring and updated Base Code with multi-repo support and automated setup.</description>
+      <pubDate>Tue, 01 Dec 2026 15:20:00 -0500</pubDate>
+    </item>
     <item>
       <title>KERNEL raises $60M Series B to build browser infrastructure for AI agents</title>
       <link>https://markets.financialcontent.com/pentictonherald/article/bizwire-2026-12-1-kernel-raises-60m-series-b-led-by-lightspeed-to-build-the-best-infrastructure-layer-for-ai-agents-to-use-the-internet</link>
@@ -83,7 +131,7 @@
       <link>https://aiagentstore.ai/ai-agent-news/topic/business-automation</link>
       <guid isPermaLink="true">https://aiagentstore.ai/ai-agent-news/topic/business-automation</guid>
       <category>agentic commerce rails</category>
-      <description>Wells Fargo now treats instructions from an AI agent using your login as authorized by you — check what your bank's terms say about agents acting on your account.</description>
+      <description>Wells Fargo now treats instructions from an AI agent using your login as authorized by you — check what your bank&#x27;s terms say about agents acting on your account.</description>
       <pubDate>Mon, 30 Nov 2026 21:20:00 -0500</pubDate>
     </item>
     <item>
@@ -91,7 +139,7 @@
       <link>https://aiagentstore.ai/ai-agent-news/topic/creative-industries</link>
       <guid isPermaLink="true">https://aiagentstore.ai/ai-agent-news/topic/creative-industries</guid>
       <category>file-governance</category>
-      <description>Zenity's MCP Gateway is generally available, adding identity checks, policies and a kill-switch to every tool call an AI agent makes.</description>
+      <description>Zenity&#x27;s MCP Gateway is generally available, adding identity checks, policies and a kill-switch to every tool call an AI agent makes.</description>
       <pubDate>Mon, 30 Nov 2026 21:20:00 -0500</pubDate>
     </item>
     <item>
@@ -107,7 +155,7 @@
       <link>https://dealroom.co/news/177118-rival-exits-stealth-with-10m-to-build-defensive-ai-agent-swarms/</link>
       <guid isPermaLink="true">https://dealroom.co/news/177118-rival-exits-stealth-with-10m-to-build-defensive-ai-agent-swarms/</guid>
       <category>agent-startup funding</category>
-      <description>Rival Security came out of stealth with $10M to build AI security agents — and customers only pay when the agents' work succeeds.</description>
+      <description>Rival Security came out of stealth with $10M to build AI security agents — and customers only pay when the agents&#x27; work succeeds.</description>
       <pubDate>Mon, 30 Nov 2026 18:20:00 -0500</pubDate>
     </item>
     <item>
@@ -119,23 +167,23 @@
       <pubDate>Mon, 30 Nov 2026 18:20:00 -0500</pubDate>
     </item>
     <item>
-      <title>Your coding agent's sandbox won't save you: locking down skills, MCP servers and local models</title>
+      <title>Your coding agent&#x27;s sandbox won&#x27;t save you: locking down skills, MCP servers and local models</title>
       <link>https://dev.to/nareshh74/your-coding-agents-sandbox-wont-save-you-locking-down-agent-skills-mcp-servers-and-local-gguf-2io8</link>
       <guid isPermaLink="true">https://dev.to/nareshh74/your-coding-agents-sandbox-wont-save-you-locking-down-agent-skills-mcp-servers-and-local-gguf-2io8</guid>
       <category>file-governance</category>
-      <description>New guide shows how to lock down coding agents' skills, MCP servers and local models after poisoned plugins and model files surfaced.</description>
+      <description>New guide shows how to lock down coding agents&#x27; skills, MCP servers and local models after poisoned plugins and model files surfaced.</description>
       <pubDate>Mon, 30 Nov 2026 18:20:00 -0500</pubDate>
     </item>
     <item>
-      <title>Vuon raises $10M seed to verify AI agents' work</title>
+      <title>Vuon raises $10M seed to verify AI agents&#x27; work</title>
       <link>https://dealroom.co/news/177175-ex-stripe-engineers-raise-10m-to-keep-ai-agents-in-line/</link>
       <guid isPermaLink="true">https://dealroom.co/news/177175-ex-stripe-engineers-raise-10m-to-keep-ai-agents-in-line/</guid>
       <category>agent-startup funding</category>
-      <description>Ex-Stripe founders raised $10M to build a verification layer that checks AI agents' numbers and blocks bad actions before they run.</description>
+      <description>Ex-Stripe founders raised $10M to build a verification layer that checks AI agents&#x27; numbers and blocks bad actions before they run.</description>
       <pubDate>Mon, 30 Nov 2026 15:20:00 -0500</pubDate>
     </item>
     <item>
-      <title>Sqwish Labs raises $3M pre-seed for models trained on teams' own decisions</title>
+      <title>Sqwish Labs raises $3M pre-seed for models trained on teams&#x27; own decisions</title>
       <link>https://pulse2.com/sqwish-labs-raises-3-million-to-build-ai-models-teams-can-train-on-their-own-decisions/</link>
       <guid isPermaLink="true">https://pulse2.com/sqwish-labs-raises-3-million-to-build-ai-models-teams-can-train-on-their-own-decisions/</guid>
       <category>agent-startup funding</category>
@@ -155,7 +203,7 @@
       <link>https://gptonline.ai/openai-anthropic-google-retire-ai-tools-november-30/</link>
       <guid isPermaLink="true">https://gptonline.ai/openai-anthropic-google-retire-ai-tools-november-30/</guid>
       <category>model APIs / agent frameworks</category>
-      <description>Three AI platforms retired tools today: Anthropic ended Claude Sonnet 4.5, OpenAI closed Agent Builder, and Google removed five models from Antigravity's free tier.</description>
+      <description>Three AI platforms retired tools today: Anthropic ended Claude Sonnet 4.5, OpenAI closed Agent Builder, and Google removed five models from Antigravity&#x27;s free tier.</description>
       <pubDate>Mon, 30 Nov 2026 12:20:00 -0500</pubDate>
     </item>
     <item>
@@ -199,11 +247,11 @@
       <pubDate>Mon, 30 Nov 2026 09:20:00 -0500</pubDate>
     </item>
     <item>
-      <title>Alike raises $5.5M so Claude Code, Codex and Cursor agents stop duplicating each other's work</title>
+      <title>Alike raises $5.5M so Claude Code, Codex and Cursor agents stop duplicating each other&#x27;s work</title>
       <link>https://runtimewire.com/article/alike-raises-5-5m-to-stop-coding-agents-from-doing-the-same-work-twice</link>
       <guid isPermaLink="true">https://runtimewire.com/article/alike-raises-5-5m-to-stop-coding-agents-from-doing-the-same-work-twice</guid>
       <category>agent-startup funding</category>
-      <description>Alike raised $5.5 million to build a shared workspace so coding agents like Claude Code and Codex stop redoing each other's work.</description>
+      <description>Alike raised $5.5 million to build a shared workspace so coding agents like Claude Code and Codex stop redoing each other&#x27;s work.</description>
       <pubDate>Mon, 30 Nov 2026 09:20:00 -0500</pubDate>
     </item>
     <item>
@@ -219,7 +267,7 @@
       <link>https://openai.com/index/introducing-agentkit/</link>
       <guid isPermaLink="true">https://openai.com/index/introducing-agentkit/</guid>
       <category>model APIs / agent frameworks</category>
-      <description>OpenAI's Agent Builder and Evals tools shut down today — builders are being pointed to the Agents SDK and Workspace Agents instead.</description>
+      <description>OpenAI&#x27;s Agent Builder and Evals tools shut down today — builders are being pointed to the Agents SDK and Workspace Agents instead.</description>
       <pubDate>Mon, 30 Nov 2026 09:20:00 -0500</pubDate>
     </item>
     <item>
@@ -247,11 +295,11 @@
       <pubDate>Sun, 29 Nov 2026 21:20:00 -0500</pubDate>
     </item>
     <item>
-      <title>Kenya's data regulator says AI agents need human approval before paying</title>
+      <title>Kenya&#x27;s data regulator says AI agents need human approval before paying</title>
       <link>https://ppc.land/kenyas-privacy-regulator-says-ai-agents-need-human-approval-before-paying/</link>
       <guid isPermaLink="true">https://ppc.land/kenyas-privacy-regulator-says-ai-agents-need-human-approval-before-paying/</guid>
       <category>agent governance</category>
-      <description>Kenya's data regulator says AI agents need human approval before paying</description>
+      <description>Kenya&#x27;s data regulator says AI agents need human approval before paying</description>
       <pubDate>Sun, 29 Nov 2026 15:20:00 -0500</pubDate>
     </item>
     <item>
@@ -295,11 +343,11 @@
       <pubDate>Sun, 29 Nov 2026 12:20:00 -0500</pubDate>
     </item>
     <item>
-      <title>Meta's Muse personal AI agent launches in the UK with 14 local retail and travel partners</title>
+      <title>Meta&#x27;s Muse personal AI agent launches in the UK with 14 local retail and travel partners</title>
       <link>https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/</link>
       <guid isPermaLink="true">https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/</guid>
       <category>WhatsApp/Meta dev</category>
-      <description>Meta's Muse personal AI agent launches in the UK with 14 local retail and travel partners</description>
+      <description>Meta&#x27;s Muse personal AI agent launches in the UK with 14 local retail and travel partners</description>
       <pubDate>Sun, 29 Nov 2026 09:20:00 -0500</pubDate>
     </item>
     <item>
@@ -343,11 +391,11 @@
       <pubDate>Sat, 28 Nov 2026 15:20:00 -0500</pubDate>
     </item>
     <item>
-      <title>ProCogia picked for Canada's $1B AI Compute Access Fund</title>
+      <title>ProCogia picked for Canada&#x27;s $1B AI Compute Access Fund</title>
       <link>https://www.advertisingindustryreview.com/article/959473547-procogia-recognized-amongst-the-top-ai-innovators-in-canada-s-landmark-1-billion-initiative</link>
       <guid isPermaLink="true">https://www.advertisingindustryreview.com/article/959473547-procogia-recognized-amongst-the-top-ai-innovators-in-canada-s-landmark-1-billion-initiative</guid>
       <category>agent-startup funding</category>
-      <description>ProCogia picked for Canada's $1B AI Compute Access Fund</description>
+      <description>ProCogia picked for Canada&#x27;s $1B AI Compute Access Fund</description>
       <pubDate>Sat, 28 Nov 2026 15:20:00 -0500</pubDate>
     </item>
     <item>
@@ -357,54 +405,6 @@
       <category>agent governance</category>
       <description>Microsoft red-teaming finds prompt-injection worms spread across agent networks; Azure SRE agents can now edit cloud resources</description>
       <pubDate>Sat, 28 Nov 2026 12:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Agent402 Pay releases open-source MCP server for wallet-driven x402 micropayments</title>
-      <link>https://betabriefing.ai/channels/candy-toybox/briefings/2026-11-28/</link>
-      <guid isPermaLink="true">https://betabriefing.ai/channels/candy-toybox/briefings/2026-11-28/</guid>
-      <category>x402 / agentic commerce</category>
-      <description>Agent402 Pay releases open-source MCP server for wallet-driven x402 micropayments</description>
-      <pubDate>Sat, 28 Nov 2026 12:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Base44 Superagent can now publish and manage apps from chat, WhatsApp or Telegram</title>
-      <link>https://www.createappai.com/what-moved/2026-11-23/</link>
-      <guid isPermaLink="true">https://www.createappai.com/what-moved/2026-11-23/</guid>
-      <category>Base44 ecosystem</category>
-      <description>Base44 Superagent can now publish and manage apps from chat, WhatsApp or Telegram</description>
-      <pubDate>Sat, 28 Nov 2026 12:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Base44 Production Agent watches published apps and suggests one-click fixes</title>
-      <link>https://www.aiformortals.co/ai-tools/base44</link>
-      <guid isPermaLink="true">https://www.aiformortals.co/ai-tools/base44</guid>
-      <category>Base44 ecosystem</category>
-      <description>Base44 Production Agent watches published apps and suggests one-click fixes</description>
-      <pubDate>Sat, 28 Nov 2026 12:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Disseqt AI raises $8M to police rogue agents</title>
-      <link>https://www.cxnetwork.com/customer-insights/news/every-cx-start-up-funding-deal-you-need-to-know-november-27</link>
-      <guid isPermaLink="true">https://www.cxnetwork.com/customer-insights/news/every-cx-start-up-funding-deal-you-need-to-know-november-27</guid>
-      <category>agent-startup funding</category>
-      <description>Disseqt AI raises $8M to police rogue agents</description>
-      <pubDate>Sat, 28 Nov 2026 12:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Meta declined the UK FCA's offer to jointly test Muse before its UK launch</title>
-      <link>https://cryptobriefing.com/meta-declines-fca-sandbox-muse-ai/</link>
-      <guid isPermaLink="true">https://cryptobriefing.com/meta-declines-fca-sandbox-muse-ai/</guid>
-      <category>WhatsApp/Meta dev</category>
-      <description>Meta declined the UK FCA's offer to jointly test Muse before its UK launch</description>
-      <pubDate>Sat, 28 Nov 2026 09:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>DeepMind's Humanity's First Exam: top models score 96-98% once, ~86% every time</title>
-      <link>https://www.techrepublic.com/article/news-google-humanitys-first-exam-ai-benchmark/</link>
-      <guid isPermaLink="true">https://www.techrepublic.com/article/news-google-humanitys-first-exam-ai-benchmark/</guid>
-      <category>model APIs</category>
-      <description>DeepMind's Humanity's First Exam: top models score 96-98% once, ~86% every time</description>
-      <pubDate>Sat, 28 Nov 2026 09:20:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
