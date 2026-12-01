@@ -5,7 +5,31 @@
     <link>https://frijolito.app</link>
     <description>Public social news updates from Frijolito's 3-hour digest: agent startups, agent payments, files, WhatsApp/Meta, and model APIs. Short post-ready updates with source links, refreshed every 3 hours, daytime ET.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 18:20:00 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 21:20:00 -0500</lastBuildDate>
+    <item>
+      <title>Wells Fargo: AI agents using your login count as authorized by you</title>
+      <link>https://aiagentstore.ai/ai-agent-news/topic/business-automation</link>
+      <guid isPermaLink="true">https://aiagentstore.ai/ai-agent-news/topic/business-automation</guid>
+      <category>agentic commerce rails</category>
+      <description>Wells Fargo now treats instructions from an AI agent using your login as authorized by you — check what your bank's terms say about agents acting on your account.</description>
+      <pubDate>Mon, 30 Nov 2026 21:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Zenity MCP Gateway goes GA: identity, policy and kill-switch for every MCP tool call</title>
+      <link>https://aiagentstore.ai/ai-agent-news/topic/creative-industries</link>
+      <guid isPermaLink="true">https://aiagentstore.ai/ai-agent-news/topic/creative-industries</guid>
+      <category>file-governance</category>
+      <description>Zenity's MCP Gateway is generally available, adding identity checks, policies and a kill-switch to every tool call an AI agent makes.</description>
+      <pubDate>Mon, 30 Nov 2026 21:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Cournot raises $5M for AI-native oracle; Prefect acquires ThruWire for long-running agent checkpoints</title>
+      <link>https://aiagentsdirectory.com/news/ai-agents-news-brief-funding-new-tools-and-industry-shifts</link>
+      <guid isPermaLink="true">https://aiagentsdirectory.com/news/ai-agents-news-brief-funding-new-tools-and-industry-shifts</guid>
+      <category>agent-startup funding</category>
+      <description>Cournot raised $5M for verifiable AI intelligence, and Prefect acquired ThruWire to add checkpoints for long-running AI agents.</description>
+      <pubDate>Mon, 30 Nov 2026 21:20:00 -0500</pubDate>
+    </item>
     <item>
       <title>Rival Security exits stealth with $10M seed for pay-per-success AI security agents</title>
       <link>https://dealroom.co/news/177118-rival-exits-stealth-with-10m-to-build-defensive-ai-agent-swarms/</link>
@@ -381,30 +405,6 @@
       <category>file-governance</category>
       <description>OX Security: 22% of flagged MCP servers carry prompt injection or tool poisoning</description>
       <pubDate>Fri, 27 Nov 2026 15:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Chainalysis: AI agents made 138M+ x402 payments on Base in a year</title>
-      <link>https://coinmarketcap.com/academy/article/ai-agents-x402-payments-138-million-chainalysis</link>
-      <guid isPermaLink="true">https://coinmarketcap.com/academy/article/ai-agents-x402-payments-138-million-chainalysis</guid>
-      <category>agentic commerce rails</category>
-      <description>Chainalysis: AI agents made 138M+ x402 payments on Base in a year</description>
-      <pubDate>Fri, 27 Nov 2026 12:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>BlackRock: AI agents could drive the next wave of stablecoin demand</title>
-      <link>https://coinmarketcap.com/academy/article/blackrock-says-ai-agents-will-drive-next-wave-of-stablecoin-demand</link>
-      <guid isPermaLink="true">https://coinmarketcap.com/academy/article/blackrock-says-ai-agents-will-drive-next-wave-of-stablecoin-demand</guid>
-      <category>agentic commerce rails</category>
-      <description>BlackRock: AI agents could drive the next wave of stablecoin demand</description>
-      <pubDate>Fri, 27 Nov 2026 12:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Meta Business Agent reaches Singapore small businesses via Meta One at SGD17.99/month</title>
-      <link>https://training.initd.sg/blog/is-meta-business-agent-available-in-singapore/</link>
-      <guid isPermaLink="true">https://training.initd.sg/blog/is-meta-business-agent-available-in-singapore/</guid>
-      <category>WhatsApp/Meta dev</category>
-      <description>Meta Business Agent reaches Singapore small businesses via Meta One at SGD17.99/month</description>
-      <pubDate>Fri, 27 Nov 2026 12:20:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
