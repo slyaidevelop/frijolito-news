@@ -5,7 +5,31 @@
     <link>https://frijolito.app</link>
     <description>Public social news updates from Frijolito's 3-hour digest: agent startups, agent payments, files, WhatsApp/Meta, and model APIs. Short post-ready updates with source links, refreshed every 3 hours, daytime ET.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 21:20:00 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 09:20:00 -0500</lastBuildDate>
+    <item>
+      <title>Informatica brings governed data into Microsoft Copilot, Teams and Foundry at Ignite 2026</title>
+      <link>https://www.salesforce.com/uk/news/stories/informatica-trusted-enterprise-data-microsoft-collaboration/?bc=OTH</link>
+      <guid isPermaLink="true">https://www.salesforce.com/uk/news/stories/informatica-trusted-enterprise-data-microsoft-collaboration/?bc=OTH</guid>
+      <category>file-governance</category>
+      <description>Informatica is bringing governed enterprise data into Microsoft Copilot, Teams and Foundry, so AI agents work with trusted data and built-in policy checks.</description>
+      <pubDate>Tue, 01 Dec 2026 09:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Instinct trends on X as families hand it Black Friday holiday shopping</title>
+      <link>https://i10x.ai/news/instinct-ai-family-gift-tracker-email-privacy-what-to-check</link>
+      <guid isPermaLink="true">https://i10x.ai/news/instinct-ai-family-gift-tracker-email-privacy-what-to-check</guid>
+      <category>Base44/Instinct ecosystem</category>
+      <description>Instinct is trending as families use it to run holiday gift lists from email and receipts — it now also books doctor visits and connects bank accounts.</description>
+      <pubDate>Tue, 01 Dec 2026 09:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Meta splits WhatsApp Business accounts in two; developers face Dec 31 migration deadline</title>
+      <link>https://tumarcaviral.com/en/guides/whatsapp-splits-your-account-in-two-new-account-model/</link>
+      <guid isPermaLink="true">https://tumarcaviral.com/en/guides/whatsapp-splits-your-account-in-two-new-account-model/</guid>
+      <category>WhatsApp/Meta dev</category>
+      <description>Meta is splitting WhatsApp Business accounts in two, and developers need to switch a key parameter before December 31, 2026.</description>
+      <pubDate>Tue, 01 Dec 2026 09:20:00 -0500</pubDate>
+    </item>
     <item>
       <title>Wells Fargo: AI agents using your login count as authorized by you</title>
       <link>https://aiagentstore.ai/ai-agent-news/topic/business-automation</link>
@@ -381,30 +405,6 @@
       <category>model APIs</category>
       <description>DeepMind lets AI agents control part of its compute for Gemini experiments</description>
       <pubDate>Fri, 27 Nov 2026 18:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Visa: on-chain agent payments are ~$50K a week, flat for 6-8 months</title>
-      <link>https://www.onesafe.io/blog/visa-agentic-payments-volume-50k-week-x402-mpp</link>
-      <guid isPermaLink="true">https://www.onesafe.io/blog/visa-agentic-payments-volume-50k-week-x402-mpp</guid>
-      <category>agentic commerce rails</category>
-      <description>Visa: on-chain agent payments are ~$50K a week, flat for 6-8 months</description>
-      <pubDate>Fri, 27 Nov 2026 15:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Telnyx AI Assistants add WhatsApp Business messaging</title>
-      <link>https://www.martech360.com/news/media-growth/telnyx-ai-assistants-bring-conversational-ai-to-whatsapp-chat</link>
-      <guid isPermaLink="true">https://www.martech360.com/news/media-growth/telnyx-ai-assistants-bring-conversational-ai-to-whatsapp-chat</guid>
-      <category>WhatsApp/Meta dev</category>
-      <description>Telnyx AI Assistants add WhatsApp Business messaging</description>
-      <pubDate>Fri, 27 Nov 2026 15:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>OX Security: 22% of flagged MCP servers carry prompt injection or tool poisoning</title>
-      <link>https://www.ox.security/blog/plug-and-pray-your-ai-agents-are-taking-orders-from-strangers/</link>
-      <guid isPermaLink="true">https://www.ox.security/blog/plug-and-pray-your-ai-agents-are-taking-orders-from-strangers/</guid>
-      <category>file-governance</category>
-      <description>OX Security: 22% of flagged MCP servers carry prompt injection or tool poisoning</description>
-      <pubDate>Fri, 27 Nov 2026 15:20:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
