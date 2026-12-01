@@ -5,7 +5,55 @@
     <link>https://frijolito.app</link>
     <description>Public social news updates from Frijolito's 3-hour digest: agent startups, agent payments, files, WhatsApp/Meta, and model APIs. Short post-ready updates with source links, refreshed every 3 hours, daytime ET.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 09:20:00 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 12:20:00 -0500</lastBuildDate>
+    <item>
+      <title>KERNEL raises $60M Series B to build browser infrastructure for AI agents</title>
+      <link>https://markets.financialcontent.com/pentictonherald/article/bizwire-2026-12-1-kernel-raises-60m-series-b-led-by-lightspeed-to-build-the-best-infrastructure-layer-for-ai-agents-to-use-the-internet</link>
+      <guid isPermaLink="true">https://markets.financialcontent.com/pentictonherald/article/bizwire-2026-12-1-kernel-raises-60m-series-b-led-by-lightspeed-to-build-the-best-infrastructure-layer-for-ai-agents-to-use-the-internet</guid>
+      <category>agent-startup funding</category>
+      <description>KERNEL raised $60M led by Lightspeed to build browser infrastructure for AI agents, at a $600M valuation.</description>
+      <pubDate>Tue, 01 Dec 2026 12:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Flapping Airplanes raises $1B Series A at a reported $6B valuation</title>
+      <link>https://techbytes.app/posts/year-old-ai-lab-flapping-airplanes-raises-1b-at-a/</link>
+      <guid isPermaLink="true">https://techbytes.app/posts/year-old-ai-lab-flapping-airplanes-raises-1b-at-a/</guid>
+      <category>agent-startup funding</category>
+      <description>AI lab Flapping Airplanes raised a $1B Series A at a reported $6B valuation, nine months after its $180M seed.</description>
+      <pubDate>Tue, 01 Dec 2026 12:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Mint launches with $35M to secure enterprise AI agents</title>
+      <link>https://dealroom.co/news/177528-mint-launches-with-35m-to-secure-enterprise-ai-agents/</link>
+      <guid isPermaLink="true">https://dealroom.co/news/177528-mint-launches-with-35m-to-secure-enterprise-ai-agents/</guid>
+      <category>agent-startup funding</category>
+      <description>Mint launched with $35M to discover, monitor, and secure AI agents across enterprise endpoints, SaaS, and cloud.</description>
+      <pubDate>Tue, 01 Dec 2026 12:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Anthropic pauses frontier model releases and delays next pretraining run</title>
+      <link>https://www.infoworld.com/article/4255107/anthropic-pauses-frontier-model-releases-seeks-ai-regulation-2.html</link>
+      <guid isPermaLink="true">https://www.infoworld.com/article/4255107/anthropic-pauses-frontier-model-releases-seeks-ai-regulation-2.html</guid>
+      <category>model APIs</category>
+      <description>Anthropic paused general release of new frontier models and delayed pretraining of its next model until January 2027 at the earliest, saying its misuse classifiers need to improve first.</description>
+      <pubDate>Tue, 01 Dec 2026 12:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>XRP Ledger tops 16.4M AI agent payments as services pass 5,500</title>
+      <link>https://news.bitcoin.com/featured/xrp-ledger-ai-agent-payments-top-16-4-million-as-services-pass-5500/</link>
+      <guid isPermaLink="true">https://news.bitcoin.com/featured/xrp-ledger-ai-agent-payments-top-16-4-million-as-services-pass-5500/</guid>
+      <category>agentic commerce</category>
+      <description>AI agents have now made over 16.4 million payments on the XRP Ledger, settling more than $125,000 through x402, with 5,500+ services listed.</description>
+      <pubDate>Tue, 01 Dec 2026 12:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>WhatsApp rupee billing deadline is Dec 31, 2026 for Indian business accounts</title>
+      <link>https://zerowaitai.com/trending/whatsapp-inr-billing-deadline-31-december-2026</link>
+      <guid isPermaLink="true">https://zerowaitai.com/trending/whatsapp-inr-billing-deadline-31-december-2026</guid>
+      <category>WhatsApp/Meta dev</category>
+      <description>Indian WhatsApp Business accounts must switch to rupee billing by Dec 31, 2026, or Meta will stop delivering their messages from Jan 1.</description>
+      <pubDate>Tue, 01 Dec 2026 12:20:00 -0500</pubDate>
+    </item>
     <item>
       <title>Informatica brings governed data into Microsoft Copilot, Teams and Foundry at Ignite 2026</title>
       <link>https://www.salesforce.com/uk/news/stories/informatica-trusted-enterprise-data-microsoft-collaboration/?bc=OTH</link>
@@ -357,54 +405,6 @@
       <category>model APIs</category>
       <description>DeepMind's Humanity's First Exam: top models score 96-98% once, ~86% every time</description>
       <pubDate>Sat, 28 Nov 2026 09:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Anthropic lets Claude artifacts install as standalone Mac and Windows desktop apps</title>
-      <link>https://www.geeky-gadgets.com/claude-artifacts-6-289-desktop-apps/</link>
-      <guid isPermaLink="true">https://www.geeky-gadgets.com/claude-artifacts-6-289-desktop-apps/</guid>
-      <category>model APIs</category>
-      <description>Anthropic lets Claude artifacts install as standalone Mac and Windows desktop apps</description>
-      <pubDate>Sat, 28 Nov 2026 09:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Maple AI raises $5.3M seed to build AI agents that cannot read your private data</title>
-      <link>https://www.martechai.com/ai-news/maple-ai-raises-53-million-to-build-ai-agents-that-cannot-read-your-private-data-3948.html</link>
-      <guid isPermaLink="true">https://www.martechai.com/ai-news/maple-ai-raises-53-million-to-build-ai-agents-that-cannot-read-your-private-data-3948.html</guid>
-      <category>agent-startup funding</category>
-      <description>Maple AI raises $5.3M seed to build AI agents that cannot read your private data</description>
-      <pubDate>Sat, 28 Nov 2026 09:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>AI2Earn raises $2M seed to build a distributed AI agent workforce network</title>
-      <link>https://opinion.brandwirejournal.com/2026/11/27/ai2earn-raises-us2-million-to-build-the-worlds-largest-distributed-ai-workforce-network/</link>
-      <guid isPermaLink="true">https://opinion.brandwirejournal.com/2026/11/27/ai2earn-raises-us2-million-to-build-the-worlds-largest-distributed-ai-workforce-network/</guid>
-      <category>agent-startup funding</category>
-      <description>AI2Earn raises $2M seed to build a distributed AI agent workforce network</description>
-      <pubDate>Fri, 27 Nov 2026 21:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Z.AI's GLM-5.5 slips to Q1 2027 and Moonshot's Kimi K4 may slide to mid-2027</title>
-      <link>https://insidetelecom.com/us-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development/</link>
-      <guid isPermaLink="true">https://insidetelecom.com/us-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development/</guid>
-      <category>model APIs</category>
-      <description>Z.AI's GLM-5.5 slips to Q1 2027 and Moonshot's Kimi K4 may slide to mid-2027</description>
-      <pubDate>Fri, 27 Nov 2026 21:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Google forces agents onto MCP rails for Workspace from Feb 1, 2027 — and Gmail's server can't send mail</title>
-      <link>https://ai0.news/posts/2026-11-27-daily-digest/</link>
-      <guid isPermaLink="true">https://ai0.news/posts/2026-11-27-daily-digest/</guid>
-      <category>model APIs / agent frameworks</category>
-      <description>Google forces agents onto MCP rails for Workspace from Feb 1, 2027 — and Gmail's server can't send mail</description>
-      <pubDate>Fri, 27 Nov 2026 18:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>DeepMind lets AI agents control part of its compute for Gemini experiments</title>
-      <link>https://the-decoder.com/ai-agents-now-control-part-of-deepminds-compute-for-gemini-experiments-but-recursive-self-improvement-remains-distant/</link>
-      <guid isPermaLink="true">https://the-decoder.com/ai-agents-now-control-part-of-deepminds-compute-for-gemini-experiments-but-recursive-self-improvement-remains-distant/</guid>
-      <category>model APIs</category>
-      <description>DeepMind lets AI agents control part of its compute for Gemini experiments</description>
-      <pubDate>Fri, 27 Nov 2026 18:20:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
