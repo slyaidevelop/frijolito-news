@@ -5,7 +5,39 @@
     <link>https://frijolito.app</link>
     <description>Public social news updates from Frijolito&#x27;s 3-hour digest: agent startups, agent payments, files, WhatsApp/Meta, and model APIs. Short post-ready updates with source links, refreshed every 3 hours, daytime ET.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 18:20:00 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 21:20:00 -0500</lastBuildDate>
+    <item>
+      <title>AWS expands WorkSpaces for AI agents with OIDC auth, Managed MCP and Session Replay</title>
+      <link>https://chargezen.com/blog/aws-workspaces-ai-agents-oidc-session-replay-managed-mcp</link>
+      <guid isPermaLink="true">https://chargezen.com/blog/aws-workspaces-ai-agents-oidc-session-replay-managed-mcp</guid>
+      <category>agent governance</category>
+      <description>AWS expanded WorkSpaces for AI agents at re:Invent with sign-in that inherits the user&#x27;s permissions, managed MCP controls, and a replayable audit trail for every agent action.</description>
+      <pubDate>Tue, 01 Dec 2026 21:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>ServiceNow brings real-time governance to AI agents built on AWS</title>
+      <link>https://newsroom.servicenow.com/press-releases/details/2026/ServiceNow-brings-real-time-governance-and-management-to-AI-agents-built-on-AWS/default.aspx</link>
+      <guid isPermaLink="true">https://newsroom.servicenow.com/press-releases/details/2026/ServiceNow-brings-real-time-governance-and-management-to-AI-agents-built-on-AWS/default.aspx</guid>
+      <category>agent governance</category>
+      <description>ServiceNow connected its AI agent control tower to Amazon Bedrock AgentCore, so companies can set agent policies and act when an agent steps outside them.</description>
+      <pubDate>Tue, 01 Dec 2026 21:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Cursor is now Grok Build as xAI folds the editor into the Grok line</title>
+      <link>https://aitoolsrecap.com/Blog/ai-news-december-01-2026</link>
+      <guid isPermaLink="true">https://aitoolsrecap.com/Blog/ai-news-december-01-2026</guid>
+      <category>model APIs / agent frameworks</category>
+      <description>Cursor has been renamed Grok Build, folding xAI&#x27;s coding editor into the Grok product line alongside Grok Bot and the Grok API.</description>
+      <pubDate>Tue, 01 Dec 2026 21:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>x402 Inc. lets AI agents buy data with JPYC yen stablecoin</title>
+      <link>https://oceanalt.com/en/articles/flash-auto-mx4epu1x-rpb4</link>
+      <guid isPermaLink="true">https://oceanalt.com/en/articles/flash-auto-mx4epu1x-rpb4</guid>
+      <category>agentic commerce rails</category>
+      <description>AI agents can now buy data with Japan&#x27;s yen stablecoin JPYC over x402, merging the purchase and payment into a single request.</description>
+      <pubDate>Tue, 01 Dec 2026 21:20:00 -0500</pubDate>
+    </item>
     <item>
       <title>Zapier opens public beta of agent-built Zaps: AI agents in Claude, ChatGPT and Cursor build, deploy and self-repair workflows</title>
       <link>https://zapier.com/blog/agent-built-zaps/</link>
@@ -373,38 +405,6 @@
       <category>agent infrastructure</category>
       <description>Cloudflare launches Search for Agents: one toggle makes any site searchable by AI agents</description>
       <pubDate>Sun, 29 Nov 2026 12:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>OpenAI launches OpenWorks to fund local AI experts for US small businesses</title>
-      <link>https://medium.com/@btibor91/the-week-in-openai-and-anthropic-news-vp-vnp-shirudo-claude-ship-openworks-week-48-2026-5bcd7fedf390</link>
-      <guid isPermaLink="true">https://medium.com/@btibor91/the-week-in-openai-and-anthropic-news-vp-vnp-shirudo-claude-ship-openworks-week-48-2026-5bcd7fedf390</guid>
-      <category>agent ecosystem</category>
-      <description>OpenAI launches OpenWorks to fund local AI experts for US small businesses</description>
-      <pubDate>Sun, 29 Nov 2026 12:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Meta&#x27;s Muse personal AI agent launches in the UK with 14 local retail and travel partners</title>
-      <link>https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/</link>
-      <guid isPermaLink="true">https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/</guid>
-      <category>WhatsApp/Meta dev</category>
-      <description>Meta&#x27;s Muse personal AI agent launches in the UK with 14 local retail and travel partners</description>
-      <pubDate>Sun, 29 Nov 2026 09:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Elastic launches AlertZero, an agentic SOC layer for Elastic Security 9.6</title>
-      <link>https://www.helpnetsecurity.com/2026/11/24/elastic-security-9-6-features/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/24/elastic-security-9-6-features/</guid>
-      <category>agent governance</category>
-      <description>Elastic launches AlertZero, an agentic SOC layer for Elastic Security 9.6</description>
-      <pubDate>Sun, 29 Nov 2026 09:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Dante Security raises $10M seed to give enterprise AI agents human owners</title>
-      <link>https://www.calcalistech.com/ctechnews/article/h18nob7kml</link>
-      <guid isPermaLink="true">https://www.calcalistech.com/ctechnews/article/h18nob7kml</guid>
-      <category>agent governance</category>
-      <description>Dante Security raises $10M seed to give enterprise AI agents human owners</description>
-      <pubDate>Sat, 28 Nov 2026 21:20:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
