@@ -5,7 +5,23 @@
     <link>https://frijolito.app</link>
     <description>Public social news updates from Frijolito's 3-hour digest: agent startups, agent payments, files, WhatsApp/Meta, and model APIs. Short post-ready updates with source links, refreshed every 3 hours, daytime ET.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 09:20:00 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 12:20:00 -0500</lastBuildDate>
+    <item>
+      <title>Amazon releases Ergo, its first open-weight model for coding and agent work</title>
+      <link>https://www.coindesk.com/markets/2026/12/02/amazon-releases-free-coding-ai-tool-ergo-that-takes-on-anthropic-a-company-it-backs</link>
+      <guid isPermaLink="true">https://www.coindesk.com/markets/2026/12/02/amazon-releases-free-coding-ai-tool-ergo-that-takes-on-anthropic-a-company-it-backs</guid>
+      <category>model APIs / agent frameworks</category>
+      <description>Amazon releases Ergo, its first open-weight model for coding and agent work</description>
+      <pubDate>Wed, 02 Dec 2026 12:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Verona expands agent-native stablecoin verUSD to BNB Chain</title>
+      <link>https://financewire.com/2026/12/02/verona-brings-ai-agent-payments-to-bnb-chain-with-expansion-of-verusd-stablecoin/</link>
+      <guid isPermaLink="true">https://financewire.com/2026/12/02/verona-brings-ai-agent-payments-to-bnb-chain-with-expansion-of-verusd-stablecoin/</guid>
+      <category>agentic commerce rails</category>
+      <description>Verona expands agent-native stablecoin verUSD to BNB Chain</description>
+      <pubDate>Wed, 02 Dec 2026 12:20:00 -0500</pubDate>
+    </item>
     <item>
       <title>Ora emerges from stealth with $75M to adapt the internet for AI agents</title>
       <link>https://markets.financialcontent.com/chroniclejournal/article/accwirecq-2026-12-2-ora-raises-75m-to-adapt-the-internet-for-its-most-important-new-user-the-ai-agent</link>
@@ -388,22 +404,6 @@
       <guid isPermaLink="true">https://6ic.com/news/hoplite-secures-55m-in-seed-funding-to-build-ai-agent-infrastructure</guid>
       <category>agent-startup funding</category>
       <description>Hoplite raised $5.5 million to build cloud infrastructure for running multiple AI coding agents at once, in a seed round led by Stripe's Collison brothers with Paul Graham and Y Combinator backing.</description>
-      <pubDate>Sun, 29 Nov 2026 21:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>nextesy raises $10.4M seed to build AI accounting agents and expand beyond Switzerland</title>
-      <link>https://pulse2.com/nextesy-raises-10-4-million-to-build-ai-accounting-agents-and-expand-beyond-switzerland/</link>
-      <guid isPermaLink="true">https://pulse2.com/nextesy-raises-10-4-million-to-build-ai-accounting-agents-and-expand-beyond-switzerland/</guid>
-      <category>agent-startup funding</category>
-      <description>Swiss startup nextesy raised $10.4 million to build AI agents that handle accounting work like receipts, bookkeeping and year-end closing, and to expand beyond Switzerland.</description>
-      <pubDate>Sun, 29 Nov 2026 21:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Agentic PM 2.18.0 lets one coding agent hand a task to another</title>
-      <link>https://aidomaindata.com/news/2026-11/</link>
-      <guid isPermaLink="true">https://aidomaindata.com/news/2026-11/</guid>
-      <category>model APIs / agent frameworks</category>
-      <description>Agentic PM 2.18.0 lets one coding agent hand a task to another — Claude Code to Codex or the reverse — and bring the answer back into the chat.</description>
       <pubDate>Sun, 29 Nov 2026 21:20:00 -0500</pubDate>
     </item>
   </channel>
