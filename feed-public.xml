@@ -5,7 +5,31 @@
     <link>https://frijolito.app</link>
     <description>Public social news updates from Frijolito's 3-hour digest: agent startups, agent payments, files, WhatsApp/Meta, and model APIs. Short post-ready updates with source links, refreshed every 3 hours, daytime ET.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 12:20:00 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 15:20:00 -0500</lastBuildDate>
+    <item>
+      <title>Jeff Dean's Discovery Loop closes a $1.2B seed round, one of the largest ever</title>
+      <link>https://www.reuters.com/technology/ex-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-12-billion-2026-12-02/</link>
+      <guid isPermaLink="true">https://www.reuters.com/technology/ex-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-12-billion-2026-12-02/</guid>
+      <category>agent-startup funding</category>
+      <description>Former Google chief scientist Jeff Dean's new AI lab, Discovery Loop, closed a $1.2 billion seed round led by Radical Ventures and Khosla Ventures — one of the largest seed rounds ever.</description>
+      <pubDate>Wed, 02 Dec 2026 15:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Narrative exits stealth with $30M for AI compliance agents</title>
+      <link>https://www.businesswire.com/news/home/20261202535319/en/Narrative-Raises-%2430-Million-to-Modernize-Risk-and-Compliance-Across-Regulated-Businesses</link>
+      <guid isPermaLink="true">https://www.businesswire.com/news/home/20261202535319/en/Narrative-Raises-%2430-Million-to-Modernize-Risk-and-Compliance-Across-Regulated-Businesses</guid>
+      <category>agent-startup funding</category>
+      <description>AI startup Narrative came out of stealth with $30 million to build compliance agents for banks and fintechs, with human experts keeping approval on the judgment calls.</description>
+      <pubDate>Wed, 02 Dec 2026 15:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>GovAI raises $10M Series A to put AI agents on local-government paperwork</title>
+      <link>https://www.prnewswire.com/news-releases/govai-raises-18m-to-bring-ai-agents-to-local-governments-across-north-america-302954704.html</link>
+      <guid isPermaLink="true">https://www.prnewswire.com/news-releases/govai-raises-18m-to-bring-ai-agents-to-local-governments-across-north-america-302954704.html</guid>
+      <category>agent-startup funding</category>
+      <description>GovAI raised a $10 million Series A to put AI agents on local-government paperwork — drafting council reports, handling records requests, and fixing PDFs for accessibility.</description>
+      <pubDate>Wed, 02 Dec 2026 15:20:00 -0500</pubDate>
+    </item>
     <item>
       <title>Amazon releases Ergo, its first open-weight model for coding and agent work</title>
       <link>https://www.coindesk.com/markets/2026/12/02/amazon-releases-free-coding-ai-tool-ergo-that-takes-on-anthropic-a-company-it-backs</link>
@@ -381,30 +405,6 @@
       <category>agent-startup funding</category>
       <description>Alike raises $5.5M so Claude Code, Codex and Cursor agents stop duplicating each other's work</description>
       <pubDate>Mon, 30 Nov 2026 09:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Nuvacore raises over $200M at a $2.2B valuation to build a new CPU for AI data centers</title>
-      <link>https://www.reuters.com/legal/transactional/chip-startup-nuvacore-raises-more-than-200-million-22-billion-valuation-build-2026-11-30/</link>
-      <guid isPermaLink="true">https://www.reuters.com/legal/transactional/chip-startup-nuvacore-raises-more-than-200-million-22-billion-valuation-build-2026-11-30/</guid>
-      <category>agent-startup funding</category>
-      <description>Nuvacore raises over $200M at a $2.2B valuation to build a new CPU for AI data centers</description>
-      <pubDate>Mon, 30 Nov 2026 09:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>OpenAI shuts down Agent Builder and Evals from today, Nov 30</title>
-      <link>https://openai.com/index/introducing-agentkit/</link>
-      <guid isPermaLink="true">https://openai.com/index/introducing-agentkit/</guid>
-      <category>model APIs / agent frameworks</category>
-      <description>OpenAI shuts down Agent Builder and Evals from today, Nov 30</description>
-      <pubDate>Mon, 30 Nov 2026 09:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Hoplite raises $5.5M seed to build cloud infrastructure for running multiple AI coding agents</title>
-      <link>https://6ic.com/news/hoplite-secures-55m-in-seed-funding-to-build-ai-agent-infrastructure</link>
-      <guid isPermaLink="true">https://6ic.com/news/hoplite-secures-55m-in-seed-funding-to-build-ai-agent-infrastructure</guid>
-      <category>agent-startup funding</category>
-      <description>Hoplite raised $5.5 million to build cloud infrastructure for running multiple AI coding agents at once, in a seed round led by Stripe's Collison brothers with Paul Graham and Y Combinator backing.</description>
-      <pubDate>Sun, 29 Nov 2026 21:20:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
