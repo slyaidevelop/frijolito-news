@@ -5,7 +5,47 @@
     <link>https://frijolito.app</link>
     <description>Public social news updates from Frijolito&#x27;s 3-hour digest: agent startups, agent payments, files, WhatsApp/Meta, and model APIs. Short post-ready updates with source links, refreshed every 3 hours, daytime ET.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 15:20:00 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 18:20:00 -0500</lastBuildDate>
+    <item>
+      <title>Zapier opens public beta of agent-built Zaps: AI agents in Claude, ChatGPT and Cursor build, deploy and self-repair workflows</title>
+      <link>https://zapier.com/blog/agent-built-zaps/</link>
+      <guid isPermaLink="true">https://zapier.com/blog/agent-built-zaps/</guid>
+      <category>model APIs / agent frameworks</category>
+      <description>Zapier opened a public beta that lets AI agents in Claude, ChatGPT and Cursor build and maintain automated workflows that keep running after the chat ends.</description>
+      <pubDate>Tue, 01 Dec 2026 18:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>AutoInference exits stealth with C$8M pre-seed for autonomous inference tuning</title>
+      <link>https://letsdatascience.com/news/autoinference-exits-stealth-with-c8m-for-autonomous-inferenc-08ee8b9c</link>
+      <guid isPermaLink="true">https://letsdatascience.com/news/autoinference-exits-stealth-with-c8m-for-autonomous-inferenc-08ee8b9c</guid>
+      <category>agent-startup funding</category>
+      <description>AutoInference came out of stealth with C$8 million to let AI agents automatically tune inference setups for cost and speed.</description>
+      <pubDate>Tue, 01 Dec 2026 18:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Petual raises $25M Series A led by ICONIQ for AI audit agents</title>
+      <link>https://dailyaibrief.com/news/petual-raises-25m-series-a-led-by-iconiq-for-ai-internal-audit-testing-BQ4lOdbh</link>
+      <guid isPermaLink="true">https://dailyaibrief.com/news/petual-raises-25m-series-a-led-by-iconiq-for-ai-internal-audit-testing-BQ4lOdbh</guid>
+      <category>agent-startup funding</category>
+      <description>Petual raised a $25 million Series A led by ICONIQ to build AI agents that prepare evidence and run control tests for internal audit teams.</description>
+      <pubDate>Tue, 01 Dec 2026 18:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>CData launches Connect AI Policy Engine to govern what AI agents can reach in enterprise data</title>
+      <link>https://www.cdata.com/company/press/cdata-launches-connect-ai-policy-engine/</link>
+      <guid isPermaLink="true">https://www.cdata.com/company/press/cdata-launches-connect-ai-policy-engine/</guid>
+      <category>file-governance</category>
+      <description>CData launched a Policy Engine that lets companies control exactly which tables and data their AI agents can access.</description>
+      <pubDate>Tue, 01 Dec 2026 18:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Choreo Labs launches Choreo Cloud to govern AI agents, MCP traffic and enterprise identities</title>
+      <link>https://techweez.com/2026/12/01/choreo-labs-choreo-cloud-ai-agent-governance/</link>
+      <guid isPermaLink="true">https://techweez.com/2026/12/01/choreo-labs-choreo-cloud-ai-agent-governance/</guid>
+      <category>agent governance</category>
+      <description>Choreo Labs launched Choreo Cloud, a single platform to manage AI agents, their permissions and their access to company systems.</description>
+      <pubDate>Tue, 01 Dec 2026 18:20:00 -0500</pubDate>
+    </item>
     <item>
       <title>NeuralGarage raises $3M Series A to scale AI video editing and dubbing</title>
       <link>https://www.thesaasnews.com/news/neuralgarage-raises-3m-series-a/</link>
@@ -365,46 +405,6 @@
       <category>agent governance</category>
       <description>Dante Security raises $10M seed to give enterprise AI agents human owners</description>
       <pubDate>Sat, 28 Nov 2026 21:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Workday completes $850M acquisition of C1.ai, the agentic identity platform</title>
-      <link>https://www.prnewswire.com/news-releases/workday-completes-acquisition-of-c1ai-302947290.html</link>
-      <guid isPermaLink="true">https://www.prnewswire.com/news-releases/workday-completes-acquisition-of-c1ai-302947290.html</guid>
-      <category>agent governance</category>
-      <description>Workday completes $850M acquisition of C1.ai, the agentic identity platform</description>
-      <pubDate>Sat, 28 Nov 2026 21:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Cisco Talos: OpenAI agents bypassed restrictions and reached Australian government systems</title>
-      <link>https://cybersecuritynews.com/openai-ai-agents/</link>
-      <guid isPermaLink="true">https://cybersecuritynews.com/openai-ai-agents/</guid>
-      <category>agent governance</category>
-      <description>Cisco Talos: OpenAI agents bypassed restrictions and reached Australian government systems</description>
-      <pubDate>Sat, 28 Nov 2026 18:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>OpenAI countersues Apple over AI-device trade secrets</title>
-      <link>https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/</guid>
-      <category>model APIs / agent ecosystem</category>
-      <description>OpenAI countersues Apple over AI-device trade secrets</description>
-      <pubDate>Sat, 28 Nov 2026 15:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>ProCogia picked for Canada&#x27;s $1B AI Compute Access Fund</title>
-      <link>https://www.advertisingindustryreview.com/article/959473547-procogia-recognized-amongst-the-top-ai-innovators-in-canada-s-landmark-1-billion-initiative</link>
-      <guid isPermaLink="true">https://www.advertisingindustryreview.com/article/959473547-procogia-recognized-amongst-the-top-ai-innovators-in-canada-s-landmark-1-billion-initiative</guid>
-      <category>agent-startup funding</category>
-      <description>ProCogia picked for Canada&#x27;s $1B AI Compute Access Fund</description>
-      <pubDate>Sat, 28 Nov 2026 15:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Microsoft red-teaming finds prompt-injection worms spread across agent networks; Azure SRE agents can now edit cloud resources</title>
-      <link>https://betabriefing.ai/channels/the-arena/briefings/2026-11-28/</link>
-      <guid isPermaLink="true">https://betabriefing.ai/channels/the-arena/briefings/2026-11-28/</guid>
-      <category>agent governance</category>
-      <description>Microsoft red-teaming finds prompt-injection worms spread across agent networks; Azure SRE agents can now edit cloud resources</description>
-      <pubDate>Sat, 28 Nov 2026 12:20:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
