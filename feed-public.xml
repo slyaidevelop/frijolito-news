@@ -5,13 +5,53 @@
     <link>https://frijolito.app</link>
     <description>Public social news updates from Frijolito's 3-hour digest: agent startups, agent payments, files, WhatsApp/Meta, and model APIs. Short post-ready updates with source links, refreshed every 3 hours, daytime ET.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 15:20:00 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 18:20:00 -0500</lastBuildDate>
+    <item>
+      <title>Ai2 opens DR-Tulu2-4B, a 4B open deep-research agent topping 9 of 10 benchmarks</title>
+      <link>https://aiweekly.co/alerts/ai2-opens-4b-dr-tulu-2-tops-9-of-10-open-dr-benchmarks</link>
+      <guid isPermaLink="true">https://aiweekly.co/alerts/ai2-opens-4b-dr-tulu-2-tops-9-of-10-open-dr-benchmarks</guid>
+      <category>model APIs / agent frameworks</category>
+      <description>Ai2 released DR-Tulu2-4B, an open 4B deep-research agent that tops 9 of 10 open benchmarks — nearly matching models 100x its size.</description>
+      <pubDate>Wed, 02 Dec 2026 18:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>FormAssembly adds MCP support for building secure data workflows in Claude, ChatGPT and more</title>
+      <link>https://www.globenewswire.com/news-release/2026/12/02/3413959/0/en/formassembly-adds-mcp-support-for-building-secure-data-workflows-in-claude-chatgpt-and-more.html</link>
+      <guid isPermaLink="true">https://www.globenewswire.com/news-release/2026/12/02/3413959/0/en/formassembly-adds-mcp-support-for-building-secure-data-workflows-in-claude-chatgpt-and-more.html</guid>
+      <category>file-governance / agent file rails</category>
+      <description>FormAssembly added MCP support so teams can build secure, auditable data workflows from plain-language instructions in Claude, ChatGPT, Cursor or Gemini CLI.</description>
+      <pubDate>Wed, 02 Dec 2026 18:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>AWS Greenlight turns plain-language business rules into enforced checks on agent behavior</title>
+      <link>https://insideai.news/news/artificial-intelligence/aws-reinvent-2026-announcements/16401/</link>
+      <guid isPermaLink="true">https://insideai.news/news/artificial-intelligence/aws-reinvent-2026-announcements/16401/</guid>
+      <category>agent governance</category>
+      <description>AWS launched Greenlight at re:Invent, a service that turns plain-language business rules into enforced checks on AI agent behavior — like requiring human approval for refunds above a set amount.</description>
+      <pubDate>Wed, 02 Dec 2026 18:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Esker launches Synergy Agent Studio so finance teams can customize AI agents without code</title>
+      <link>https://wisevoter.com/world/2026/12/02/esker-synergy-agent-studio-finance-ai-agents</link>
+      <guid isPermaLink="true">https://wisevoter.com/world/2026/12/02/esker-synergy-agent-studio-finance-ai-agents</guid>
+      <category>agent governance</category>
+      <description>Esker launched Synergy Agent Studio, letting finance teams customize AI agents without programming — with human sign-off required on sensitive actions.</description>
+      <pubDate>Wed, 02 Dec 2026 18:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Noah Shinn on the Founders podcast: Instinct's bet is trust, not ads</title>
+      <link>http://podwire.ai/podcasts/david-senra/the-10b-ai-assistant-challenging-meta-openai-and-xai-noah-shinn-instinct-ccd5e32e</link>
+      <guid isPermaLink="true">http://podwire.ai/podcasts/david-senra/the-10b-ai-assistant-challenging-meta-openai-and-xai-noah-shinn-instinct-ccd5e32e</guid>
+      <category>Base44/Instinct ecosystem</category>
+      <description>Instinct founder Noah Shinn told the Founders podcast that a personal assistant wins on trust — free, user-aligned, and understandable — not on ads or features.</description>
+      <pubDate>Wed, 02 Dec 2026 18:20:00 -0500</pubDate>
+    </item>
     <item>
       <title>Jeff Dean's Discovery Loop closes a $1.2B seed round, one of the largest ever</title>
       <link>https://www.reuters.com/technology/ex-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-12-billion-2026-12-02/</link>
       <guid isPermaLink="true">https://www.reuters.com/technology/ex-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-12-billion-2026-12-02/</guid>
       <category>agent-startup funding</category>
-      <description>Former Google chief scientist Jeff Dean's new AI lab, Discovery Loop, closed a $1.2 billion seed round led by Radical Ventures and Khosla Ventures — one of the largest seed rounds ever.</description>
+      <description>Jeff Dean's Discovery Loop closes a $1.2B seed round, one of the largest ever</description>
       <pubDate>Wed, 02 Dec 2026 15:20:00 -0500</pubDate>
     </item>
     <item>
@@ -19,7 +59,7 @@
       <link>https://www.businesswire.com/news/home/20261202535319/en/Narrative-Raises-%2430-Million-to-Modernize-Risk-and-Compliance-Across-Regulated-Businesses</link>
       <guid isPermaLink="true">https://www.businesswire.com/news/home/20261202535319/en/Narrative-Raises-%2430-Million-to-Modernize-Risk-and-Compliance-Across-Regulated-Businesses</guid>
       <category>agent-startup funding</category>
-      <description>AI startup Narrative came out of stealth with $30 million to build compliance agents for banks and fintechs, with human experts keeping approval on the judgment calls.</description>
+      <description>Narrative exits stealth with $30M for AI compliance agents</description>
       <pubDate>Wed, 02 Dec 2026 15:20:00 -0500</pubDate>
     </item>
     <item>
@@ -27,7 +67,7 @@
       <link>https://www.prnewswire.com/news-releases/govai-raises-18m-to-bring-ai-agents-to-local-governments-across-north-america-302954704.html</link>
       <guid isPermaLink="true">https://www.prnewswire.com/news-releases/govai-raises-18m-to-bring-ai-agents-to-local-governments-across-north-america-302954704.html</guid>
       <category>agent-startup funding</category>
-      <description>GovAI raised a $10 million Series A to put AI agents on local-government paperwork — drafting council reports, handling records requests, and fixing PDFs for accessibility.</description>
+      <description>GovAI raises $10M Series A to put AI agents on local-government paperwork</description>
       <pubDate>Wed, 02 Dec 2026 15:20:00 -0500</pubDate>
     </item>
     <item>
@@ -365,46 +405,6 @@
       <category>file-governance</category>
       <description>Informatica brings governed data into AWS agent surfaces at re:Invent</description>
       <pubDate>Mon, 30 Nov 2026 12:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Meta moves WhatsApp marketing messages off the Cloud API into a dedicated Marketing Messages API</title>
-      <link>https://anuracode.com/blog/whatsapp-marketing-messages-cloud-api-sunset/</link>
-      <guid isPermaLink="true">https://anuracode.com/blog/whatsapp-marketing-messages-cloud-api-sunset/</guid>
-      <category>WhatsApp/Meta dev</category>
-      <description>Meta moves WhatsApp marketing messages off the Cloud API into a dedicated Marketing Messages API</description>
-      <pubDate>Mon, 30 Nov 2026 12:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Ace Waves raises $10M to scale AI agent operations in the US and UK</title>
-      <link>https://www.unite.ai/ace-waves-secures-10m-round-to-scale-ai-agent-operations-in-us-and-uk/</link>
-      <guid isPermaLink="true">https://www.unite.ai/ace-waves-secures-10m-round-to-scale-ai-agent-operations-in-us-and-uk/</guid>
-      <category>agent-startup funding</category>
-      <description>Ace Waves raises $10M to scale AI agent operations in the US and UK</description>
-      <pubDate>Mon, 30 Nov 2026 09:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Leash Biosciences raises $11M to build training environments for scientific AI</title>
-      <link>https://theaiinsider.tech/2026/11/30/leash-biosciences-raises-11m-to-build-training-environments-for-scientific-ai/</link>
-      <guid isPermaLink="true">https://theaiinsider.tech/2026/11/30/leash-biosciences-raises-11m-to-build-training-environments-for-scientific-ai/</guid>
-      <category>agent-startup funding</category>
-      <description>Leash Biosciences raises $11M to build training environments for scientific AI</description>
-      <pubDate>Mon, 30 Nov 2026 09:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Ripik.ai raises $14M Series B to take industrial vision agents into digital twins and robotics</title>
-      <link>https://biztechindia.com/2026/11/30/ripik-ai-raises-14m-the-round-is-reported-fact-the-traction-numbers-are-the-companys-pitch/</link>
-      <guid isPermaLink="true">https://biztechindia.com/2026/11/30/ripik-ai-raises-14m-the-round-is-reported-fact-the-traction-numbers-are-the-companys-pitch/</guid>
-      <category>agent-startup funding</category>
-      <description>Ripik.ai raises $14M Series B to take industrial vision agents into digital twins and robotics</description>
-      <pubDate>Mon, 30 Nov 2026 09:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Alike raises $5.5M so Claude Code, Codex and Cursor agents stop duplicating each other's work</title>
-      <link>https://runtimewire.com/article/alike-raises-5-5m-to-stop-coding-agents-from-doing-the-same-work-twice</link>
-      <guid isPermaLink="true">https://runtimewire.com/article/alike-raises-5-5m-to-stop-coding-agents-from-doing-the-same-work-twice</guid>
-      <category>agent-startup funding</category>
-      <description>Alike raises $5.5M so Claude Code, Codex and Cursor agents stop duplicating each other's work</description>
-      <pubDate>Mon, 30 Nov 2026 09:20:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
