@@ -2,10 +2,50 @@
 <rss version="2.0">
   <channel>
     <title>Frijolito Public News Updates</title>
-    <link>https://frijolito.app</link>
     <description>Public social news updates from Frijolito's 3-hour digest: agent startups, agent payments, files, WhatsApp/Meta, and model APIs. Short post-ready updates with source links, refreshed every 3 hours, daytime ET.</description>
+    <link>https://frijolito.app</link>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 09:20:00 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 12:20:00 -0500</lastBuildDate>
+    <item>
+      <title>NSA orders immediate post-quantum crypto acceleration after AI labs disclose cryptography discoveries</title>
+      <link>https://www.reuters.com/legal/litigation/why-race-is-protect-encryption-ai-quantum-computers-2026-12-03/</link>
+      <guid isPermaLink="true">https://www.reuters.com/legal/litigation/why-race-is-protect-encryption-ai-quantum-computers-2026-12-03/</guid>
+      <category>model APIs</category>
+      <description>The NSA told national-security systems to move to post-quantum encryption immediately after AI labs disclosed discoveries affecting today's cryptography, with eight major tech companies backing the call.</description>
+      <pubDate>Thu, 03 Dec 2026 12:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Hiverge raises $40M led by Plural, with NVIDIA, for AI agents that discover better algorithms</title>
+      <link>https://techfundingnews.com/hiverge-raises-40m-from-plural-and-nvidia-to-help-businesses-discover-better-algorithms-with-ai-agents/</link>
+      <guid isPermaLink="true">https://techfundingnews.com/hiverge-raises-40m-from-plural-and-nvidia-to-help-businesses-discover-better-algorithms-with-ai-agents/</guid>
+      <category>agent-startup funding</category>
+      <description>Hiverge raised $40M led by Plural, with NVIDIA, to scale AI agents that discover and improve algorithms for industrial and scientific problems.</description>
+      <pubDate>Thu, 03 Dec 2026 12:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>CYREBRO AI raises $25M to become the Agentic SOC OS for MSPs and MSSPs</title>
+      <link>https://venturebeat.com/business/cyrebro-ai-secures-25-million-to-become-the-agentic-soc-os-for-msps-and-mssps</link>
+      <guid isPermaLink="true">https://venturebeat.com/business/cyrebro-ai-secures-25-million-to-become-the-agentic-soc-os-for-msps-and-mssps</guid>
+      <category>agent-startup funding</category>
+      <description>CYREBRO AI raised $25M to turn its security operations platform into an AI-agent system that managed service providers can build their practices on.</description>
+      <pubDate>Thu, 03 Dec 2026 12:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Salesforce expands AIforce with governed MCP Server and per-agent identity</title>
+      <link>https://www.salesforce.com/news/stories/aiforce-ecosystem-announcement/?bc=OTH</link>
+      <guid isPermaLink="true">https://www.salesforce.com/news/stories/aiforce-ecosystem-announcement/?bc=OTH</guid>
+      <category>agent governance</category>
+      <description>Salesforce opened its AIforce ecosystem to Lovable, Replit, Vercel and Gamma, with a governed MCP Server and per-agent identity and observability arriving December 8.</description>
+      <pubDate>Thu, 03 Dec 2026 12:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Base44 adds GitLab two-way sync</title>
+      <link>https://stackpick.app/tool/base44</link>
+      <guid isPermaLink="true">https://stackpick.app/tool/base44</guid>
+      <category>Base44/Instinct ecosystem</category>
+      <description>Base44 added two-way GitLab sync for its apps, matching its existing GitHub integration.</description>
+      <pubDate>Thu, 03 Dec 2026 12:20:00 -0500</pubDate>
+    </item>
     <item>
       <title>Ai2 releases MolmoWeb 2, open visual web agents in 4B, 9B and 27B sizes</title>
       <link>https://www.marktechpost.com/2026/12/02/ai2-molmoweb-2-open-visual-web-agent/</link>
@@ -365,46 +405,6 @@
       <category>file-governance</category>
       <description>Informatica brings governed data into Microsoft Copilot, Teams and Foundry at Ignite 2026</description>
       <pubDate>Tue, 01 Dec 2026 09:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Instinct trends on X as families hand it Black Friday holiday shopping</title>
-      <link>https://i10x.ai/news/instinct-ai-family-gift-tracker-email-privacy-what-to-check</link>
-      <guid isPermaLink="true">https://i10x.ai/news/instinct-ai-family-gift-tracker-email-privacy-what-to-check</guid>
-      <category>Base44/Instinct ecosystem</category>
-      <description>Instinct trends on X as families hand it Black Friday holiday shopping</description>
-      <pubDate>Tue, 01 Dec 2026 09:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Meta splits WhatsApp Business accounts in two; developers face Dec 31 migration deadline</title>
-      <link>https://tumarcaviral.com/en/guides/whatsapp-splits-your-account-in-two-new-account-model/</link>
-      <guid isPermaLink="true">https://tumarcaviral.com/en/guides/whatsapp-splits-your-account-in-two-new-account-model/</guid>
-      <category>WhatsApp/Meta dev</category>
-      <description>Meta splits WhatsApp Business accounts in two; developers face Dec 31 migration deadline</description>
-      <pubDate>Tue, 01 Dec 2026 09:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Wells Fargo: AI agents using your login count as authorized by you</title>
-      <link>https://aiagentstore.ai/ai-agent-news/topic/business-automation</link>
-      <guid isPermaLink="true">https://aiagentstore.ai/ai-agent-news/topic/business-automation</guid>
-      <category>agentic commerce rails</category>
-      <description>Wells Fargo: AI agents using your login count as authorized by you</description>
-      <pubDate>Mon, 30 Nov 2026 21:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Zenity MCP Gateway goes GA: identity, policy and kill-switch for every MCP tool call</title>
-      <link>https://aiagentstore.ai/ai-agent-news/topic/creative-industries</link>
-      <guid isPermaLink="true">https://aiagentstore.ai/ai-agent-news/topic/creative-industries</guid>
-      <category>file-governance</category>
-      <description>Zenity MCP Gateway goes GA: identity, policy and kill-switch for every MCP tool call</description>
-      <pubDate>Mon, 30 Nov 2026 21:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Cournot raises $5M for AI-native oracle; Prefect acquires ThruWire for long-running agent checkpoints</title>
-      <link>https://aiagentsdirectory.com/news/ai-agents-news-brief-funding-new-tools-and-industry-shifts</link>
-      <guid isPermaLink="true">https://aiagentsdirectory.com/news/ai-agents-news-brief-funding-new-tools-and-industry-shifts</guid>
-      <category>agent-startup funding</category>
-      <description>Cournot raises $5M for AI-native oracle; Prefect acquires ThruWire for long-running agent checkpoints</description>
-      <pubDate>Mon, 30 Nov 2026 21:20:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
