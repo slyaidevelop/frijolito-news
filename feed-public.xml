@@ -5,7 +5,47 @@
     <link>https://frijolito.app</link>
     <description>Public social news updates from Frijolito's 3-hour digest: agent startups, agent payments, files, WhatsApp/Meta, and model APIs. Short post-ready updates with source links, refreshed every 3 hours, daytime ET.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 18:20:00 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 21:20:00 -0500</lastBuildDate>
+    <item>
+      <title>Google launches Gemini 4 Live and Live Translate, 3x faster voice with 70+ language translation</title>
+      <link>https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x</link>
+      <guid isPermaLink="true">https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x</guid>
+      <category>model APIs</category>
+      <description>Google launched Gemini 4 Live and Live Translate, cutting voice response time to 0.39 seconds with live translation in 70+ languages.</description>
+      <pubDate>Wed, 02 Dec 2026 21:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>OpenAI's Codex Cloud can now drive a browser and desktop to build and test apps itself</title>
+      <link>https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/</link>
+      <guid isPermaLink="true">https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/</guid>
+      <category>model APIs / agent frameworks</category>
+      <description>OpenAI's Codex Cloud can now drive a browser and desktop inside its cloud VMs, letting it build, click through, and test web apps on its own.</description>
+      <pubDate>Wed, 02 Dec 2026 21:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>CData launches Connect AI Policy Engine to govern what AI agents can reach in enterprise data</title>
+      <link>https://techedgeai.com/cdata-launches-ai-policy-engine-to-govern-enterprise-data-access/</link>
+      <guid isPermaLink="true">https://techedgeai.com/cdata-launches-ai-policy-engine-to-govern-enterprise-data-access/</guid>
+      <category>file-governance</category>
+      <description>CData launched a policy engine that governs what AI agents can reach in enterprise data, checking every query and MCP tool call before it runs.</description>
+      <pubDate>Wed, 02 Dec 2026 21:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>ExtraHop and NVIDIA advance AI safety controls for enterprise agents</title>
+      <link>https://www.businesswire.com/news/home/20261202761859/en/ExtraHop-Advances-AI-Safety-Controls-for-Enterprise-Agents-with-NVIDIA</link>
+      <guid isPermaLink="true">https://www.businesswire.com/news/home/20261202761859/en/ExtraHop-Advances-AI-Safety-Controls-for-Enterprise-Agents-with-NVIDIA</guid>
+      <category>agent governance</category>
+      <description>ExtraHop and NVIDIA are building AI safety controls for enterprise agents, with named owners, least-privilege policies, and the ability to suspend rogue agents.</description>
+      <pubDate>Wed, 02 Dec 2026 21:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>WhatsApp India accounts face Dec 31 INR billing deadline or messages stop Jan 1</title>
+      <link>https://www.conferbot.com/blog/whatsapp-api-india-inr-billing-deadline</link>
+      <guid isPermaLink="true">https://www.conferbot.com/blog/whatsapp-api-india-inr-billing-deadline</guid>
+      <category>WhatsApp/Meta dev</category>
+      <description>Indian businesses on WhatsApp must switch messaging accounts to INR billing by December 31, 2026, or messages stop delivering from January 1.</description>
+      <pubDate>Wed, 02 Dec 2026 21:20:00 -0500</pubDate>
+    </item>
     <item>
       <title>Ai2 opens DR-Tulu2-4B, a 4B open deep-research agent topping 9 of 10 benchmarks</title>
       <link>https://aiweekly.co/alerts/ai2-opens-4b-dr-tulu-2-tops-9-of-10-open-dr-benchmarks</link>
@@ -365,46 +405,6 @@
       <category>file-governance</category>
       <description>Your coding agent's sandbox won't save you: locking down skills, MCP servers and local models</description>
       <pubDate>Mon, 30 Nov 2026 18:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Vuon raises $10M seed to verify AI agents' work</title>
-      <link>https://dealroom.co/news/177175-ex-stripe-engineers-raise-10m-to-keep-ai-agents-in-line/</link>
-      <guid isPermaLink="true">https://dealroom.co/news/177175-ex-stripe-engineers-raise-10m-to-keep-ai-agents-in-line/</guid>
-      <category>agent-startup funding</category>
-      <description>Vuon raises $10M seed to verify AI agents' work</description>
-      <pubDate>Mon, 30 Nov 2026 15:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Sqwish Labs raises $3M pre-seed for models trained on teams' own decisions</title>
-      <link>https://pulse2.com/sqwish-labs-raises-3-million-to-build-ai-models-teams-can-train-on-their-own-decisions/</link>
-      <guid isPermaLink="true">https://pulse2.com/sqwish-labs-raises-3-million-to-build-ai-models-teams-can-train-on-their-own-decisions/</guid>
-      <category>agent-startup funding</category>
-      <description>Sqwish Labs raises $3M pre-seed for models trained on teams' own decisions</description>
-      <pubDate>Mon, 30 Nov 2026 15:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Pragmatik Labs raises funding at a $5 billion valuation</title>
-      <link>https://www.finsmes.com/2026/11/pragmatik-labs-raises-funding-at-5-billion-valuation.html</link>
-      <guid isPermaLink="true">https://www.finsmes.com/2026/11/pragmatik-labs-raises-funding-at-5-billion-valuation.html</guid>
-      <category>agent-startup funding</category>
-      <description>Pragmatik Labs raises funding at a $5 billion valuation</description>
-      <pubDate>Mon, 30 Nov 2026 15:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Nov 30 shutdown day: Claude Sonnet 4.5 retires, OpenAI closes Agent Builder, Antigravity drops five models</title>
-      <link>https://gptonline.ai/openai-anthropic-google-retire-ai-tools-november-30/</link>
-      <guid isPermaLink="true">https://gptonline.ai/openai-anthropic-google-retire-ai-tools-november-30/</guid>
-      <category>model APIs / agent frameworks</category>
-      <description>Nov 30 shutdown day: Claude Sonnet 4.5 retires, OpenAI closes Agent Builder, Antigravity drops five models</description>
-      <pubDate>Mon, 30 Nov 2026 12:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Informatica brings governed data into AWS agent surfaces at re:Invent</title>
-      <link>https://www.salesforce.com/news/stories/informatica-aws-enterprise-ai-workflows/?bc=OTH</link>
-      <guid isPermaLink="true">https://www.salesforce.com/news/stories/informatica-aws-enterprise-ai-workflows/?bc=OTH</guid>
-      <category>file-governance</category>
-      <description>Informatica brings governed data into AWS agent surfaces at re:Invent</description>
-      <pubDate>Mon, 30 Nov 2026 12:20:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
