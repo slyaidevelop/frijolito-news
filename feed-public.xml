@@ -5,7 +5,31 @@
     <link>https://frijolito.app</link>
     <description>Public social news updates from Frijolito's 3-hour digest: agent startups, agent payments, files, WhatsApp/Meta, and model APIs. Short post-ready updates with source links, refreshed every 3 hours, daytime ET.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 21:20:00 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 09:20:00 -0500</lastBuildDate>
+    <item>
+      <title>Ai2 releases MolmoWeb 2, open visual web agents in 4B, 9B and 27B sizes</title>
+      <link>https://www.marktechpost.com/2026/12/02/ai2-molmoweb-2-open-visual-web-agent/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/02/ai2-molmoweb-2-open-visual-web-agent/</guid>
+      <category>model APIs / agent frameworks</category>
+      <description>Ai2 released MolmoWeb 2, a family of open visual web agents in 4B, 9B and 27B sizes, with open weights, training data and code under Apache 2.0.</description>
+      <pubDate>Thu, 03 Dec 2026 09:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>OpenAI announces GPT-6.2 Cyber, its next security model, with early access via API, Codex and Bedrock</title>
+      <link>https://openai.com/index/openai-aws-reinvent-2026/</link>
+      <guid isPermaLink="true">https://openai.com/index/openai-aws-reinvent-2026/</guid>
+      <category>model APIs</category>
+      <description>OpenAI announced GPT-6.2 Cyber, its next cybersecurity model, with early access for vetted security teams through its API, Codex and Amazon Bedrock.</description>
+      <pubDate>Thu, 03 Dec 2026 09:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Microsoft Research publishes Freehand, a minimal open-source agent harness</title>
+      <link>https://windowsforum.com/news/microsoft-research-freehand-ai-agent-harness-claims-lower-costs-but-lacks-sandbox-and-native-windows-support.455099/</link>
+      <guid isPermaLink="true">https://windowsforum.com/news/microsoft-research-freehand-ai-agent-harness-claims-lower-costs-but-lacks-sandbox-and-native-windows-support.455099/</guid>
+      <category>model APIs / agent frameworks</category>
+      <description>Microsoft Research published Freehand, an open-source agent harness that strips the wrapper down to four basic primitives and a short runtime prompt.</description>
+      <pubDate>Thu, 03 Dec 2026 09:20:00 -0500</pubDate>
+    </item>
     <item>
       <title>Google launches Gemini 4 Live and Live Translate, 3x faster voice with 70+ language translation</title>
       <link>https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x</link>
@@ -381,30 +405,6 @@
       <category>agent-startup funding</category>
       <description>Cournot raises $5M for AI-native oracle; Prefect acquires ThruWire for long-running agent checkpoints</description>
       <pubDate>Mon, 30 Nov 2026 21:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Rival Security exits stealth with $10M seed for pay-per-success AI security agents</title>
-      <link>https://dealroom.co/news/177118-rival-exits-stealth-with-10m-to-build-defensive-ai-agent-swarms/</link>
-      <guid isPermaLink="true">https://dealroom.co/news/177118-rival-exits-stealth-with-10m-to-build-defensive-ai-agent-swarms/</guid>
-      <category>agent-startup funding</category>
-      <description>Rival Security exits stealth with $10M seed for pay-per-success AI security agents</description>
-      <pubDate>Mon, 30 Nov 2026 18:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Now Vision raises €2M pre-seed for AI agents that monitor construction sites</title>
-      <link>https://www.sesamers.com/funding/now-vision-raises-2m-pre-seed-construction-site-monitoring/</link>
-      <guid isPermaLink="true">https://www.sesamers.com/funding/now-vision-raises-2m-pre-seed-construction-site-monitoring/</guid>
-      <category>agent-startup funding</category>
-      <description>Now Vision raises €2M pre-seed for AI agents that monitor construction sites</description>
-      <pubDate>Mon, 30 Nov 2026 18:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Your coding agent's sandbox won't save you: locking down skills, MCP servers and local models</title>
-      <link>https://dev.to/nareshh74/your-coding-agents-sandbox-wont-save-you-locking-down-agent-skills-mcp-servers-and-local-gguf-2io8</link>
-      <guid isPermaLink="true">https://dev.to/nareshh74/your-coding-agents-sandbox-wont-save-you-locking-down-agent-skills-mcp-servers-and-local-gguf-2io8</guid>
-      <category>file-governance</category>
-      <description>Your coding agent's sandbox won't save you: locking down skills, MCP servers and local models</description>
-      <pubDate>Mon, 30 Nov 2026 18:20:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
