@@ -5,7 +5,47 @@
     <description>Public social news updates from Frijolito's 3-hour digest: agent startups, agent payments, files, WhatsApp/Meta, and model APIs. Short post-ready updates with source links, refreshed every 3 hours, daytime ET.</description>
     <link>https://frijolito.app</link>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 12:20:00 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 15:20:00 -0500</lastBuildDate>
+    <item>
+      <title>Baseten raises $3B Series G at $26B/$30B valuations to run AI models for enterprises</title>
+      <link>https://markets.financialcontent.com/stocks/article/gnwcq-2026-12-3-baseten-raises-3-billion-to-help-companies-build-durable-intelligence</link>
+      <guid isPermaLink="true">https://markets.financialcontent.com/stocks/article/gnwcq-2026-12-3-baseten-raises-3-billion-to-help-companies-build-durable-intelligence</guid>
+      <category>agent-startup funding</category>
+      <description>Baseten raised $3 billion in Series G financing at $26B and $30B valuations to help companies run AI models, with Nvidia among the investors.</description>
+      <pubDate>Thu, 03 Dec 2026 15:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>OpenAI and SpaceX agree to keep GPT-6 models in Grok Build</title>
+      <link>https://sobasically.ai/topics/developer-tools/</link>
+      <guid isPermaLink="true">https://sobasically.ai/topics/developer-tools/</guid>
+      <category>model APIs / agent frameworks</category>
+      <description>OpenAI and SpaceX agreed to keep GPT-6 models available in Grok Build, the coding tool formerly known as Cursor.</description>
+      <pubDate>Thu, 03 Dec 2026 15:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>OpenAI introduces GPT-6.2 Cyber, a security model in early access on API, Codex and Bedrock</title>
+      <link>https://arun477.github.io/feed/release/</link>
+      <guid isPermaLink="true">https://arun477.github.io/feed/release/</guid>
+      <category>model APIs</category>
+      <description>OpenAI introduced GPT-6.2 Cyber, a security-focused model in early access on its API, Codex and Amazon Bedrock.</description>
+      <pubDate>Thu, 03 Dec 2026 15:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Isomorph raises $3.5M to secure AI-built enterprise apps and agents</title>
+      <link>https://dealroom.co/news/178382-isomorph-raises-3-5m-to-secure-ai-built-enterprise-apps/</link>
+      <guid isPermaLink="true">https://dealroom.co/news/178382-isomorph-raises-3-5m-to-secure-ai-built-enterprise-apps/</guid>
+      <category>agent governance</category>
+      <description>Isomorph raised $3.5M led by RTP Global to secure and govern AI-built apps and agents inside companies' own clouds.</description>
+      <pubDate>Thu, 03 Dec 2026 15:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Aside raises $6M seed for a browser with block-resistant personal AI assistants</title>
+      <link>https://dealroom.co/news/178482-aside-raises-6m-for-an-ai-browser-assistant-built-to-beat-bot-blockers/</link>
+      <guid isPermaLink="true">https://dealroom.co/news/178482-aside-raises-6m-for-an-ai-browser-assistant-built-to-beat-bot-blockers/</guid>
+      <category>agent-startup funding</category>
+      <description>Aside raised $6M in seed funding to build a browser with personal AI assistants that keep working even when sites try to block bots.</description>
+      <pubDate>Thu, 03 Dec 2026 15:20:00 -0500</pubDate>
+    </item>
     <item>
       <title>NSA orders immediate post-quantum crypto acceleration after AI labs disclose cryptography discoveries</title>
       <link>https://www.reuters.com/legal/litigation/why-race-is-protect-encryption-ai-quantum-computers-2026-12-03/</link>
@@ -365,46 +405,6 @@
       <category>agent-startup funding</category>
       <description>Flapping Airplanes raises $1B Series A at a reported $6B valuation</description>
       <pubDate>Tue, 01 Dec 2026 12:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Mint launches with $35M to secure enterprise AI agents</title>
-      <link>https://dealroom.co/news/177528-mint-launches-with-35m-to-secure-enterprise-ai-agents/</link>
-      <guid isPermaLink="true">https://dealroom.co/news/177528-mint-launches-with-35m-to-secure-enterprise-ai-agents/</guid>
-      <category>agent-startup funding</category>
-      <description>Mint launches with $35M to secure enterprise AI agents</description>
-      <pubDate>Tue, 01 Dec 2026 12:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Anthropic pauses frontier model releases and delays next pretraining run</title>
-      <link>https://www.infoworld.com/article/4255107/anthropic-pauses-frontier-model-releases-seeks-ai-regulation-2.html</link>
-      <guid isPermaLink="true">https://www.infoworld.com/article/4255107/anthropic-pauses-frontier-model-releases-seeks-ai-regulation-2.html</guid>
-      <category>model APIs</category>
-      <description>Anthropic pauses frontier model releases and delays next pretraining run</description>
-      <pubDate>Tue, 01 Dec 2026 12:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>XRP Ledger tops 16.4M AI agent payments as services pass 5,500</title>
-      <link>https://news.bitcoin.com/featured/xrp-ledger-ai-agent-payments-top-16-4-million-as-services-pass-5500/</link>
-      <guid isPermaLink="true">https://news.bitcoin.com/featured/xrp-ledger-ai-agent-payments-top-16-4-million-as-services-pass-5500/</guid>
-      <category>agentic commerce</category>
-      <description>XRP Ledger tops 16.4M AI agent payments as services pass 5,500</description>
-      <pubDate>Tue, 01 Dec 2026 12:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>WhatsApp rupee billing deadline is Dec 31, 2026 for Indian business accounts</title>
-      <link>https://zerowaitai.com/trending/whatsapp-inr-billing-deadline-31-december-2026</link>
-      <guid isPermaLink="true">https://zerowaitai.com/trending/whatsapp-inr-billing-deadline-31-december-2026</guid>
-      <category>WhatsApp/Meta dev</category>
-      <description>WhatsApp rupee billing deadline is Dec 31, 2026 for Indian business accounts</description>
-      <pubDate>Tue, 01 Dec 2026 12:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Informatica brings governed data into Microsoft Copilot, Teams and Foundry at Ignite 2026</title>
-      <link>https://www.salesforce.com/uk/news/stories/informatica-trusted-enterprise-data-microsoft-collaboration/?bc=OTH</link>
-      <guid isPermaLink="true">https://www.salesforce.com/uk/news/stories/informatica-trusted-enterprise-data-microsoft-collaboration/?bc=OTH</guid>
-      <category>file-governance</category>
-      <description>Informatica brings governed data into Microsoft Copilot, Teams and Foundry at Ignite 2026</description>
-      <pubDate>Tue, 01 Dec 2026 09:20:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
