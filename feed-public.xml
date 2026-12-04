@@ -5,7 +5,31 @@
     <link>https://frijolito.app</link>
     <description>Public social news updates from Frijolito's 3-hour digest: agent startups, agent payments, files, WhatsApp/Meta, and model APIs. Short post-ready updates with source links, refreshed every 3 hours, daytime ET.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 09:20:00 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 12:20:00 -0500</lastBuildDate>
+    <item>
+      <title>Outset raises $80M Series C to bring customer understanding into every decision</title>
+      <link>https://www.cxnetwork.com/cx-experience/news/every-cx-start-up-funding-deal-you-need-to-know-december-4</link>
+      <guid isPermaLink="true">https://www.cxnetwork.com/cx-experience/news/every-cx-start-up-funding-deal-you-need-to-know-december-4</guid>
+      <category>agent-startup funding</category>
+      <description>Outset raises $80M Series C to bring customer understanding into every decision</description>
+      <pubDate>Fri, 04 Dec 2026 12:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Gemini lets agents swap system rules mid-chat; Anthropic ships honeytokens and a Terraform provider</title>
+      <link>https://mer.vin/news/qwen4-gemini-mid-chat-honeytokens-4-december-2026/</link>
+      <guid isPermaLink="true">https://mer.vin/news/qwen4-gemini-mid-chat-honeytokens-4-december-2026/</guid>
+      <category>model APIs</category>
+      <description>Gemini lets agents swap system rules mid-chat; Anthropic ships honeytokens and a Terraform provider</description>
+      <pubDate>Fri, 04 Dec 2026 12:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>OpenAI shuts GPT-5 and o3 on Dec 11; GitHub retires Copilot models Dec 14; Gemini CLI CVE disclosed</title>
+      <link>https://zinbiel.net/daily-ai-engineering-brief-2026-12-04/</link>
+      <guid isPermaLink="true">https://zinbiel.net/daily-ai-engineering-brief-2026-12-04/</guid>
+      <category>model APIs / agent frameworks</category>
+      <description>OpenAI shuts GPT-5 and o3 on Dec 11; GitHub retires Copilot models Dec 14; Gemini CLI CVE disclosed</description>
+      <pubDate>Fri, 04 Dec 2026 12:20:00 -0500</pubDate>
+    </item>
     <item>
       <title>MiniMax launches M4, a 2.74T-parameter model at $0.80 per 1M tokens</title>
       <link>https://af.net/realtime/minimax-launches-2-74t-parameter-m4-model-at-0-80-per-million-tokens/</link>
@@ -381,30 +405,6 @@
       <category>agentic commerce rails</category>
       <description>x402 Inc. lets AI agents buy data with JPYC yen stablecoin</description>
       <pubDate>Tue, 01 Dec 2026 21:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Zapier opens public beta of agent-built Zaps: AI agents in Claude, ChatGPT and Cursor build, deploy and self-repair workflows</title>
-      <link>https://zapier.com/blog/agent-built-zaps/</link>
-      <guid isPermaLink="true">https://zapier.com/blog/agent-built-zaps/</guid>
-      <category>model APIs / agent frameworks</category>
-      <description>Zapier opens public beta of agent-built Zaps: AI agents in Claude, ChatGPT and Cursor build, deploy and self-repair workflows</description>
-      <pubDate>Tue, 01 Dec 2026 18:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>AutoInference exits stealth with C$8M pre-seed for autonomous inference tuning</title>
-      <link>https://letsdatascience.com/news/autoinference-exits-stealth-with-c8m-for-autonomous-inferenc-08ee8b9c</link>
-      <guid isPermaLink="true">https://letsdatascience.com/news/autoinference-exits-stealth-with-c8m-for-autonomous-inferenc-08ee8b9c</guid>
-      <category>agent-startup funding</category>
-      <description>AutoInference exits stealth with C$8M pre-seed for autonomous inference tuning</description>
-      <pubDate>Tue, 01 Dec 2026 18:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Petual raises $25M Series A led by ICONIQ for AI audit agents</title>
-      <link>https://dailyaibrief.com/news/petual-raises-25m-series-a-led-by-iconiq-for-ai-internal-audit-testing-BQ4lOdbh</link>
-      <guid isPermaLink="true">https://dailyaibrief.com/news/petual-raises-25m-series-a-led-by-iconiq-for-ai-internal-audit-testing-BQ4lOdbh</guid>
-      <category>agent-startup funding</category>
-      <description>Petual raises $25M Series A led by ICONIQ for AI audit agents</description>
-      <pubDate>Tue, 01 Dec 2026 18:20:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
