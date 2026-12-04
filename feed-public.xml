@@ -5,7 +5,39 @@
     <description>Public social news updates from Frijolito's 3-hour digest: agent startups, agent payments, files, WhatsApp/Meta, and model APIs. Short post-ready updates with source links, refreshed every 3 hours, daytime ET.</description>
     <link>https://frijolito.app</link>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 15:20:00 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 18:20:00 -0500</lastBuildDate>
+    <item>
+      <title>Cognition raises over $3B at a $78B valuation, up from $48B in September</title>
+      <link>https://www.reuters.com/business/ai-startup-cognition-valued-78-billion-3-billion-funding-round-2026-12-03/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/ai-startup-cognition-valued-78-billion-3-billion-funding-round-2026-12-03/</guid>
+      <category>agent-startup funding</category>
+      <description>Cognition, the maker of coding agent Devin, raised over $3 billion at a $78 billion valuation, up from $48 billion just three months ago.</description>
+      <pubDate>Thu, 03 Dec 2026 18:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>OpenAI and SpaceX reach deal keeping GPT-6 models in Grok Build</title>
+      <link>https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/</link>
+      <guid isPermaLink="true">https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/</guid>
+      <category>model APIs / agent frameworks</category>
+      <description>OpenAI and SpaceX reached a deal to keep GPT-6 models, including Astra, available in Grok Build, the coding tool formerly known as Cursor.</description>
+      <pubDate>Thu, 03 Dec 2026 18:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Choreo Labs launches Choreo Cloud to govern AI agents, MCP traffic and enterprise identities</title>
+      <link>https://techitupme.com/choreo-labs-launches-choreo-cloud-for-ai-governance/</link>
+      <guid isPermaLink="true">https://techitupme.com/choreo-labs-launches-choreo-cloud-for-ai-governance/</guid>
+      <category>agent governance</category>
+      <description>Choreo Labs launched Choreo Cloud, a platform that governs AI agents, MCP traffic, APIs and enterprise identities from one place on AWS.</description>
+      <pubDate>Thu, 03 Dec 2026 18:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Resolvd raises $7M seed to deploy an AI workforce in hospital supply chains</title>
+      <link>https://www.beckershospitalreview.com/supply-chain/supply-chain-startup-raises-7m-to-deploy-ai-workforce/</link>
+      <guid isPermaLink="true">https://www.beckershospitalreview.com/supply-chain/supply-chain-startup-raises-7m-to-deploy-ai-workforce/</guid>
+      <category>agent-startup funding</category>
+      <description>Resolvd raised $7 million in seed funding to deploy AI agents that find and recover lost savings in hospital supply chains.</description>
+      <pubDate>Thu, 03 Dec 2026 18:20:00 -0500</pubDate>
+    </item>
     <item>
       <title>Baseten raises $3B Series G at $26B/$30B valuations to run AI models for enterprises</title>
       <link>https://markets.financialcontent.com/stocks/article/gnwcq-2026-12-3-baseten-raises-3-billion-to-help-companies-build-durable-intelligence</link>
@@ -91,7 +123,7 @@
       <link>https://www.marktechpost.com/2026/12/02/ai2-molmoweb-2-open-visual-web-agent/</link>
       <guid isPermaLink="true">https://www.marktechpost.com/2026/12/02/ai2-molmoweb-2-open-visual-web-agent/</guid>
       <category>model APIs / agent frameworks</category>
-      <description>Ai2 released MolmoWeb 2, a family of open visual web agents in 4B, 9B and 27B sizes, with open weights, training data and code under Apache 2.0.</description>
+      <description>Ai2 releases MolmoWeb 2, open visual web agents in 4B, 9B and 27B sizes</description>
       <pubDate>Thu, 03 Dec 2026 09:20:00 -0500</pubDate>
     </item>
     <item>
@@ -99,7 +131,7 @@
       <link>https://openai.com/index/openai-aws-reinvent-2026/</link>
       <guid isPermaLink="true">https://openai.com/index/openai-aws-reinvent-2026/</guid>
       <category>model APIs</category>
-      <description>OpenAI announced GPT-6.2 Cyber, its next cybersecurity model, with early access for vetted security teams through its API, Codex and Amazon Bedrock.</description>
+      <description>OpenAI announces GPT-6.2 Cyber, its next security model, with early access via API, Codex and Bedrock</description>
       <pubDate>Thu, 03 Dec 2026 09:20:00 -0500</pubDate>
     </item>
     <item>
@@ -107,7 +139,7 @@
       <link>https://windowsforum.com/news/microsoft-research-freehand-ai-agent-harness-claims-lower-costs-but-lacks-sandbox-and-native-windows-support.455099/</link>
       <guid isPermaLink="true">https://windowsforum.com/news/microsoft-research-freehand-ai-agent-harness-claims-lower-costs-but-lacks-sandbox-and-native-windows-support.455099/</guid>
       <category>model APIs / agent frameworks</category>
-      <description>Microsoft Research published Freehand, an open-source agent harness that strips the wrapper down to four basic primitives and a short runtime prompt.</description>
+      <description>Microsoft Research publishes Freehand, a minimal open-source agent harness</description>
       <pubDate>Thu, 03 Dec 2026 09:20:00 -0500</pubDate>
     </item>
     <item>
@@ -115,7 +147,7 @@
       <link>https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x</link>
       <guid isPermaLink="true">https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x</guid>
       <category>model APIs</category>
-      <description>Google launched Gemini 4 Live and Live Translate, cutting voice response time to 0.39 seconds with live translation in 70+ languages.</description>
+      <description>Google launches Gemini 4 Live and Live Translate, 3x faster voice with 70+ language translation</description>
       <pubDate>Wed, 02 Dec 2026 21:20:00 -0500</pubDate>
     </item>
     <item>
@@ -123,7 +155,7 @@
       <link>https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/</link>
       <guid isPermaLink="true">https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/</guid>
       <category>model APIs / agent frameworks</category>
-      <description>OpenAI's Codex Cloud can now drive a browser and desktop inside its cloud VMs, letting it build, click through, and test web apps on its own.</description>
+      <description>OpenAI's Codex Cloud can now drive a browser and desktop to build and test apps itself</description>
       <pubDate>Wed, 02 Dec 2026 21:20:00 -0500</pubDate>
     </item>
     <item>
@@ -131,7 +163,7 @@
       <link>https://techedgeai.com/cdata-launches-ai-policy-engine-to-govern-enterprise-data-access/</link>
       <guid isPermaLink="true">https://techedgeai.com/cdata-launches-ai-policy-engine-to-govern-enterprise-data-access/</guid>
       <category>file-governance</category>
-      <description>CData launched a policy engine that governs what AI agents can reach in enterprise data, checking every query and MCP tool call before it runs.</description>
+      <description>CData launches Connect AI Policy Engine to govern what AI agents can reach in enterprise data</description>
       <pubDate>Wed, 02 Dec 2026 21:20:00 -0500</pubDate>
     </item>
     <item>
@@ -139,7 +171,7 @@
       <link>https://www.businesswire.com/news/home/20261202761859/en/ExtraHop-Advances-AI-Safety-Controls-for-Enterprise-Agents-with-NVIDIA</link>
       <guid isPermaLink="true">https://www.businesswire.com/news/home/20261202761859/en/ExtraHop-Advances-AI-Safety-Controls-for-Enterprise-Agents-with-NVIDIA</guid>
       <category>agent governance</category>
-      <description>ExtraHop and NVIDIA are building AI safety controls for enterprise agents, with named owners, least-privilege policies, and the ability to suspend rogue agents.</description>
+      <description>ExtraHop and NVIDIA advance AI safety controls for enterprise agents</description>
       <pubDate>Wed, 02 Dec 2026 21:20:00 -0500</pubDate>
     </item>
     <item>
@@ -147,7 +179,7 @@
       <link>https://www.conferbot.com/blog/whatsapp-api-india-inr-billing-deadline</link>
       <guid isPermaLink="true">https://www.conferbot.com/blog/whatsapp-api-india-inr-billing-deadline</guid>
       <category>WhatsApp/Meta dev</category>
-      <description>Indian businesses on WhatsApp must switch messaging accounts to INR billing by December 31, 2026, or messages stop delivering from January 1.</description>
+      <description>WhatsApp India accounts face Dec 31 INR billing deadline or messages stop Jan 1</description>
       <pubDate>Wed, 02 Dec 2026 21:20:00 -0500</pubDate>
     </item>
     <item>
@@ -155,7 +187,7 @@
       <link>https://aiweekly.co/alerts/ai2-opens-4b-dr-tulu-2-tops-9-of-10-open-dr-benchmarks</link>
       <guid isPermaLink="true">https://aiweekly.co/alerts/ai2-opens-4b-dr-tulu-2-tops-9-of-10-open-dr-benchmarks</guid>
       <category>model APIs / agent frameworks</category>
-      <description>Ai2 released DR-Tulu2-4B, an open 4B deep-research agent that tops 9 of 10 open benchmarks — nearly matching models 100x its size.</description>
+      <description>Ai2 opens DR-Tulu2-4B, a 4B open deep-research agent topping 9 of 10 benchmarks</description>
       <pubDate>Wed, 02 Dec 2026 18:20:00 -0500</pubDate>
     </item>
     <item>
@@ -163,7 +195,7 @@
       <link>https://www.globenewswire.com/news-release/2026/12/02/3413959/0/en/formassembly-adds-mcp-support-for-building-secure-data-workflows-in-claude-chatgpt-and-more.html</link>
       <guid isPermaLink="true">https://www.globenewswire.com/news-release/2026/12/02/3413959/0/en/formassembly-adds-mcp-support-for-building-secure-data-workflows-in-claude-chatgpt-and-more.html</guid>
       <category>file-governance / agent file rails</category>
-      <description>FormAssembly added MCP support so teams can build secure, auditable data workflows from plain-language instructions in Claude, ChatGPT, Cursor or Gemini CLI.</description>
+      <description>FormAssembly adds MCP support for building secure data workflows in Claude, ChatGPT and more</description>
       <pubDate>Wed, 02 Dec 2026 18:20:00 -0500</pubDate>
     </item>
     <item>
@@ -171,7 +203,7 @@
       <link>https://insideai.news/news/artificial-intelligence/aws-reinvent-2026-announcements/16401/</link>
       <guid isPermaLink="true">https://insideai.news/news/artificial-intelligence/aws-reinvent-2026-announcements/16401/</guid>
       <category>agent governance</category>
-      <description>AWS launched Greenlight at re:Invent, a service that turns plain-language business rules into enforced checks on AI agent behavior — like requiring human approval for refunds above a set amount.</description>
+      <description>AWS Greenlight turns plain-language business rules into enforced checks on agent behavior</description>
       <pubDate>Wed, 02 Dec 2026 18:20:00 -0500</pubDate>
     </item>
     <item>
@@ -179,7 +211,7 @@
       <link>https://wisevoter.com/world/2026/12/02/esker-synergy-agent-studio-finance-ai-agents</link>
       <guid isPermaLink="true">https://wisevoter.com/world/2026/12/02/esker-synergy-agent-studio-finance-ai-agents</guid>
       <category>agent governance</category>
-      <description>Esker launched Synergy Agent Studio, letting finance teams customize AI agents without programming — with human sign-off required on sensitive actions.</description>
+      <description>Esker launches Synergy Agent Studio so finance teams can customize AI agents without code</description>
       <pubDate>Wed, 02 Dec 2026 18:20:00 -0500</pubDate>
     </item>
     <item>
@@ -187,7 +219,7 @@
       <link>http://podwire.ai/podcasts/david-senra/the-10b-ai-assistant-challenging-meta-openai-and-xai-noah-shinn-instinct-ccd5e32e</link>
       <guid isPermaLink="true">http://podwire.ai/podcasts/david-senra/the-10b-ai-assistant-challenging-meta-openai-and-xai-noah-shinn-instinct-ccd5e32e</guid>
       <category>Base44/Instinct ecosystem</category>
-      <description>Instinct founder Noah Shinn told the Founders podcast that a personal assistant wins on trust — free, user-aligned, and understandable — not on ads or features.</description>
+      <description>Noah Shinn on the Founders podcast: Instinct's bet is trust, not ads</description>
       <pubDate>Wed, 02 Dec 2026 18:20:00 -0500</pubDate>
     </item>
     <item>
@@ -235,7 +267,7 @@
       <link>https://markets.financialcontent.com/chroniclejournal/article/accwirecq-2026-12-2-ora-raises-75m-to-adapt-the-internet-for-its-most-important-new-user-the-ai-agent</link>
       <guid isPermaLink="true">https://markets.financialcontent.com/chroniclejournal/article/accwirecq-2026-12-2-ora-raises-75m-to-adapt-the-internet-for-its-most-important-new-user-the-ai-agent</guid>
       <category>agent-startup funding</category>
-      <description>Ora emerged from stealth with $75M in funding to rebuild the internet for AI agents, backed by Sequoia, Index Ventures and Bessemer.</description>
+      <description>Ora emerges from stealth with $75M to adapt the internet for AI agents</description>
       <pubDate>Wed, 02 Dec 2026 09:20:00 -0500</pubDate>
     </item>
     <item>
@@ -243,7 +275,7 @@
       <link>https://www.thesaasnews.com/news/augment-raises-100m-series-b/</link>
       <guid isPermaLink="true">https://www.thesaasnews.com/news/augment-raises-100m-series-b/</guid>
       <category>agent-startup funding</category>
-      <description>Augment raised a $100M Series B to expand its AI agents for freight and supply chain work, with revenue up 20x this year.</description>
+      <description>Augment raises $100M Series B for AI agents in freight and supply chain</description>
       <pubDate>Wed, 02 Dec 2026 09:20:00 -0500</pubDate>
     </item>
     <item>
@@ -251,7 +283,7 @@
       <link>https://www.thesaasnews.com/news/agent-shop-raises-2m-other/</link>
       <guid isPermaLink="true">https://www.thesaasnews.com/news/agent-shop-raises-2m-other/</guid>
       <category>agentic commerce rails</category>
-      <description>Brazil's Agent.Shop raised $2M to let brands sell products through autonomous AI agents.</description>
+      <description>Agent.Shop raises $2M to let brands sell through autonomous AI agents</description>
       <pubDate>Wed, 02 Dec 2026 09:20:00 -0500</pubDate>
     </item>
     <item>
@@ -259,7 +291,7 @@
       <link>https://finance.biggo.com/news/0f6902b8-10f1-4092-b643-87273a27688b</link>
       <guid isPermaLink="true">https://finance.biggo.com/news/0f6902b8-10f1-4092-b643-87273a27688b</guid>
       <category>agentic commerce rails</category>
-      <description>x402's AgentPay402 service now accepts JPYC, a yen stablecoin, so AI agents can pay for API data in yen.</description>
+      <description>x402 Inc.'s AgentPay402 MCP now takes JPYC yen stablecoin</description>
       <pubDate>Wed, 02 Dec 2026 09:20:00 -0500</pubDate>
     </item>
     <item>
@@ -267,7 +299,7 @@
       <link>https://bindiyapriyadarshini.medium.com/governing-local-ai-agents-what-microsoft-ignite-2026-shipped-and-how-to-roll-it-out-396ea6a2f43e</link>
       <guid isPermaLink="true">https://bindiyapriyadarshini.medium.com/governing-local-ai-agents-what-microsoft-ignite-2026-shipped-and-how-to-roll-it-out-396ea6a2f43e</guid>
       <category>agent governance</category>
-      <description>Microsoft's Ignite 2026 updates give IT teams a layered way to discover and govern AI agents running on local machines.</description>
+      <description>Microsoft Ignite 2026 shipped a layered stack for governing local AI agents</description>
       <pubDate>Wed, 02 Dec 2026 09:20:00 -0500</pubDate>
     </item>
     <item>
@@ -373,38 +405,6 @@
       <category>model APIs</category>
       <description>OpenAI says it paused training of its most capable models in September for safety work</description>
       <pubDate>Tue, 01 Dec 2026 15:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>AWS launches Quick Docs, Sheets and Slides: agents inside the document, with their own cursor</title>
-      <link>https://www.veehivelabs.com/insights/agentic-ai-this-week-2026-12-01</link>
-      <guid isPermaLink="true">https://www.veehivelabs.com/insights/agentic-ai-this-week-2026-12-01</guid>
-      <category>model APIs / agent frameworks</category>
-      <description>AWS launches Quick Docs, Sheets and Slides: agents inside the document, with their own cursor</description>
-      <pubDate>Tue, 01 Dec 2026 15:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Base44 ships Production Agent for app monitoring and multi-repo support in Base Code</title>
-      <link>https://intel.parano.ai/vibe-coding-products</link>
-      <guid isPermaLink="true">https://intel.parano.ai/vibe-coding-products</guid>
-      <category>Base44/Instinct ecosystem</category>
-      <description>Base44 ships Production Agent for app monitoring and multi-repo support in Base Code</description>
-      <pubDate>Tue, 01 Dec 2026 15:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>KERNEL raises $60M Series B to build browser infrastructure for AI agents</title>
-      <link>https://markets.financialcontent.com/pentictonherald/article/bizwire-2026-12-1-kernel-raises-60m-series-b-led-by-lightspeed-to-build-the-best-infrastructure-layer-for-ai-agents-to-use-the-internet</link>
-      <guid isPermaLink="true">https://markets.financialcontent.com/pentictonherald/article/bizwire-2026-12-1-kernel-raises-60m-series-b-led-by-lightspeed-to-build-the-best-infrastructure-layer-for-ai-agents-to-use-the-internet</guid>
-      <category>agent-startup funding</category>
-      <description>KERNEL raises $60M Series B to build browser infrastructure for AI agents</description>
-      <pubDate>Tue, 01 Dec 2026 12:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Flapping Airplanes raises $1B Series A at a reported $6B valuation</title>
-      <link>https://techbytes.app/posts/year-old-ai-lab-flapping-airplanes-raises-1b-at-a/</link>
-      <guid isPermaLink="true">https://techbytes.app/posts/year-old-ai-lab-flapping-airplanes-raises-1b-at-a/</guid>
-      <category>agent-startup funding</category>
-      <description>Flapping Airplanes raises $1B Series A at a reported $6B valuation</description>
-      <pubDate>Tue, 01 Dec 2026 12:20:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
