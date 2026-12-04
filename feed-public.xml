@@ -5,7 +5,23 @@
     <description>Public social news updates from Frijolito's 3-hour digest: agent startups, agent payments, files, WhatsApp/Meta, and model APIs. Short post-ready updates with source links, refreshed every 3 hours, daytime ET.</description>
     <link>https://frijolito.app</link>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 18:20:00 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 21:20:00 -0500</lastBuildDate>
+    <item>
+      <title>Claude Managed Agents lands on Amazon Bedrock, and Claude goes on-prem via AWS AI Factories</title>
+      <link>https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws</guid>
+      <category>model APIs / agent frameworks</category>
+      <description>Anthropic's Claude Managed Agents are now in public preview on Amazon Bedrock, and Claude models can run inside customer data centers for the first time via AWS AI Factories.</description>
+      <pubDate>Thu, 03 Dec 2026 21:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>ServiceNow links its AI control tower to AWS AgentCore for cross-cloud agent governance</title>
+      <link>https://futurumgroup.com/insights/neutral-ai-agent-governance-is-servicenows-edge-on-aws/</link>
+      <guid isPermaLink="true">https://futurumgroup.com/insights/neutral-ai-agent-governance-is-servicenows-edge-on-aws/</guid>
+      <category>agent governance</category>
+      <description>ServiceNow linked its AI control tower to Amazon Bedrock AgentCore so companies can write agent governance policies once and apply them across platforms.</description>
+      <pubDate>Thu, 03 Dec 2026 21:20:00 -0500</pubDate>
+    </item>
     <item>
       <title>Cognition raises over $3B at a $78B valuation, up from $48B in September</title>
       <link>https://www.reuters.com/business/ai-startup-cognition-valued-78-billion-3-billion-funding-round-2026-12-03/</link>
@@ -388,22 +404,6 @@
       <guid isPermaLink="true">https://www.einpresswire.com/article/960092025/research-shows-how-ai-integrations-at-three-major-online-services-could-have-allowed-one-click-account-takeovers</guid>
       <category>file-governance</category>
       <description>Salt Security: open MCP registration could let one link take over accounts at three major services</description>
-      <pubDate>Tue, 01 Dec 2026 15:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>WhatsApp rate cards change Jan 1, 2027; India-billed accounts face Dec 31 INR migration deadline</title>
-      <link>https://chatmaxima.com/blog/whatsapp-api-pricing-january-2027/</link>
-      <guid isPermaLink="true">https://chatmaxima.com/blog/whatsapp-api-pricing-january-2027/</guid>
-      <category>WhatsApp/Meta dev</category>
-      <description>WhatsApp rate cards change Jan 1, 2027; India-billed accounts face Dec 31 INR migration deadline</description>
-      <pubDate>Tue, 01 Dec 2026 15:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>OpenAI says it paused training of its most capable models in September for safety work</title>
-      <link>https://weightsandtakes.com/</link>
-      <guid isPermaLink="true">https://weightsandtakes.com/</guid>
-      <category>model APIs</category>
-      <description>OpenAI says it paused training of its most capable models in September for safety work</description>
       <pubDate>Tue, 01 Dec 2026 15:20:00 -0500</pubDate>
     </item>
   </channel>
