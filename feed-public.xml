@@ -5,7 +5,23 @@
     <link>https://frijolito.app</link>
     <description>Public social news updates from Frijolito's 3-hour digest: agent startups, agent payments, files, WhatsApp/Meta, and model APIs. Short post-ready updates with source links, refreshed every 3 hours, daytime ET.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 21:20:00 -0500</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 09:20:00 -0500</lastBuildDate>
+    <item>
+      <title>Agents get shared memory, an audit trail, and a safe database to practice on</title>
+      <link>https://hangingcontext.com/stories/2026-12-05/multi-agent-plumbing-arrives/</link>
+      <guid isPermaLink="true">https://hangingcontext.com/stories/2026-12-05/multi-agent-plumbing-arrives/</guid>
+      <category>agent governance</category>
+      <description>Oracle and NVIDIA sketched shared memory for AI agents with access controls, and a new guide lays out what a real audit trail for agent tool calls must record.</description>
+      <pubDate>Sat, 05 Dec 2026 09:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>University of Oregon students build AI apps for five Eugene nonprofits on Base44</title>
+      <link>https://wisevoter.com/world/us/or/eugene/2026/12/05/university-oregon-students-build-ai-apps-nonprofits</link>
+      <guid isPermaLink="true">https://wisevoter.com/world/us/or/eugene/2026/12/05/university-oregon-students-build-ai-apps-nonprofits</guid>
+      <category>Base44 ecosystem</category>
+      <description>University of Oregon students used Base44 to build free AI apps for five Eugene nonprofits, showcased this week — the program expands to a Portland high school in February.</description>
+      <pubDate>Sat, 05 Dec 2026 09:20:00 -0500</pubDate>
+    </item>
     <item>
       <title>Cognition raises $3B+ at $78B valuation as Devin revenue run-rate hits $1.4B</title>
       <link>https://www.thesaasnews.com/news/cognition-raises-3b-other/</link>
@@ -389,22 +405,6 @@
       <category>Base44/Instinct ecosystem</category>
       <description>Instinct founder Noah Shinn told the Founders podcast that a personal assistant wins on trust — free, user-aligned, and understandable — not on ads or features.</description>
       <pubDate>Wed, 02 Dec 2026 18:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Jeff Dean's Discovery Loop closes a $1.2B seed round, one of the largest ever</title>
-      <link>https://www.reuters.com/technology/ex-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-12-billion-2026-12-02/</link>
-      <guid isPermaLink="true">https://www.reuters.com/technology/ex-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-12-billion-2026-12-02/</guid>
-      <category>agent-startup funding</category>
-      <description>Jeff Dean's Discovery Loop closes a $1.2B seed round, one of the largest ever</description>
-      <pubDate>Wed, 02 Dec 2026 15:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Narrative exits stealth with $30M for AI compliance agents</title>
-      <link>https://www.businesswire.com/news/home/20261202535319/en/Narrative-Raises-%2430-Million-to-Modernize-Risk-and-Compliance-Across-Regulated-Businesses</link>
-      <guid isPermaLink="true">https://www.businesswire.com/news/home/20261202535319/en/Narrative-Raises-%2430-Million-to-Modernize-Risk-and-Compliance-Across-Regulated-Businesses</guid>
-      <category>agent-startup funding</category>
-      <description>Narrative exits stealth with $30M for AI compliance agents</description>
-      <pubDate>Wed, 02 Dec 2026 15:20:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
