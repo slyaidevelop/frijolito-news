@@ -5,7 +5,31 @@
     <link>https://frijolito.app</link>
     <description>Public social news updates from Frijolito's 3-hour digest: agent startups, agent payments, files, WhatsApp/Meta, and model APIs. Short post-ready updates with source links, refreshed every 3 hours, daytime ET.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 09:20:00 -0500</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 12:20:00 -0500</lastBuildDate>
+    <item>
+      <title>OpenAI brings Dots to ChatGPT Plus worldwide and into Europe</title>
+      <link>https://www.techrepublic.com/article/news-openai-dots-chatgpt-plus/</link>
+      <guid isPermaLink="true">https://www.techrepublic.com/article/news-openai-dots-chatgpt-plus/</guid>
+      <category>agent ecosystem</category>
+      <description>OpenAI brought its always-on Dots agents to ChatGPT Plus worldwide at no extra charge, opening them to users in Europe for the first time.</description>
+      <pubDate>Sat, 05 Dec 2026 12:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>x402 goes yen: JPYC lands on Polygon via AgentPay402</title>
+      <link>https://coderlegion.com/36950/x402-daily-ep-9-x402-goes-yen-jpyc-lands-on-polygon-hive402-verified-payable-hits-82-652</link>
+      <guid isPermaLink="true">https://coderlegion.com/36950/x402-daily-ep-9-x402-goes-yen-jpyc-lands-on-polygon-hive402-verified-payable-hits-82-652</guid>
+      <category>agentic commerce rails</category>
+      <description>x402 payments gained a second currency: agents can now pay for API data in yen-pegged JPYC on Polygon, alongside USDC.</description>
+      <pubDate>Sat, 05 Dec 2026 12:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Google brings Agent Gateway governance to GKE</title>
+      <link>https://servernewshub.com/google-gke-agent-gateway-governance-2026/</link>
+      <guid isPermaLink="true">https://servernewshub.com/google-gke-agent-gateway-governance-2026/</guid>
+      <category>agent governance</category>
+      <description>Google added governed access controls for AI agents running on Kubernetes, so one policy decides who can call an agent and which tools it may use.</description>
+      <pubDate>Sat, 05 Dec 2026 12:20:00 -0500</pubDate>
+    </item>
     <item>
       <title>Agents get shared memory, an audit trail, and a safe database to practice on</title>
       <link>https://hangingcontext.com/stories/2026-12-05/multi-agent-plumbing-arrives/</link>
@@ -380,30 +404,6 @@
       <guid isPermaLink="true">https://www.globenewswire.com/news-release/2026/12/02/3413959/0/en/formassembly-adds-mcp-support-for-building-secure-data-workflows-in-claude-chatgpt-and-more.html</guid>
       <category>file-governance / agent file rails</category>
       <description>FormAssembly added MCP support so teams can build secure, auditable data workflows from plain-language instructions in Claude, ChatGPT, Cursor or Gemini CLI.</description>
-      <pubDate>Wed, 02 Dec 2026 18:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>AWS Greenlight turns plain-language business rules into enforced checks on agent behavior</title>
-      <link>https://insideai.news/news/artificial-intelligence/aws-reinvent-2026-announcements/16401/</link>
-      <guid isPermaLink="true">https://insideai.news/news/artificial-intelligence/aws-reinvent-2026-announcements/16401/</guid>
-      <category>agent governance</category>
-      <description>AWS launched Greenlight at re:Invent, a service that turns plain-language business rules into enforced checks on AI agent behavior — like requiring human approval for refunds above a set amount.</description>
-      <pubDate>Wed, 02 Dec 2026 18:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Esker launches Synergy Agent Studio so finance teams can customize AI agents without code</title>
-      <link>https://wisevoter.com/world/2026/12/02/esker-synergy-agent-studio-finance-ai-agents</link>
-      <guid isPermaLink="true">https://wisevoter.com/world/2026/12/02/esker-synergy-agent-studio-finance-ai-agents</guid>
-      <category>agent governance</category>
-      <description>Esker launched Synergy Agent Studio, letting finance teams customize AI agents without programming — with human sign-off required on sensitive actions.</description>
-      <pubDate>Wed, 02 Dec 2026 18:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Noah Shinn on the Founders podcast: Instinct's bet is trust, not ads</title>
-      <link>http://podwire.ai/podcasts/david-senra/the-10b-ai-assistant-challenging-meta-openai-and-xai-noah-shinn-instinct-ccd5e32e</link>
-      <guid isPermaLink="true">http://podwire.ai/podcasts/david-senra/the-10b-ai-assistant-challenging-meta-openai-and-xai-noah-shinn-instinct-ccd5e32e</guid>
-      <category>Base44/Instinct ecosystem</category>
-      <description>Instinct founder Noah Shinn told the Founders podcast that a personal assistant wins on trust — free, user-aligned, and understandable — not on ads or features.</description>
       <pubDate>Wed, 02 Dec 2026 18:20:00 -0500</pubDate>
     </item>
   </channel>
