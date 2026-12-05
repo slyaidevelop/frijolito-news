@@ -5,7 +5,39 @@
     <link>https://frijolito.app</link>
     <description>Public social news updates from Frijolito's 3-hour digest: agent startups, agent payments, files, WhatsApp/Meta, and model APIs. Short post-ready updates with source links, refreshed every 3 hours, daytime ET.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 15:20:00 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 20:20:00 -0500</lastBuildDate>
+    <item>
+      <title>Plnty raises pre-seed backed by Base44 founder Maor Shlomo to build an AI creative canvas</title>
+      <link>https://www.calcalistech.com/ctechnews/article/vbg04l1nv</link>
+      <guid isPermaLink="true">https://www.calcalistech.com/ctechnews/article/vbg04l1nv</guid>
+      <category>Base44 ecosystem</category>
+      <description>Plnty raised pre-seed backing from Base44 founder Maor Shlomo and Fiverr CEO Micha Kaufman for its AI creative canvas, already in use by teams at WPP, Wix and monday.com.</description>
+      <pubDate>Fri, 04 Dec 2026 20:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>OpenLedger's HeyOpen adds x402 payments so AI agents can pay per model call</title>
+      <link>https://www.weex.com/news/detail/openledgers-heyopen-takes-x402-beyond-the-chatbot-dzwkuq3cur8p49bfjuqpq1xf</link>
+      <guid isPermaLink="true">https://www.weex.com/news/detail/openledgers-heyopen-takes-x402-beyond-the-chatbot-dzwkuq3cur8p49bfjuqpq1xf</guid>
+      <category>agentic commerce rails</category>
+      <description>OpenLedger's HeyOpen added x402 payments to its developer API, letting AI agents pay per request for access to more than 100 models.</description>
+      <pubDate>Fri, 04 Dec 2026 20:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Gaurav Munjal's consumer AI startup Magic Inc raises $11M at $55M valuation</title>
+      <link>https://inc42.com/buzz/gaurav-munjals-new-consumer-ai-startup-magic-raises-11-mn-at-55-mn-valuation-_/</link>
+      <guid isPermaLink="true">https://inc42.com/buzz/gaurav-munjals-new-consumer-ai-startup-magic-raises-11-mn-at-55-mn-valuation-_/</guid>
+      <category>agent-startup funding</category>
+      <description>Unacademy co-founder Gaurav Munjal raised $11 million for his new consumer AI startup Magic Inc, led by Peak XV Partners at a $55 million valuation.</description>
+      <pubDate>Fri, 04 Dec 2026 20:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Claude Code adds Bedrock and Google Cloud support; OpenAI ships Codex 0.174.0 with cloud chats</title>
+      <link>https://ai.dvirbi.com/en/brief/2026-12-04</link>
+      <guid isPermaLink="true">https://ai.dvirbi.com/en/brief/2026-12-04</guid>
+      <category>agent frameworks</category>
+      <description>Claude Code added Amazon Bedrock and Google Cloud support, and OpenAI shipped Codex 0.174.0 with cloud chats - both coding-agent tools widening where they can run.</description>
+      <pubDate>Fri, 04 Dec 2026 20:20:00 -0500</pubDate>
+    </item>
     <item>
       <title>Circle explains x402: agents pay per API call in USDC under operator spending caps</title>
       <link>https://cryptobriefing.com/x402-ai-agents-usdc-api-payments/</link>
@@ -373,38 +405,6 @@
       <category>agent-startup funding</category>
       <description>Augment raised a $100M Series B to expand its AI agents for freight and supply chain work, with revenue up 20x this year.</description>
       <pubDate>Wed, 02 Dec 2026 09:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Agent.Shop raises $2M to let brands sell through autonomous AI agents</title>
-      <link>https://www.thesaasnews.com/news/agent-shop-raises-2m-other/</link>
-      <guid isPermaLink="true">https://www.thesaasnews.com/news/agent-shop-raises-2m-other/</guid>
-      <category>agentic commerce rails</category>
-      <description>Brazil's Agent.Shop raised $2M to let brands sell products through autonomous AI agents.</description>
-      <pubDate>Wed, 02 Dec 2026 09:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>x402 Inc.'s AgentPay402 MCP now takes JPYC yen stablecoin</title>
-      <link>https://finance.biggo.com/news/0f6902b8-10f1-4092-b643-87273a27688b</link>
-      <guid isPermaLink="true">https://finance.biggo.com/news/0f6902b8-10f1-4092-b643-87273a27688b</guid>
-      <category>agentic commerce rails</category>
-      <description>x402's AgentPay402 service now accepts JPYC, a yen stablecoin, so AI agents can pay for API data in yen.</description>
-      <pubDate>Wed, 02 Dec 2026 09:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Microsoft Ignite 2026 shipped a layered stack for governing local AI agents</title>
-      <link>https://bindiyapriyadarshini.medium.com/governing-local-ai-agents-what-microsoft-ignite-2026-shipped-and-how-to-roll-it-out-396ea6a2f43e</link>
-      <guid isPermaLink="true">https://bindiyapriyadarshini.medium.com/governing-local-ai-agents-what-microsoft-ignite-2026-shipped-and-how-to-roll-it-out-396ea6a2f43e</guid>
-      <category>agent governance</category>
-      <description>Microsoft's Ignite 2026 updates give IT teams a layered way to discover and govern AI agents running on local machines.</description>
-      <pubDate>Wed, 02 Dec 2026 09:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>AWS expands WorkSpaces for AI agents with OIDC auth, Managed MCP and Session Replay</title>
-      <link>https://chargezen.com/blog/aws-workspaces-ai-agents-oidc-session-replay-managed-mcp</link>
-      <guid isPermaLink="true">https://chargezen.com/blog/aws-workspaces-ai-agents-oidc-session-replay-managed-mcp</guid>
-      <category>agent governance</category>
-      <description>AWS expands WorkSpaces for AI agents with OIDC auth, Managed MCP and Session Replay</description>
-      <pubDate>Tue, 01 Dec 2026 21:20:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
