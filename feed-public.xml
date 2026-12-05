@@ -5,7 +5,47 @@
     <link>https://frijolito.app</link>
     <description>Public social news updates from Frijolito's 3-hour digest: agent startups, agent payments, files, WhatsApp/Meta, and model APIs. Short post-ready updates with source links, refreshed every 3 hours, daytime ET.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 20:20:00 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 21:20:00 -0500</lastBuildDate>
+    <item>
+      <title>Cognition raises $3B+ at $78B valuation as Devin revenue run-rate hits $1.4B</title>
+      <link>https://www.thesaasnews.com/news/cognition-raises-3b-other/</link>
+      <guid isPermaLink="true">https://www.thesaasnews.com/news/cognition-raises-3b-other/</guid>
+      <category>agent-startup funding</category>
+      <description>Cognition raised over $3 billion at a $78 billion valuation, with revenue from its Devin coding agents up to a $1.4 billion run rate since September.</description>
+      <pubDate>Fri, 04 Dec 2026 21:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>The 211M x402 transactions, $44M settled headline, unpacked</title>
+      <link>https://dev.to/llm9to5/x402-211-million-transactions-44m-settled-where-the-number-comes-from-and-what-is-inside-4anm</link>
+      <guid isPermaLink="true">https://dev.to/llm9to5/x402-211-million-transactions-44m-settled-where-the-number-comes-from-and-what-is-inside-4anm</guid>
+      <category>agentic commerce rails</category>
+      <description>A closer look at the '211 million x402 transactions' headline finds most of the settled dollars came from a 2025 token-trading period, not agent payments.</description>
+      <pubDate>Fri, 04 Dec 2026 21:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Microsoft Entra Agent ID goes GA; MCP firewall enters preview</title>
+      <link>https://techmandan.blog/posts/stop-letting-ai-agents-borrow-human-tokens</link>
+      <guid isPermaLink="true">https://techmandan.blog/posts/stop-letting-ai-agents-borrow-human-tokens</guid>
+      <category>agent governance</category>
+      <description>Microsoft made Entra Agent ID lifecycle policies generally available and previewed an MCP firewall that inspects agent tool calls at the network edge.</description>
+      <pubDate>Fri, 04 Dec 2026 21:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Snowflake commits multi-billion-dollar Azure spend, wires Cortex Agents into Foundry and Copilot</title>
+      <link>https://windowsforum.com/news/enterprise-ai-data-updates-snowflake-and-microsoft-expand-azure-and-fabric-ties-as-agent-governance-grows.455398/</link>
+      <guid isPermaLink="true">https://windowsforum.com/news/enterprise-ai-data-updates-snowflake-and-microsoft-expand-azure-and-fabric-ties-as-agent-governance-grows.455398/</guid>
+      <category>file-governance</category>
+      <description>Snowflake committed multi-billion-dollar Azure spend over five years, wiring its AI agents into Microsoft Foundry and Copilot while keeping its own access controls.</description>
+      <pubDate>Fri, 04 Dec 2026 21:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Narrative exits stealth with $30M for compliance AI agents</title>
+      <link>https://pomegra.io/startups/narrative-exits-stealth-with-30m-for-compliance-ai-in-2026-2026-12-03</link>
+      <guid isPermaLink="true">https://pomegra.io/startups/narrative-exits-stealth-with-30m-for-compliance-ai-in-2026-2026-12-03</guid>
+      <category>agent-startup funding</category>
+      <description>Narrative came out of stealth with $30 million to build AI agents for risk and compliance work at regulated businesses.</description>
+      <pubDate>Fri, 04 Dec 2026 21:20:00 -0500</pubDate>
+    </item>
     <item>
       <title>Plnty raises pre-seed backed by Base44 founder Maor Shlomo to build an AI creative canvas</title>
       <link>https://www.calcalistech.com/ctechnews/article/vbg04l1nv</link>
@@ -365,46 +405,6 @@
       <category>agent-startup funding</category>
       <description>Narrative exits stealth with $30M for AI compliance agents</description>
       <pubDate>Wed, 02 Dec 2026 15:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>GovAI raises $10M Series A to put AI agents on local-government paperwork</title>
-      <link>https://www.prnewswire.com/news-releases/govai-raises-18m-to-bring-ai-agents-to-local-governments-across-north-america-302954704.html</link>
-      <guid isPermaLink="true">https://www.prnewswire.com/news-releases/govai-raises-18m-to-bring-ai-agents-to-local-governments-across-north-america-302954704.html</guid>
-      <category>agent-startup funding</category>
-      <description>GovAI raises $10M Series A to put AI agents on local-government paperwork</description>
-      <pubDate>Wed, 02 Dec 2026 15:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Amazon releases Ergo, its first open-weight model for coding and agent work</title>
-      <link>https://www.coindesk.com/markets/2026/12/02/amazon-releases-free-coding-ai-tool-ergo-that-takes-on-anthropic-a-company-it-backs</link>
-      <guid isPermaLink="true">https://www.coindesk.com/markets/2026/12/02/amazon-releases-free-coding-ai-tool-ergo-that-takes-on-anthropic-a-company-it-backs</guid>
-      <category>model APIs / agent frameworks</category>
-      <description>Amazon releases Ergo, its first open-weight model for coding and agent work</description>
-      <pubDate>Wed, 02 Dec 2026 12:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Verona expands agent-native stablecoin verUSD to BNB Chain</title>
-      <link>https://financewire.com/2026/12/02/verona-brings-ai-agent-payments-to-bnb-chain-with-expansion-of-verusd-stablecoin/</link>
-      <guid isPermaLink="true">https://financewire.com/2026/12/02/verona-brings-ai-agent-payments-to-bnb-chain-with-expansion-of-verusd-stablecoin/</guid>
-      <category>agentic commerce rails</category>
-      <description>Verona expands agent-native stablecoin verUSD to BNB Chain</description>
-      <pubDate>Wed, 02 Dec 2026 12:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Ora emerges from stealth with $75M to adapt the internet for AI agents</title>
-      <link>https://markets.financialcontent.com/chroniclejournal/article/accwirecq-2026-12-2-ora-raises-75m-to-adapt-the-internet-for-its-most-important-new-user-the-ai-agent</link>
-      <guid isPermaLink="true">https://markets.financialcontent.com/chroniclejournal/article/accwirecq-2026-12-2-ora-raises-75m-to-adapt-the-internet-for-its-most-important-new-user-the-ai-agent</guid>
-      <category>agent-startup funding</category>
-      <description>Ora emerged from stealth with $75M in funding to rebuild the internet for AI agents, backed by Sequoia, Index Ventures and Bessemer.</description>
-      <pubDate>Wed, 02 Dec 2026 09:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Augment raises $100M Series B for AI agents in freight and supply chain</title>
-      <link>https://www.thesaasnews.com/news/augment-raises-100m-series-b/</link>
-      <guid isPermaLink="true">https://www.thesaasnews.com/news/augment-raises-100m-series-b/</guid>
-      <category>agent-startup funding</category>
-      <description>Augment raised a $100M Series B to expand its AI agents for freight and supply chain work, with revenue up 20x this year.</description>
-      <pubDate>Wed, 02 Dec 2026 09:20:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
