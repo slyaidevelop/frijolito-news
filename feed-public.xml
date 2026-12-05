@@ -5,13 +5,45 @@
     <link>https://frijolito.app</link>
     <description>Public social news updates from Frijolito's 3-hour digest: agent startups, agent payments, files, WhatsApp/Meta, and model APIs. Short post-ready updates with source links, refreshed every 3 hours, daytime ET.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 12:20:00 -0500</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 15:20:00 -0500</lastBuildDate>
+    <item>
+      <title>x402's $15.9M November record was mostly one wallet paying itself</title>
+      <link>https://dev.to/llm9to5/x402s-159m-november-record-about-116m-is-one-wallet-paying-itself-in-a-circle-58lm</link>
+      <guid isPermaLink="true">https://dev.to/llm9to5/x402s-159m-november-record-about-116m-is-one-wallet-paying-itself-in-a-circle-58lm</guid>
+      <category>agentic commerce rails</category>
+      <description>A closer look at x402's record November found about 73% of the volume was one wallet paying itself in a circle — headline agent-payment numbers need checking before trusting them.</description>
+      <pubDate>Sat, 05 Dec 2026 15:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Claude Opus 5.6 and Sonnet 5.6 leaks: still unannounced</title>
+      <link>https://aiprimetech.io/blog/claude-opus-5-6-sonnet-5-6-leaks-release-date/</link>
+      <guid isPermaLink="true">https://aiprimetech.io/blog/claude-opus-5-6-sonnet-5-6-leaks-release-date/</guid>
+      <category>model APIs</category>
+      <description>Reports of Claude Opus 5.6 and Sonnet 5.6 are circulating, but Anthropic has announced neither — the 5.5 models remain the latest official releases.</description>
+      <pubDate>Sat, 05 Dec 2026 15:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Four AI coding CLIs ship early-December updates: Claude Code 2.1.335, OpenCode 2.4.4, Codex 0.173, Gemini CLI</title>
+      <link>https://digintoai.com/en/articles/four-ai-coding-clis-ship-early-december-updates-claude-code-v2-1-335-opencode-v2-c75f24001d99</link>
+      <guid isPermaLink="true">https://digintoai.com/en/articles/four-ai-coding-clis-ship-early-december-updates-claude-code-v2-1-335-opencode-v2-c75f24001d99</guid>
+      <category>agent frameworks</category>
+      <description>All four major AI coding CLIs shipped updates this week, including remote MCP connectors in Claude Code 2.1.335.</description>
+      <pubDate>Sat, 05 Dec 2026 15:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>AI security incidents, week of Dec 4: CISA names 5 agentic attack frameworks; fake MCP servers hit Claude users</title>
+      <link>https://runtimeai.io/blog/2026-12-04-ai-security-incidents.html</link>
+      <guid isPermaLink="true">https://runtimeai.io/blog/2026-12-04-ai-security-incidents.html</guid>
+      <category>agent governance</category>
+      <description>CISA and the FBI named five AI-driven attack frameworks this week, and fake MCP servers on GitHub targeted Claude and Cursor users with crypto-stealing malware.</description>
+      <pubDate>Sat, 05 Dec 2026 15:20:00 -0500</pubDate>
+    </item>
     <item>
       <title>OpenAI brings Dots to ChatGPT Plus worldwide and into Europe</title>
       <link>https://www.techrepublic.com/article/news-openai-dots-chatgpt-plus/</link>
       <guid isPermaLink="true">https://www.techrepublic.com/article/news-openai-dots-chatgpt-plus/</guid>
       <category>agent ecosystem</category>
-      <description>OpenAI brought its always-on Dots agents to ChatGPT Plus worldwide at no extra charge, opening them to users in Europe for the first time.</description>
+      <description>OpenAI brings Dots to ChatGPT Plus worldwide and into Europe</description>
       <pubDate>Sat, 05 Dec 2026 12:20:00 -0500</pubDate>
     </item>
     <item>
@@ -19,7 +51,7 @@
       <link>https://coderlegion.com/36950/x402-daily-ep-9-x402-goes-yen-jpyc-lands-on-polygon-hive402-verified-payable-hits-82-652</link>
       <guid isPermaLink="true">https://coderlegion.com/36950/x402-daily-ep-9-x402-goes-yen-jpyc-lands-on-polygon-hive402-verified-payable-hits-82-652</guid>
       <category>agentic commerce rails</category>
-      <description>x402 payments gained a second currency: agents can now pay for API data in yen-pegged JPYC on Polygon, alongside USDC.</description>
+      <description>x402 goes yen: JPYC lands on Polygon via AgentPay402</description>
       <pubDate>Sat, 05 Dec 2026 12:20:00 -0500</pubDate>
     </item>
     <item>
@@ -27,7 +59,7 @@
       <link>https://servernewshub.com/google-gke-agent-gateway-governance-2026/</link>
       <guid isPermaLink="true">https://servernewshub.com/google-gke-agent-gateway-governance-2026/</guid>
       <category>agent governance</category>
-      <description>Google added governed access controls for AI agents running on Kubernetes, so one policy decides who can call an agent and which tools it may use.</description>
+      <description>Google brings Agent Gateway governance to GKE</description>
       <pubDate>Sat, 05 Dec 2026 12:20:00 -0500</pubDate>
     </item>
     <item>
@@ -373,38 +405,6 @@
       <category>file-governance</category>
       <description>CData launched a policy engine that governs what AI agents can reach in enterprise data, checking every query and MCP tool call before it runs.</description>
       <pubDate>Wed, 02 Dec 2026 21:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>ExtraHop and NVIDIA advance AI safety controls for enterprise agents</title>
-      <link>https://www.businesswire.com/news/home/20261202761859/en/ExtraHop-Advances-AI-Safety-Controls-for-Enterprise-Agents-with-NVIDIA</link>
-      <guid isPermaLink="true">https://www.businesswire.com/news/home/20261202761859/en/ExtraHop-Advances-AI-Safety-Controls-for-Enterprise-Agents-with-NVIDIA</guid>
-      <category>agent governance</category>
-      <description>ExtraHop and NVIDIA are building AI safety controls for enterprise agents, with named owners, least-privilege policies, and the ability to suspend rogue agents.</description>
-      <pubDate>Wed, 02 Dec 2026 21:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>WhatsApp India accounts face Dec 31 INR billing deadline or messages stop Jan 1</title>
-      <link>https://www.conferbot.com/blog/whatsapp-api-india-inr-billing-deadline</link>
-      <guid isPermaLink="true">https://www.conferbot.com/blog/whatsapp-api-india-inr-billing-deadline</guid>
-      <category>WhatsApp/Meta dev</category>
-      <description>Indian businesses on WhatsApp must switch messaging accounts to INR billing by December 31, 2026, or messages stop delivering from January 1.</description>
-      <pubDate>Wed, 02 Dec 2026 21:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Ai2 opens DR-Tulu2-4B, a 4B open deep-research agent topping 9 of 10 benchmarks</title>
-      <link>https://aiweekly.co/alerts/ai2-opens-4b-dr-tulu-2-tops-9-of-10-open-dr-benchmarks</link>
-      <guid isPermaLink="true">https://aiweekly.co/alerts/ai2-opens-4b-dr-tulu-2-tops-9-of-10-open-dr-benchmarks</guid>
-      <category>model APIs / agent frameworks</category>
-      <description>Ai2 released DR-Tulu2-4B, an open 4B deep-research agent that tops 9 of 10 open benchmarks — nearly matching models 100x its size.</description>
-      <pubDate>Wed, 02 Dec 2026 18:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>FormAssembly adds MCP support for building secure data workflows in Claude, ChatGPT and more</title>
-      <link>https://www.globenewswire.com/news-release/2026/12/02/3413959/0/en/formassembly-adds-mcp-support-for-building-secure-data-workflows-in-claude-chatgpt-and-more.html</link>
-      <guid isPermaLink="true">https://www.globenewswire.com/news-release/2026/12/02/3413959/0/en/formassembly-adds-mcp-support-for-building-secure-data-workflows-in-claude-chatgpt-and-more.html</guid>
-      <category>file-governance / agent file rails</category>
-      <description>FormAssembly added MCP support so teams can build secure, auditable data workflows from plain-language instructions in Claude, ChatGPT, Cursor or Gemini CLI.</description>
-      <pubDate>Wed, 02 Dec 2026 18:20:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
