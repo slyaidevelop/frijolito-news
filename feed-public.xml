@@ -5,7 +5,31 @@
     <link>https://frijolito.app</link>
     <description>Public social news updates from Frijolito's 3-hour digest: agent startups, agent payments, files, WhatsApp/Meta, and model APIs. Short post-ready updates with source links, refreshed every 3 hours, daytime ET.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 18:20:00 -0500</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 09:20:00 -0500</lastBuildDate>
+    <item>
+      <title>Anthropic ships Terraform provider for Claude Managed Agents in public beta</title>
+      <link>https://www.hardiai.com/blog/anthropic-terraform-provider-claude-managed-agents-as-code/</link>
+      <guid isPermaLink="true">https://www.hardiai.com/blog/anthropic-terraform-provider-claude-managed-agents-as-code/</guid>
+      <category>agent frameworks</category>
+      <description>Anthropic released a Terraform provider that lets teams manage Claude agents, workspaces and vaults as code, with changes reviewed like any other infrastructure.</description>
+      <pubDate>Sun, 06 Dec 2026 09:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Aikido Security raises $370M Series C at $4B valuation</title>
+      <link>https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/</guid>
+      <category>startup funding</category>
+      <description>Aikido Security raised $370 million at a $4 billion valuation, becoming Europe's most valuable private cybersecurity startup.</description>
+      <pubDate>Sun, 06 Dec 2026 09:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Pangram raises $50M Series A led by Andreessen Horowitz</title>
+      <link>https://venturebeat.com/business/pangram-raises-50-million-series-a-led-by-andreessen-horowitz</link>
+      <guid isPermaLink="true">https://venturebeat.com/business/pangram-raises-50-million-series-a-led-by-andreessen-horowitz</guid>
+      <category>startup funding</category>
+      <description>Pangram raised $50 million led by Andreessen Horowitz to build AI detection for text, images and video.</description>
+      <pubDate>Sun, 06 Dec 2026 09:20:00 -0500</pubDate>
+    </item>
     <item>
       <title>OpenAI and Anthropic confirm their models found weaknesses in internet cryptography</title>
       <link>https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/</link>
@@ -381,30 +405,6 @@
       <category>Base44/Instinct ecosystem</category>
       <description>Base44 adds GitLab two-way sync</description>
       <pubDate>Thu, 03 Dec 2026 12:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Ai2 releases MolmoWeb 2, open visual web agents in 4B, 9B and 27B sizes</title>
-      <link>https://www.marktechpost.com/2026/12/02/ai2-molmoweb-2-open-visual-web-agent/</link>
-      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/02/ai2-molmoweb-2-open-visual-web-agent/</guid>
-      <category>model APIs / agent frameworks</category>
-      <description>Ai2 releases MolmoWeb 2, open visual web agents in 4B, 9B and 27B sizes</description>
-      <pubDate>Thu, 03 Dec 2026 09:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>OpenAI announces GPT-6.2 Cyber, its next security model, with early access via API, Codex and Bedrock</title>
-      <link>https://openai.com/index/openai-aws-reinvent-2026/</link>
-      <guid isPermaLink="true">https://openai.com/index/openai-aws-reinvent-2026/</guid>
-      <category>model APIs</category>
-      <description>OpenAI announces GPT-6.2 Cyber, its next security model, with early access via API, Codex and Bedrock</description>
-      <pubDate>Thu, 03 Dec 2026 09:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Microsoft Research publishes Freehand, a minimal open-source agent harness</title>
-      <link>https://windowsforum.com/news/microsoft-research-freehand-ai-agent-harness-claims-lower-costs-but-lacks-sandbox-and-native-windows-support.455099/</link>
-      <guid isPermaLink="true">https://windowsforum.com/news/microsoft-research-freehand-ai-agent-harness-claims-lower-costs-but-lacks-sandbox-and-native-windows-support.455099/</guid>
-      <category>model APIs / agent frameworks</category>
-      <description>Microsoft Research publishes Freehand, a minimal open-source agent harness</description>
-      <pubDate>Thu, 03 Dec 2026 09:20:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
