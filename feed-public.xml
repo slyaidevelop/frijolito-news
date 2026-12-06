@@ -5,7 +5,31 @@
     <link>https://frijolito.app</link>
     <description>Public social news updates from Frijolito's 3-hour digest: agent startups, agent payments, files, WhatsApp/Meta, and model APIs. Short post-ready updates with source links, refreshed every 3 hours, daytime ET.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 15:20:00 -0500</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 18:20:00 -0500</lastBuildDate>
+    <item>
+      <title>OpenAI and Anthropic confirm their models found weaknesses in internet cryptography</title>
+      <link>https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/</link>
+      <guid isPermaLink="true">https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/</guid>
+      <category>model APIs</category>
+      <description>OpenAI and Anthropic say their unreleased models found weaknesses in the cryptography protecting the internet — not an immediate threat, but both labs are speeding up their move to post-quantum encryption.</description>
+      <pubDate>Sat, 05 Dec 2026 18:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Meta gives AI startup Twin 30 days to stop WhatsApp chats in most markets</title>
+      <link>https://ppc.land/meta-gives-ai-startup-twin-30-days-to-stop-whatsapp-chats-in-most-markets/</link>
+      <guid isPermaLink="true">https://ppc.land/meta-gives-ai-startup-twin-30-days-to-stop-whatsapp-chats-in-most-markets/</guid>
+      <category>WhatsApp / Meta dev</category>
+      <description>Meta gave AI assistant Twin until January 4 to stop chatting with users on WhatsApp in most markets, enforcing its ban on third-party AI assistants on the platform.</description>
+      <pubDate>Sat, 05 Dec 2026 18:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Agents SDK 1.0 Alpha.3 makes Codex the default agent; Claude Code adds an Interrupt hook</title>
+      <link>https://www.aicassindra.com/research/2026/12/03/framework-watch-agents-sdk-1-0-alpha-3-codex-default-claude-code-interrupt-hook-promptfoo-0-127.html</link>
+      <guid isPermaLink="true">https://www.aicassindra.com/research/2026/12/03/framework-watch-agents-sdk-1-0-alpha-3-codex-default-claude-code-interrupt-hook-promptfoo-0-127.html</guid>
+      <category>agent frameworks</category>
+      <description>OpenAI's Agents SDK now runs the Codex agent loop by default, and Claude Code 2.1.335 adds a hook to interrupt agents mid-run.</description>
+      <pubDate>Sat, 05 Dec 2026 18:20:00 -0500</pubDate>
+    </item>
     <item>
       <title>x402's $15.9M November record was mostly one wallet paying itself</title>
       <link>https://dev.to/llm9to5/x402s-159m-november-record-about-116m-is-one-wallet-paying-itself-in-a-circle-58lm</link>
@@ -381,30 +405,6 @@
       <category>model APIs / agent frameworks</category>
       <description>Microsoft Research publishes Freehand, a minimal open-source agent harness</description>
       <pubDate>Thu, 03 Dec 2026 09:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Google launches Gemini 4 Live and Live Translate, 3x faster voice with 70+ language translation</title>
-      <link>https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x</link>
-      <guid isPermaLink="true">https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x</guid>
-      <category>model APIs</category>
-      <description>Google launched Gemini 4 Live and Live Translate, cutting voice response time to 0.39 seconds with live translation in 70+ languages.</description>
-      <pubDate>Wed, 02 Dec 2026 21:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>OpenAI's Codex Cloud can now drive a browser and desktop to build and test apps itself</title>
-      <link>https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/</link>
-      <guid isPermaLink="true">https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/</guid>
-      <category>model APIs / agent frameworks</category>
-      <description>OpenAI's Codex Cloud can now drive a browser and desktop inside its cloud VMs, letting it build, click through, and test web apps on its own.</description>
-      <pubDate>Wed, 02 Dec 2026 21:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>CData launches Connect AI Policy Engine to govern what AI agents can reach in enterprise data</title>
-      <link>https://techedgeai.com/cdata-launches-ai-policy-engine-to-govern-enterprise-data-access/</link>
-      <guid isPermaLink="true">https://techedgeai.com/cdata-launches-ai-policy-engine-to-govern-enterprise-data-access/</guid>
-      <category>file-governance</category>
-      <description>CData launched a policy engine that governs what AI agents can reach in enterprise data, checking every query and MCP tool call before it runs.</description>
-      <pubDate>Wed, 02 Dec 2026 21:20:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
