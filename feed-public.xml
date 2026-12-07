@@ -5,13 +5,37 @@
     <link>https://frijolito.app</link>
     <description>Public social news updates from Frijolito's 3-hour digest: agent startups, agent payments, files, WhatsApp/Meta, and model APIs. Short post-ready updates with source links, refreshed every 3 hours, daytime ET.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 09:20:00 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 12:20:00 -0500</lastBuildDate>
+    <item>
+      <title>OpenAI announces GPT-6.2 Cyber, a security model for authorized defensive work</title>
+      <link>https://www.advanceintelligence.ai/story/2026-12-01-08</link>
+      <guid isPermaLink="true">https://www.advanceintelligence.ai/story/2026-12-01-08</guid>
+      <category>model APIs</category>
+      <description>OpenAI announced GPT-6.2 Cyber, a security-focused model for authorized defensive work, in early access via the API, Codex and Amazon Bedrock, with up to $25 million in AWS credits for eligible security teams.</description>
+      <pubDate>Mon, 07 Dec 2026 12:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>x402 settled $13.5M in 30 days to Dec 6, up from $8.1M the month before</title>
+      <link>https://castlelabs.io/research/topics/ai</link>
+      <guid isPermaLink="true">https://castlelabs.io/research/topics/ai</guid>
+      <category>agentic commerce rails</category>
+      <description>x402 agent payments settled $13.5 million in the 30 days to December 6, up from $8.1 million the month before, with Base carrying 69% of the volume.</description>
+      <pubDate>Mon, 07 Dec 2026 12:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Best payments tools for AI agents compared: Coinbase x402, PayAI, Crossmint and more</title>
+      <link>https://bestagentstack.com/payments-for-ai-agents.html</link>
+      <guid isPermaLink="true">https://bestagentstack.com/payments-for-ai-agents.html</guid>
+      <category>agentic commerce rails</category>
+      <description>A new comparison of agent payment tools finds Coinbase's x402 Facilitator the best overall, with the first 1,000 transactions a month free, and PayAI the best agent-native alternative with no percentage fee.</description>
+      <pubDate>Mon, 07 Dec 2026 12:20:00 -0500</pubDate>
+    </item>
     <item>
       <title>Mastercard opens Agent Pay for Machines to developers in early access</title>
       <link>https://coinmarketcap.com/academy/article/mastercard-agent-pay-machines-early-access</link>
       <guid isPermaLink="true">https://coinmarketcap.com/academy/article/mastercard-agent-pay-machines-early-access</guid>
       <category>agentic commerce rails</category>
-      <description>Mastercard opened early access to Agent Pay for Machines, letting developers build AI agents that can pay for digital services using the x402 protocol.</description>
+      <description>Mastercard opens Agent Pay for Machines to developers in early access</description>
       <pubDate>Mon, 07 Dec 2026 09:20:00 -0500</pubDate>
     </item>
     <item>
@@ -19,7 +43,7 @@
       <link>https://techmandan.blog/posts/stop-letting-ai-agents-borrow-human-tokens</link>
       <guid isPermaLink="true">https://techmandan.blog/posts/stop-letting-ai-agents-borrow-human-tokens</guid>
       <category>agent governance</category>
-      <description>Microsoft made Entra Agent ID generally available and previewed a firewall that inspects Model Context Protocol traffic per server, method and tool.</description>
+      <description>Microsoft made Entra Agent ID lifecycle policies generally available and previewed an MCP firewall that inspects agent tool calls at the network edge.</description>
       <pubDate>Mon, 07 Dec 2026 09:20:00 -0500</pubDate>
     </item>
     <item>
@@ -27,7 +51,7 @@
       <link>https://aibacon.net/posts/openai-mcpfs-mounts-mcp-servers-as-filesystem-dec-1.html</link>
       <guid isPermaLink="true">https://aibacon.net/posts/openai-mcpfs-mounts-mcp-servers-as-filesystem-dec-1.html</guid>
       <category>file-governance</category>
-      <description>OpenAI open-sourced mcpfs, a tool that mounts MCP servers as a read-only filesystem so agent tools work like ordinary files and shell scripts.</description>
+      <description>OpenAI open-sources mcpfs, mounting MCP servers as a read-only filesystem</description>
       <pubDate>Mon, 07 Dec 2026 09:20:00 -0500</pubDate>
     </item>
     <item>
@@ -35,7 +59,7 @@
       <link>https://techailatest.news/ai-agents/managed-ai-agent-platforms-compared-explained</link>
       <guid isPermaLink="true">https://techailatest.news/ai-agents/managed-ai-agent-platforms-compared-explained</guid>
       <category>agent frameworks</category>
-      <description>A comparison of managed AI agent platforms finds Claude Managed Agents now in beta on Amazon Bedrock, with Microsoft's Copilot harness moving to paid preview pricing.</description>
+      <description>Managed AI agent platforms compared as hosted runtimes get real pricing</description>
       <pubDate>Mon, 07 Dec 2026 09:20:00 -0500</pubDate>
     </item>
     <item>
@@ -43,7 +67,7 @@
       <link>https://whatatalk.com/blog/messaging-account-id-migration-whatsapp-api</link>
       <guid isPermaLink="true">https://whatatalk.com/blog/messaging-account-id-migration-whatsapp-api</guid>
       <category>WhatsApp/Meta dev</category>
-      <description>WhatsApp Business API integrations must switch to the new messaging_account_id parameter before December 31, 2026, or risk messages failing to bill and route correctly.</description>
+      <description>WhatsApp API integrations must switch to messaging_account_id by Dec 31</description>
       <pubDate>Mon, 07 Dec 2026 09:20:00 -0500</pubDate>
     </item>
     <item>
@@ -51,7 +75,7 @@
       <link>https://i10x.ai/news/ai-funding-deals-this-week-cognition-baseten-discovery-loop-dec-6-2026</link>
       <guid isPermaLink="true">https://i10x.ai/news/ai-funding-deals-this-week-cognition-baseten-discovery-loop-dec-6-2026</guid>
       <category>agent-startup funding</category>
-      <description>Cognition and Baseten each raised $3 billion this week, and Jeff Dean's new company Discovery Loop closed a $1.2 billion seed before shipping a product.</description>
+      <description>AI funding week: Cognition and Baseten each raise $3B; Discovery Loop closes a $1.2B seed</description>
       <pubDate>Sun, 06 Dec 2026 21:20:00 -0500</pubDate>
     </item>
     <item>
@@ -59,7 +83,7 @@
       <link>https://businessbearings.com/articles/narrative-raises-25m-to-teach-ai-how-banks-actually-decide</link>
       <guid isPermaLink="true">https://businessbearings.com/articles/narrative-raises-25m-to-teach-ai-how-banks-actually-decide</guid>
       <category>agent-startup funding</category>
-      <description>Narrative raised $25 million to build AI agents that handle bank compliance reviews, learning how each bank applies its own policies.</description>
+      <description>Narrative raises $25M Series A for bank-compliance AI agents</description>
       <pubDate>Sun, 06 Dec 2026 21:20:00 -0500</pubDate>
     </item>
     <item>
@@ -67,7 +91,7 @@
       <link>https://futurumgroup.com/insights/f5-buys-zenity-to-take-ai-agent-security-past-the-proxy/</link>
       <guid isPermaLink="true">https://futurumgroup.com/insights/f5-buys-zenity-to-take-ai-agent-security-past-the-proxy/</guid>
       <category>agent governance</category>
-      <description>F5 agreed to acquire AI agent security company Zenity for about $700 million, its third AI security acquisition in 15 months.</description>
+      <description>F5 to acquire Zenity for ~$700M, folding agent security into its platform</description>
       <pubDate>Sun, 06 Dec 2026 12:20:00 -0500</pubDate>
     </item>
     <item>
@@ -75,7 +99,7 @@
       <link>https://www.prnewswire.com/news-releases/outset-raises-80-million-series-c-to-bring-customer-understanding-into-every-decision-302954622.html</link>
       <guid isPermaLink="true">https://www.prnewswire.com/news-releases/outset-raises-80-million-series-c-to-bring-customer-understanding-into-every-decision-302954622.html</guid>
       <category>agent-startup funding</category>
-      <description>Outset raised $80 million in Series C funding led by Scale Venture Partners, with strategic backing from Dropbox, Figma and HubSpot.</description>
+      <description>Outset raises $80M Series C at $800M valuation</description>
       <pubDate>Sun, 06 Dec 2026 12:20:00 -0500</pubDate>
     </item>
     <item>
@@ -83,7 +107,7 @@
       <link>https://cryptocoinshow.com/learn/ai-agents-and-crypto-payments/</link>
       <guid isPermaLink="true">https://cryptocoinshow.com/learn/ai-agents-and-crypto-payments/</guid>
       <category>agentic commerce rails</category>
-      <description>A new guide to how AI agents pay each other finds only a small share of x402 payments are likely real agent transactions — headline counts overstate the market.</description>
+      <description>How do AI agents pay each other? x402, AP2, Tempo and the race for machine money, explained</description>
       <pubDate>Sun, 06 Dec 2026 12:20:00 -0500</pubDate>
     </item>
     <item>
@@ -91,7 +115,7 @@
       <link>https://finance.biggo.com/news/72f45d2d-6e95-4018-a47a-0508ca49a4ec</link>
       <guid isPermaLink="true">https://finance.biggo.com/news/72f45d2d-6e95-4018-a47a-0508ca49a4ec</guid>
       <category>Base44/Instinct ecosystem</category>
-      <description>Instinct, the AI assistant that works inside messengers with no standalone app, is valued at about $10 billion with just 14 employees and payment flow approaching $1 billion a year.</description>
+      <description>Instinct: the 14-employee AI assistant valued at ~$10B, with payment flow nearing $1B a year</description>
       <pubDate>Sun, 06 Dec 2026 12:20:00 -0500</pubDate>
     </item>
     <item>
@@ -179,7 +203,7 @@
       <link>https://www.techrepublic.com/article/news-openai-dots-chatgpt-plus/</link>
       <guid isPermaLink="true">https://www.techrepublic.com/article/news-openai-dots-chatgpt-plus/</guid>
       <category>agent ecosystem</category>
-      <description>OpenAI brought its always-on Dots agents to ChatGPT Plus worldwide at no extra charge, opening them to users in Europe for the first time.</description>
+      <description>OpenAI brings Dots to ChatGPT Plus worldwide and into Europe</description>
       <pubDate>Sat, 05 Dec 2026 12:20:00 -0500</pubDate>
     </item>
     <item>
@@ -187,7 +211,7 @@
       <link>https://coderlegion.com/36950/x402-daily-ep-9-x402-goes-yen-jpyc-lands-on-polygon-hive402-verified-payable-hits-82-652</link>
       <guid isPermaLink="true">https://coderlegion.com/36950/x402-daily-ep-9-x402-goes-yen-jpyc-lands-on-polygon-hive402-verified-payable-hits-82-652</guid>
       <category>agentic commerce rails</category>
-      <description>x402 payments gained a second currency: agents can now pay for API data in yen-pegged JPYC on Polygon, alongside USDC.</description>
+      <description>x402 goes yen: JPYC lands on Polygon via AgentPay402</description>
       <pubDate>Sat, 05 Dec 2026 12:20:00 -0500</pubDate>
     </item>
     <item>
@@ -195,7 +219,7 @@
       <link>https://servernewshub.com/google-gke-agent-gateway-governance-2026/</link>
       <guid isPermaLink="true">https://servernewshub.com/google-gke-agent-gateway-governance-2026/</guid>
       <category>agent governance</category>
-      <description>Google added governed access controls for AI agents running on Kubernetes, so one policy decides who can call an agent and which tools it may use.</description>
+      <description>Google brings Agent Gateway governance to GKE</description>
       <pubDate>Sat, 05 Dec 2026 12:20:00 -0500</pubDate>
     </item>
     <item>
@@ -219,7 +243,7 @@
       <link>https://www.thesaasnews.com/news/cognition-raises-3b-other/</link>
       <guid isPermaLink="true">https://www.thesaasnews.com/news/cognition-raises-3b-other/</guid>
       <category>agent-startup funding</category>
-      <description>Cognition raises $3B+ at $78B valuation as Devin revenue run-rate hits $1.4B</description>
+      <description>Cognition raised over $3 billion at a $78 billion valuation, with revenue from its Devin coding agents up to a $1.4 billion run rate since September.</description>
       <pubDate>Fri, 04 Dec 2026 21:20:00 -0500</pubDate>
     </item>
     <item>
@@ -227,7 +251,7 @@
       <link>https://dev.to/llm9to5/x402-211-million-transactions-44m-settled-where-the-number-comes-from-and-what-is-inside-4anm</link>
       <guid isPermaLink="true">https://dev.to/llm9to5/x402-211-million-transactions-44m-settled-where-the-number-comes-from-and-what-is-inside-4anm</guid>
       <category>agentic commerce rails</category>
-      <description>The 211M x402 transactions, $44M settled headline, unpacked</description>
+      <description>A closer look at the '211 million x402 transactions' headline finds most of the settled dollars came from a 2025 token-trading period, not agent payments.</description>
       <pubDate>Fri, 04 Dec 2026 21:20:00 -0500</pubDate>
     </item>
     <item>
@@ -235,7 +259,7 @@
       <link>https://windowsforum.com/news/enterprise-ai-data-updates-snowflake-and-microsoft-expand-azure-and-fabric-ties-as-agent-governance-grows.455398/</link>
       <guid isPermaLink="true">https://windowsforum.com/news/enterprise-ai-data-updates-snowflake-and-microsoft-expand-azure-and-fabric-ties-as-agent-governance-grows.455398/</guid>
       <category>file-governance</category>
-      <description>Snowflake commits multi-billion-dollar Azure spend, wires Cortex Agents into Foundry and Copilot</description>
+      <description>Snowflake committed multi-billion-dollar Azure spend over five years, wiring its AI agents into Microsoft Foundry and Copilot while keeping its own access controls.</description>
       <pubDate>Fri, 04 Dec 2026 21:20:00 -0500</pubDate>
     </item>
     <item>
@@ -243,7 +267,7 @@
       <link>https://pomegra.io/startups/narrative-exits-stealth-with-30m-for-compliance-ai-in-2026-2026-12-03</link>
       <guid isPermaLink="true">https://pomegra.io/startups/narrative-exits-stealth-with-30m-for-compliance-ai-in-2026-2026-12-03</guid>
       <category>agent-startup funding</category>
-      <description>Narrative exits stealth with $30M for compliance AI agents</description>
+      <description>Narrative came out of stealth with $30 million to build AI agents for risk and compliance work at regulated businesses.</description>
       <pubDate>Fri, 04 Dec 2026 21:20:00 -0500</pubDate>
     </item>
     <item>
@@ -259,7 +283,7 @@
       <link>https://www.weex.com/news/detail/openledgers-heyopen-takes-x402-beyond-the-chatbot-dzwkuq3cur8p49bfjuqpq1xf</link>
       <guid isPermaLink="true">https://www.weex.com/news/detail/openledgers-heyopen-takes-x402-beyond-the-chatbot-dzwkuq3cur8p49bfjuqpq1xf</guid>
       <category>agentic commerce rails</category>
-      <description>OpenLedger HeyOpen added x402 payments to its developer API, letting AI agents pay per request for access to more than 100 models.</description>
+      <description>OpenLedger's HeyOpen added x402 payments to its developer API, letting AI agents pay per request for access to more than 100 models.</description>
       <pubDate>Fri, 04 Dec 2026 20:20:00 -0500</pubDate>
     </item>
     <item>
@@ -307,7 +331,7 @@
       <link>https://www.cxnetwork.com/cx-experience/news/every-cx-start-up-funding-deal-you-need-to-know-december-4</link>
       <guid isPermaLink="true">https://www.cxnetwork.com/cx-experience/news/every-cx-start-up-funding-deal-you-need-to-know-december-4</guid>
       <category>agent-startup funding</category>
-      <description>Outset raised $80M in Series C funding to bring customer understanding into every decision, with backing from Dropbox, Figma and HubSpot Ventures.</description>
+      <description>Outset raises $80M Series C to bring customer understanding into every decision</description>
       <pubDate>Fri, 04 Dec 2026 12:20:00 -0500</pubDate>
     </item>
     <item>
@@ -315,7 +339,7 @@
       <link>https://mer.vin/news/qwen4-gemini-mid-chat-honeytokens-4-december-2026/</link>
       <guid isPermaLink="true">https://mer.vin/news/qwen4-gemini-mid-chat-honeytokens-4-december-2026/</guid>
       <category>model APIs</category>
-      <description>Google's Gemini API now lets agents change system rules mid-conversation without losing the prompt cache, and Anthropic added honeytoken tripwires that stopped about 93% of sandbox escapes in its tests.</description>
+      <description>Gemini lets agents swap system rules mid-chat; Anthropic ships honeytokens and a Terraform provider</description>
       <pubDate>Fri, 04 Dec 2026 12:20:00 -0500</pubDate>
     </item>
     <item>
@@ -323,7 +347,7 @@
       <link>https://zinbiel.net/daily-ai-engineering-brief-2026-12-04/</link>
       <guid isPermaLink="true">https://zinbiel.net/daily-ai-engineering-brief-2026-12-04/</guid>
       <category>model APIs / agent frameworks</category>
-      <description>OpenAI retires GPT-5 and o3 on December 11 and GitHub retires several Copilot models on December 14 — builders still on those models need to migrate this week.</description>
+      <description>OpenAI shuts GPT-5 and o3 on Dec 11; GitHub retires Copilot models Dec 14; Gemini CLI CVE disclosed</description>
       <pubDate>Fri, 04 Dec 2026 12:20:00 -0500</pubDate>
     </item>
     <item>
@@ -331,7 +355,7 @@
       <link>https://af.net/realtime/minimax-launches-2-74t-parameter-m4-model-at-0-80-per-million-tokens/</link>
       <guid isPermaLink="true">https://af.net/realtime/minimax-launches-2-74t-parameter-m4-model-at-0-80-per-million-tokens/</guid>
       <category>model APIs</category>
-      <description>MiniMax launched M4, a 2.74-trillion-parameter model priced at $0.80 per million input tokens, live on its API — though the open weights are still pending safety review.</description>
+      <description>MiniMax launches M4, a 2.74T-parameter model at $0.80 per 1M tokens</description>
       <pubDate>Fri, 04 Dec 2026 09:20:00 -0500</pubDate>
     </item>
     <item>
@@ -339,7 +363,7 @@
       <link>https://huggingface.co/blog/qwen4</link>
       <guid isPermaLink="true">https://huggingface.co/blog/qwen4</guid>
       <category>model APIs</category>
-      <description>Alibaba open-sourced Qwen4-35B-A3B, a multimodal model with a 1-million-token context that can run on a single high-end GPU.</description>
+      <description>Alibaba open-sources Qwen4-35B-A3B with a 1M-token context</description>
       <pubDate>Fri, 04 Dec 2026 09:20:00 -0500</pubDate>
     </item>
     <item>
@@ -347,7 +371,7 @@
       <link>https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents</link>
       <guid isPermaLink="true">https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents</guid>
       <category>model APIs / agent frameworks</category>
-      <description>AWS and Anthropic announced Claude models can now run inside customer data centers via AWS AI Factories, with Claude Managed Agents for Bedrock in preview.</description>
+      <description>AWS and Anthropic bring Claude on-premises via AI Factories</description>
       <pubDate>Fri, 04 Dec 2026 09:20:00 -0500</pubDate>
     </item>
     <item>
@@ -355,7 +379,7 @@
       <link>https://cryptonews.net/news/market/33829914/</link>
       <guid isPermaLink="true">https://cryptonews.net/news/market/33829914/</guid>
       <category>agentic commerce rails</category>
-      <description>AI-agent payments on the XRP Ledger passed 16.4 million, with more than 5,500 services agents can now pay for.</description>
+      <description>XRP Ledger AI-agent payments top 16.4M as services pass 5,500</description>
       <pubDate>Fri, 04 Dec 2026 09:20:00 -0500</pubDate>
     </item>
     <item>
@@ -363,7 +387,7 @@
       <link>https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws</link>
       <guid isPermaLink="true">https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws</guid>
       <category>model APIs / agent frameworks</category>
-      <description>Anthropic's Claude Managed Agents are now in public preview on Amazon Bedrock, and Claude models can run inside customer data centers for the first time via AWS AI Factories.</description>
+      <description>Claude Managed Agents lands on Amazon Bedrock, and Claude goes on-prem via AWS AI Factories</description>
       <pubDate>Thu, 03 Dec 2026 21:20:00 -0500</pubDate>
     </item>
     <item>
@@ -371,7 +395,7 @@
       <link>https://futurumgroup.com/insights/neutral-ai-agent-governance-is-servicenows-edge-on-aws/</link>
       <guid isPermaLink="true">https://futurumgroup.com/insights/neutral-ai-agent-governance-is-servicenows-edge-on-aws/</guid>
       <category>agent governance</category>
-      <description>ServiceNow linked its AI control tower to Amazon Bedrock AgentCore so companies can write agent governance policies once and apply them across platforms.</description>
+      <description>ServiceNow links its AI control tower to AWS AgentCore for cross-cloud agent governance</description>
       <pubDate>Thu, 03 Dec 2026 21:20:00 -0500</pubDate>
     </item>
     <item>
@@ -379,31 +403,7 @@
       <link>https://www.reuters.com/business/ai-startup-cognition-valued-78-billion-3-billion-funding-round-2026-12-03/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/ai-startup-cognition-valued-78-billion-3-billion-funding-round-2026-12-03/</guid>
       <category>agent-startup funding</category>
-      <description>Cognition, the maker of coding agent Devin, raised over $3 billion at a $78 billion valuation, up from $48 billion just three months ago.</description>
-      <pubDate>Thu, 03 Dec 2026 18:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>OpenAI and SpaceX reach deal keeping GPT-6 models in Grok Build</title>
-      <link>https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/</link>
-      <guid isPermaLink="true">https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/</guid>
-      <category>model APIs / agent frameworks</category>
-      <description>OpenAI and SpaceX reached a deal to keep GPT-6 models, including Astra, available in Grok Build, the coding tool formerly known as Cursor.</description>
-      <pubDate>Thu, 03 Dec 2026 18:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Choreo Labs launches Choreo Cloud to govern AI agents, MCP traffic and enterprise identities</title>
-      <link>https://techitupme.com/choreo-labs-launches-choreo-cloud-for-ai-governance/</link>
-      <guid isPermaLink="true">https://techitupme.com/choreo-labs-launches-choreo-cloud-for-ai-governance/</guid>
-      <category>agent governance</category>
-      <description>Choreo Labs launched Choreo Cloud, a platform that governs AI agents, MCP traffic, APIs and enterprise identities from one place on AWS.</description>
-      <pubDate>Thu, 03 Dec 2026 18:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Resolvd raises $7M seed to deploy an AI workforce in hospital supply chains</title>
-      <link>https://www.beckershospitalreview.com/supply-chain/supply-chain-startup-raises-7m-to-deploy-ai-workforce/</link>
-      <guid isPermaLink="true">https://www.beckershospitalreview.com/supply-chain/supply-chain-startup-raises-7m-to-deploy-ai-workforce/</guid>
-      <category>agent-startup funding</category>
-      <description>Resolvd raised $7 million in seed funding to deploy AI agents that find and recover lost savings in hospital supply chains.</description>
+      <description>Cognition raises over $3B at a $78B valuation, up from $48B in September</description>
       <pubDate>Thu, 03 Dec 2026 18:20:00 -0500</pubDate>
     </item>
   </channel>
