@@ -5,7 +5,47 @@
     <link>https://frijolito.app</link>
     <description>Public social news updates from Frijolito's 3-hour digest: agent startups, agent payments, files, WhatsApp/Meta, and model APIs. Short post-ready updates with source links, refreshed every 3 hours, daytime ET.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 21:20:00 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 09:20:00 -0500</lastBuildDate>
+    <item>
+      <title>Mastercard opens Agent Pay for Machines to developers in early access</title>
+      <link>https://coinmarketcap.com/academy/article/mastercard-agent-pay-machines-early-access</link>
+      <guid isPermaLink="true">https://coinmarketcap.com/academy/article/mastercard-agent-pay-machines-early-access</guid>
+      <category>agentic commerce rails</category>
+      <description>Mastercard opened early access to Agent Pay for Machines, letting developers build AI agents that can pay for digital services using the x402 protocol.</description>
+      <pubDate>Mon, 07 Dec 2026 09:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Microsoft Entra Agent ID goes GA and an MCP firewall enters public preview</title>
+      <link>https://techmandan.blog/posts/stop-letting-ai-agents-borrow-human-tokens</link>
+      <guid isPermaLink="true">https://techmandan.blog/posts/stop-letting-ai-agents-borrow-human-tokens</guid>
+      <category>agent governance</category>
+      <description>Microsoft made Entra Agent ID generally available and previewed a firewall that inspects Model Context Protocol traffic per server, method and tool.</description>
+      <pubDate>Mon, 07 Dec 2026 09:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>OpenAI open-sources mcpfs, mounting MCP servers as a read-only filesystem</title>
+      <link>https://aibacon.net/posts/openai-mcpfs-mounts-mcp-servers-as-filesystem-dec-1.html</link>
+      <guid isPermaLink="true">https://aibacon.net/posts/openai-mcpfs-mounts-mcp-servers-as-filesystem-dec-1.html</guid>
+      <category>file-governance</category>
+      <description>OpenAI open-sourced mcpfs, a tool that mounts MCP servers as a read-only filesystem so agent tools work like ordinary files and shell scripts.</description>
+      <pubDate>Mon, 07 Dec 2026 09:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Managed AI agent platforms compared as hosted runtimes get real pricing</title>
+      <link>https://techailatest.news/ai-agents/managed-ai-agent-platforms-compared-explained</link>
+      <guid isPermaLink="true">https://techailatest.news/ai-agents/managed-ai-agent-platforms-compared-explained</guid>
+      <category>agent frameworks</category>
+      <description>A comparison of managed AI agent platforms finds Claude Managed Agents now in beta on Amazon Bedrock, with Microsoft's Copilot harness moving to paid preview pricing.</description>
+      <pubDate>Mon, 07 Dec 2026 09:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>WhatsApp API integrations must switch to messaging_account_id by Dec 31</title>
+      <link>https://whatatalk.com/blog/messaging-account-id-migration-whatsapp-api</link>
+      <guid isPermaLink="true">https://whatatalk.com/blog/messaging-account-id-migration-whatsapp-api</guid>
+      <category>WhatsApp/Meta dev</category>
+      <description>WhatsApp Business API integrations must switch to the new messaging_account_id parameter before December 31, 2026, or risk messages failing to bill and route correctly.</description>
+      <pubDate>Mon, 07 Dec 2026 09:20:00 -0500</pubDate>
+    </item>
     <item>
       <title>AI funding week: Cognition and Baseten each raise $3B; Discovery Loop closes a $1.2B seed</title>
       <link>https://i10x.ai/news/ai-funding-deals-this-week-cognition-baseten-discovery-loop-dec-6-2026</link>
@@ -191,14 +231,6 @@
       <pubDate>Fri, 04 Dec 2026 21:20:00 -0500</pubDate>
     </item>
     <item>
-      <title>Microsoft Entra Agent ID goes GA; MCP firewall enters preview</title>
-      <link>https://techmandan.blog/posts/stop-letting-ai-agents-borrow-human-tokens</link>
-      <guid isPermaLink="true">https://techmandan.blog/posts/stop-letting-ai-agents-borrow-human-tokens</guid>
-      <category>agent governance</category>
-      <description>Microsoft Entra Agent ID goes GA; MCP firewall enters preview</description>
-      <pubDate>Fri, 04 Dec 2026 21:20:00 -0500</pubDate>
-    </item>
-    <item>
       <title>Snowflake commits multi-billion-dollar Azure spend, wires Cortex Agents into Foundry and Copilot</title>
       <link>https://windowsforum.com/news/enterprise-ai-data-updates-snowflake-and-microsoft-expand-azure-and-fabric-ties-as-agent-governance-grows.455398/</link>
       <guid isPermaLink="true">https://windowsforum.com/news/enterprise-ai-data-updates-snowflake-and-microsoft-expand-azure-and-fabric-ties-as-agent-governance-grows.455398/</guid>
@@ -373,38 +405,6 @@
       <category>agent-startup funding</category>
       <description>Resolvd raised $7 million in seed funding to deploy AI agents that find and recover lost savings in hospital supply chains.</description>
       <pubDate>Thu, 03 Dec 2026 18:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Baseten raises $3B Series G at $26B/$30B valuations to run AI models for enterprises</title>
-      <link>https://markets.financialcontent.com/stocks/article/gnwcq-2026-12-3-baseten-raises-3-billion-to-help-companies-build-durable-intelligence</link>
-      <guid isPermaLink="true">https://markets.financialcontent.com/stocks/article/gnwcq-2026-12-3-baseten-raises-3-billion-to-help-companies-build-durable-intelligence</guid>
-      <category>agent-startup funding</category>
-      <description>Baseten raised $3 billion in Series G financing at $26B and $30B valuations to help companies run AI models, with Nvidia among the investors.</description>
-      <pubDate>Thu, 03 Dec 2026 15:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>OpenAI and SpaceX agree to keep GPT-6 models in Grok Build</title>
-      <link>https://sobasically.ai/topics/developer-tools/</link>
-      <guid isPermaLink="true">https://sobasically.ai/topics/developer-tools/</guid>
-      <category>model APIs / agent frameworks</category>
-      <description>OpenAI and SpaceX agreed to keep GPT-6 models available in Grok Build, the coding tool formerly known as Cursor.</description>
-      <pubDate>Thu, 03 Dec 2026 15:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>OpenAI introduces GPT-6.2 Cyber, a security model in early access on API, Codex and Bedrock</title>
-      <link>https://arun477.github.io/feed/release/</link>
-      <guid isPermaLink="true">https://arun477.github.io/feed/release/</guid>
-      <category>model APIs</category>
-      <description>OpenAI introduced GPT-6.2 Cyber, a security-focused model in early access on its API, Codex and Amazon Bedrock.</description>
-      <pubDate>Thu, 03 Dec 2026 15:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Isomorph raises $3.5M to secure AI-built enterprise apps and agents</title>
-      <link>https://dealroom.co/news/178382-isomorph-raises-3-5m-to-secure-ai-built-enterprise-apps/</link>
-      <guid isPermaLink="true">https://dealroom.co/news/178382-isomorph-raises-3-5m-to-secure-ai-built-enterprise-apps/</guid>
-      <category>agent governance</category>
-      <description>Isomorph raised $3.5M led by RTP Global to secure and govern AI-built apps and agents inside companies' own clouds.</description>
-      <pubDate>Thu, 03 Dec 2026 15:20:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
