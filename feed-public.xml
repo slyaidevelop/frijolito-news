@@ -5,7 +5,23 @@
     <link>https://frijolito.app</link>
     <description>Public social news updates from Frijolito's 3-hour digest: agent startups, agent payments, files, WhatsApp/Meta, and model APIs. Short post-ready updates with source links, refreshed every 3 hours, daytime ET.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 21:20:00 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 09:20:00 -0500</lastBuildDate>
+    <item>
+      <title>Viktor raises $100M Series B at $2B valuation to build AI agents for entire businesses</title>
+      <link>https://techstartups.com/2026/12/08/startup-funding-news-today-december-8-2026-viktor-navi-georgiamune-kora-security-nox-metals-rayneo-more/</link>
+      <guid isPermaLink="true">https://techstartups.com/2026/12/08/startup-funding-news-today-december-8-2026-viktor-navi-georgiamune-kora-security-nox-metals-rayneo-more/</guid>
+      <category>agent-startup funding</category>
+      <description>Viktor raised $100 million at a $2 billion valuation to build AI agents that work across an entire business, connecting to the tools companies already use.</description>
+      <pubDate>Tue, 08 Dec 2026 09:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Indices raises $3M pre-seed for web-agent infrastructure</title>
+      <link>https://www.thesaasnews.com/news/indices-raises-3m-pre-seed/</link>
+      <guid isPermaLink="true">https://www.thesaasnews.com/news/indices-raises-3m-pre-seed/</guid>
+      <category>agent-startup funding</category>
+      <description>Indices raised $3 million to build infrastructure that lets AI web agents interact with the web more reliably, led by Root Ventures.</description>
+      <pubDate>Tue, 08 Dec 2026 09:20:00 -0500</pubDate>
+    </item>
     <item>
       <title>Kleyr maps the agentic-commerce timeline: 42 milestones from MCP to ChatGPT Wallet</title>
       <link>https://kleyr.ai/blog/agentic-commerce-timeline</link>
@@ -388,22 +404,6 @@
       <guid isPermaLink="true">https://www.weex.com/news/detail/openledgers-heyopen-takes-x402-beyond-the-chatbot-dzwkuq3cur8p49bfjuqpq1xf</guid>
       <category>agentic commerce rails</category>
       <description>OpenLedger HeyOpen added x402 payments to its developer API, letting AI agents pay per request for access to more than 100 models.</description>
-      <pubDate>Fri, 04 Dec 2026 20:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Gaurav Munjal's consumer AI startup Magic Inc raises $11M at $55M valuation</title>
-      <link>https://inc42.com/buzz/gaurav-munjals-new-consumer-ai-startup-magic-raises-11-mn-at-55-mn-valuation-_/</link>
-      <guid isPermaLink="true">https://inc42.com/buzz/gaurav-munjals-new-consumer-ai-startup-magic-raises-11-mn-at-55-mn-valuation-_/</guid>
-      <category>agent-startup funding</category>
-      <description>Unacademy co-founder Gaurav Munjal raised $11 million for his new consumer AI startup Magic Inc, led by Peak XV Partners at a $55 million valuation.</description>
-      <pubDate>Fri, 04 Dec 2026 20:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Claude Code adds Bedrock and Google Cloud support; OpenAI ships Codex 0.174.0 with cloud chats</title>
-      <link>https://ai.dvirbi.com/en/brief/2026-12-04</link>
-      <guid isPermaLink="true">https://ai.dvirbi.com/en/brief/2026-12-04</guid>
-      <category>agent frameworks</category>
-      <description>Claude Code added Amazon Bedrock and Google Cloud support, and OpenAI shipped Codex 0.174.0 with cloud chats - both coding-agent tools widening where they can run.</description>
       <pubDate>Fri, 04 Dec 2026 20:20:00 -0500</pubDate>
     </item>
   </channel>
