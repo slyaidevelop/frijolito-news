@@ -5,7 +5,39 @@
     <link>https://frijolito.app</link>
     <description>Public social news updates from Frijolito's 3-hour digest: agent startups, agent payments, files, WhatsApp/Meta, and model APIs. Short post-ready updates with source links, refreshed every 3 hours, daytime ET.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 09:20:00 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 12:20:00 -0500</lastBuildDate>
+    <item>
+      <title>X Pay opens XPAY community sale today on Sonar by Echo</title>
+      <link>https://techbullion.com/x-pay-the-payment-layer-for-ai-agents-opens-the-xpay-community-sale-on-8-december/</link>
+      <guid isPermaLink="true">https://techbullion.com/x-pay-the-payment-layer-for-ai-agents-opens-the-xpay-community-sale-on-8-december/</guid>
+      <category>agentic commerce rails</category>
+      <description>X Pay opened its XPAY community token sale today, running December 8-15 on Sonar by Echo; the x402 payment layer has handled over 1.2 million paid API requests since September.</description>
+      <pubDate>Tue, 08 Dec 2026 12:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Meta tells AI assistant Twin to quit WhatsApp API by January 4</title>
+      <link>https://powerads.group/news/whatsapp-business-api-ai-providers-twin-30-day-notice/</link>
+      <guid isPermaLink="true">https://powerads.group/news/whatsapp-business-api-ai-providers-twin-30-day-notice/</guid>
+      <category>WhatsApp/Meta dev</category>
+      <description>Meta told AI assistant startup Twin to stop free-form WhatsApp Business messages by January 4, 2027, except in the EEA, Brazil and Turkiye, enforcing its AI Provider rules.</description>
+      <pubDate>Tue, 08 Dec 2026 12:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Google extends agent governance to GKE; AWS previews per-agent identities for Bedrock AgentCore</title>
+      <link>https://kdcube.tech/news/industry/ai/2026-12-08-news</link>
+      <guid isPermaLink="true">https://kdcube.tech/news/industry/ai/2026-12-08-news</guid>
+      <category>agent governance</category>
+      <description>Google extended agent governance to GKE clusters and AWS previewed per-agent identities for Bedrock AgentCore, putting policy enforcement in the runtime data plane.</description>
+      <pubDate>Tue, 08 Dec 2026 12:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Critical command-injection flaw disclosed in mcp-server-git, fixed in 2026.12.5</title>
+      <link>https://www.blinkops.com/blog/mcp-security-checklist?comet_token_override=631336937403369839629926725542346324191014285104</link>
+      <guid isPermaLink="true">https://www.blinkops.com/blog/mcp-security-checklist?comet_token_override=631336937403369839629926725542346324191014285104</guid>
+      <category>agent frameworks</category>
+      <description>A critical command-injection flaw was disclosed in the official mcp-server-git package; the fix is version 2026.12.5, and older versions should be updated.</description>
+      <pubDate>Tue, 08 Dec 2026 12:20:00 -0500</pubDate>
+    </item>
     <item>
       <title>Viktor raises $100M Series B at $2B valuation to build AI agents for entire businesses</title>
       <link>https://techstartups.com/2026/12/08/startup-funding-news-today-december-8-2026-viktor-navi-georgiamune-kora-security-nox-metals-rayneo-more/</link>
@@ -373,38 +405,6 @@
       <category>agentic commerce rails</category>
       <description>The 211M x402 transactions, $44M settled headline, unpacked</description>
       <pubDate>Fri, 04 Dec 2026 21:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Snowflake commits multi-billion-dollar Azure spend, wires Cortex Agents into Foundry and Copilot</title>
-      <link>https://windowsforum.com/news/enterprise-ai-data-updates-snowflake-and-microsoft-expand-azure-and-fabric-ties-as-agent-governance-grows.455398/</link>
-      <guid isPermaLink="true">https://windowsforum.com/news/enterprise-ai-data-updates-snowflake-and-microsoft-expand-azure-and-fabric-ties-as-agent-governance-grows.455398/</guid>
-      <category>file-governance</category>
-      <description>Snowflake commits multi-billion-dollar Azure spend, wires Cortex Agents into Foundry and Copilot</description>
-      <pubDate>Fri, 04 Dec 2026 21:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Narrative exits stealth with $30M for compliance AI agents</title>
-      <link>https://pomegra.io/startups/narrative-exits-stealth-with-30m-for-compliance-ai-in-2026-2026-12-03</link>
-      <guid isPermaLink="true">https://pomegra.io/startups/narrative-exits-stealth-with-30m-for-compliance-ai-in-2026-2026-12-03</guid>
-      <category>agent-startup funding</category>
-      <description>Narrative exits stealth with $30M for compliance AI agents</description>
-      <pubDate>Fri, 04 Dec 2026 21:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Plnty raises pre-seed backed by Base44 founder Maor Shlomo to build an AI creative canvas</title>
-      <link>https://www.calcalistech.com/ctechnews/article/vbg04l1nv</link>
-      <guid isPermaLink="true">https://www.calcalistech.com/ctechnews/article/vbg04l1nv</guid>
-      <category>Base44 ecosystem</category>
-      <description>Plnty raised pre-seed backing from Base44 founder Maor Shlomo and Fiverr CEO Micha Kaufman for its AI creative canvas, already in use by teams at WPP, Wix and monday.com.</description>
-      <pubDate>Fri, 04 Dec 2026 20:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>OpenLedger's HeyOpen adds x402 payments so AI agents can pay per model call</title>
-      <link>https://www.weex.com/news/detail/openledgers-heyopen-takes-x402-beyond-the-chatbot-dzwkuq3cur8p49bfjuqpq1xf</link>
-      <guid isPermaLink="true">https://www.weex.com/news/detail/openledgers-heyopen-takes-x402-beyond-the-chatbot-dzwkuq3cur8p49bfjuqpq1xf</guid>
-      <category>agentic commerce rails</category>
-      <description>OpenLedger HeyOpen added x402 payments to its developer API, letting AI agents pay per request for access to more than 100 models.</description>
-      <pubDate>Fri, 04 Dec 2026 20:20:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
