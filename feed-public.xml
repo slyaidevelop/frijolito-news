@@ -5,7 +5,39 @@
     <link>https://frijolito.app</link>
     <description>Public social news updates from Frijolito's 3-hour digest: agent startups, agent payments, files, WhatsApp/Meta, and model APIs. Short post-ready updates with source links, refreshed every 3 hours, daytime ET.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 15:20:00 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 18:20:00 -0500</lastBuildDate>
+    <item>
+      <title>Nvidia, OpenAI and Microsoft form consortium to make AI agents interoperable</title>
+      <link>https://www.reuters.com/business/nvidia-openai-microsoft-form-consortium-make-ai-agents-interoperable-bloomberg-2026-12-07/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/nvidia-openai-microsoft-form-consortium-make-ai-agents-interoperable-bloomberg-2026-12-07/</guid>
+      <category>agent frameworks</category>
+      <description>Nvidia, OpenAI, Microsoft and Notion are forming a consortium to make AI agents interoperable, backing shared standards so agents can exchange data across systems.</description>
+      <pubDate>Mon, 07 Dec 2026 18:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Sprinto launches MCP to run GRC workflows inside Claude, ChatGPT and other AI assistants</title>
+      <link>https://www.morningstar.com/news/pr-newswire/20261207io12451/sprinto-launches-mcp-to-run-grc-workflows-inside-claude-chatgpt-and-other-ai-assistants</link>
+      <guid isPermaLink="true">https://www.morningstar.com/news/pr-newswire/20261207io12451/sprinto-launches-mcp-to-run-grc-workflows-inside-claude-chatgpt-and-other-ai-assistants</guid>
+      <category>file-governance</category>
+      <description>Sprinto launched an MCP integration that lets teams run compliance and security workflows from inside Claude, ChatGPT and other AI assistants.</description>
+      <pubDate>Mon, 07 Dec 2026 18:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Hesper AI raises $1.5M pre-seed to automate insurance claims with AI agents</title>
+      <link>https://industrialfront.com/hesper-ai-funding-afore-capital/</link>
+      <guid isPermaLink="true">https://industrialfront.com/hesper-ai-funding-afore-capital/</guid>
+      <category>agent-startup funding</category>
+      <description>Hesper AI raised $1.5 million to build AI agents that automate insurance claims processing, led by Afore Capital with backing from Y Combinator.</description>
+      <pubDate>Mon, 07 Dec 2026 18:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>AICA Data opens product-data platform to AI assistants with MCP</title>
+      <link>https://www.theconsumernewsnetwork.com/agp-article/961127449-aica-data-opens-product-data-platform-to-ai-assistants-with-mcp</link>
+      <guid isPermaLink="true">https://www.theconsumernewsnetwork.com/agp-article/961127449-aica-data-opens-product-data-platform-to-ai-assistants-with-mcp</guid>
+      <category>file-governance</category>
+      <description>AICA Data added MCP access to its product-data platform, letting AI assistants classify spare parts and flag duplicate records without replacing existing systems.</description>
+      <pubDate>Mon, 07 Dec 2026 18:20:00 -0500</pubDate>
+    </item>
     <item>
       <title>AI funding pulse: Nuvacore raises $200M+ for agent CPUs; KERNEL takes $60M for agent browsers</title>
       <link>https://theaiinsider.tech/2026/12/07/the-ai-insider-funding-pulse-5/</link>
@@ -373,38 +405,6 @@
       <category>agent-startup funding</category>
       <description>Method Security raised a $140M Series B at a $1.4B valuation to scale AI agents that attack customers' own networks to find weaknesses, led by Elad Gil and Thrive Capital.</description>
       <pubDate>Fri, 04 Dec 2026 15:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Outset raises $80M Series C to bring customer understanding into every decision</title>
-      <link>https://www.cxnetwork.com/cx-experience/news/every-cx-start-up-funding-deal-you-need-to-know-december-4</link>
-      <guid isPermaLink="true">https://www.cxnetwork.com/cx-experience/news/every-cx-start-up-funding-deal-you-need-to-know-december-4</guid>
-      <category>agent-startup funding</category>
-      <description>Outset raised $80M in Series C funding to bring customer understanding into every decision, with backing from Dropbox, Figma and HubSpot Ventures.</description>
-      <pubDate>Fri, 04 Dec 2026 12:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Gemini lets agents swap system rules mid-chat; Anthropic ships honeytokens and a Terraform provider</title>
-      <link>https://mer.vin/news/qwen4-gemini-mid-chat-honeytokens-4-december-2026/</link>
-      <guid isPermaLink="true">https://mer.vin/news/qwen4-gemini-mid-chat-honeytokens-4-december-2026/</guid>
-      <category>model APIs</category>
-      <description>Google's Gemini API now lets agents change system rules mid-conversation without losing the prompt cache, and Anthropic added honeytoken tripwires that stopped about 93% of sandbox escapes in its tests.</description>
-      <pubDate>Fri, 04 Dec 2026 12:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>OpenAI shuts GPT-5 and o3 on Dec 11; GitHub retires Copilot models Dec 14; Gemini CLI CVE disclosed</title>
-      <link>https://zinbiel.net/daily-ai-engineering-brief-2026-12-04/</link>
-      <guid isPermaLink="true">https://zinbiel.net/daily-ai-engineering-brief-2026-12-04/</guid>
-      <category>model APIs / agent frameworks</category>
-      <description>OpenAI retires GPT-5 and o3 on December 11 and GitHub retires several Copilot models on December 14 — builders still on those models need to migrate this week.</description>
-      <pubDate>Fri, 04 Dec 2026 12:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>MiniMax launches M4, a 2.74T-parameter model at $0.80 per 1M tokens</title>
-      <link>https://af.net/realtime/minimax-launches-2-74t-parameter-m4-model-at-0-80-per-million-tokens/</link>
-      <guid isPermaLink="true">https://af.net/realtime/minimax-launches-2-74t-parameter-m4-model-at-0-80-per-million-tokens/</guid>
-      <category>model APIs</category>
-      <description>MiniMax launched M4, a 2.74-trillion-parameter model priced at $0.80 per million input tokens, live on its API — though the open weights are still pending safety review.</description>
-      <pubDate>Fri, 04 Dec 2026 09:20:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
