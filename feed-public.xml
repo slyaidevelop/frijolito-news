@@ -5,7 +5,31 @@
     <link>https://frijolito.app</link>
     <description>Public social news updates from Frijolito's 3-hour digest: agent startups, agent payments, files, WhatsApp/Meta, and model APIs. Short post-ready updates with source links, refreshed every 3 hours, daytime ET.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 18:20:00 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 21:20:00 -0500</lastBuildDate>
+    <item>
+      <title>Kleyr maps the agentic-commerce timeline: 42 milestones from MCP to ChatGPT Wallet</title>
+      <link>https://kleyr.ai/blog/agentic-commerce-timeline</link>
+      <guid isPermaLink="true">https://kleyr.ai/blog/agentic-commerce-timeline</guid>
+      <category>agentic commerce rails</category>
+      <description>A new timeline tracks 42 milestones in agentic commerce, from the Model Context Protocol to ChatGPT Wallet, showing what has actually shipped for agents that pay.</description>
+      <pubDate>Mon, 07 Dec 2026 21:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>AI agents now hold wallets and pay in stablecoins — but most x402 volume still isn't agents</title>
+      <link>https://www.martinilabs.com/ai-agents-hold-wallets-machine-payments/</link>
+      <guid isPermaLink="true">https://www.martinilabs.com/ai-agents-hold-wallets-machine-payments/</guid>
+      <category>agentic commerce rails</category>
+      <description>AI agents now hold stablecoin wallets and pay for APIs and data in fractions of a cent — but researchers found only a small share of x402 payments are genuinely made by agents.</description>
+      <pubDate>Mon, 07 Dec 2026 21:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Arc week one: $465 of agent nanopayments, one seller at $36/day, 94% scripted</title>
+      <link>https://dev.to/llm9to5/arc-week-one-465-of-agent-nanopayments-one-new-seller-at-36day-94-scripted-1ccm</link>
+      <guid isPermaLink="true">https://dev.to/llm9to5/arc-week-one-465-of-agent-nanopayments-one-new-seller-at-36day-94-scripted-1ccm</guid>
+      <category>agentic commerce rails</category>
+      <description>The first week of agent payments on Circle's Arc chain totaled $465, with one seller earning most of it and 94% of payments following fixed micro-prices.</description>
+      <pubDate>Mon, 07 Dec 2026 21:20:00 -0500</pubDate>
+    </item>
     <item>
       <title>Nvidia, OpenAI and Microsoft form consortium to make AI agents interoperable</title>
       <link>https://www.reuters.com/business/nvidia-openai-microsoft-form-consortium-make-ai-agents-interoperable-bloomberg-2026-12-07/</link>
@@ -381,30 +405,6 @@
       <category>agent frameworks</category>
       <description>Claude Code added Amazon Bedrock and Google Cloud support, and OpenAI shipped Codex 0.174.0 with cloud chats - both coding-agent tools widening where they can run.</description>
       <pubDate>Fri, 04 Dec 2026 20:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Circle explains x402: agents pay per API call in USDC under operator spending caps</title>
-      <link>https://cryptobriefing.com/x402-ai-agents-usdc-api-payments/</link>
-      <guid isPermaLink="true">https://cryptobriefing.com/x402-ai-agents-usdc-api-payments/</guid>
-      <category>agentic commerce rails</category>
-      <description>Circle explains how x402 lets AI agents pay for APIs in USDC per request, under spending caps set by their operators - as of Dec 4 the protocol has processed over 211 million payments.</description>
-      <pubDate>Fri, 04 Dec 2026 15:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Douyin launches CLIs that let AI agents manage accounts and run AI avatars</title>
-      <link>https://www.unite.ai/douyin-launches-clis-for-ai-agents-to-manage-accounts-and-ai-avatars/</link>
-      <guid isPermaLink="true">https://www.unite.ai/douyin-launches-clis-for-ai-agents-to-manage-accounts-and-ai-avatars/</guid>
-      <category>agent ecosystem</category>
-      <description>Douyin launched command-line tools that let AI agents manage authorized accounts, run AI avatars, and build interactive interest-card projects.</description>
-      <pubDate>Fri, 04 Dec 2026 15:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Method Security raises $140M Series B at $1.4B to scale operator-governed attack agents</title>
-      <link>https://www.at-pulse.com/startups/</link>
-      <guid isPermaLink="true">https://www.at-pulse.com/startups/</guid>
-      <category>agent-startup funding</category>
-      <description>Method Security raised a $140M Series B at a $1.4B valuation to scale AI agents that attack customers' own networks to find weaknesses, led by Elad Gil and Thrive Capital.</description>
-      <pubDate>Fri, 04 Dec 2026 15:20:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
