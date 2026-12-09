@@ -5,7 +5,47 @@
     <link>https://frijolito.app</link>
     <description>Public social news updates from Frijolito's 3-hour digest: agent startups, agent payments, files, WhatsApp/Meta, and model APIs. Short post-ready updates with source links, refreshed every 3 hours, daytime ET.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 09:20:00 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 12:20:00 -0500</lastBuildDate>
+    <item>
+      <title>Google's Gemini Agent will run OpenAI and Anthropic models alongside Gemini</title>
+      <link>https://cryptobriefing.com/google-gemini-agent-openai-anthropic-models/</link>
+      <guid isPermaLink="true">https://cryptobriefing.com/google-gemini-agent-openai-anthropic-models/</guid>
+      <category>model APIs</category>
+      <description>Google's Gemini Agent will now run OpenAI and Anthropic models alongside Gemini, with OpenAI models entering preview next week.</description>
+      <pubDate>Wed, 09 Dec 2026 12:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Salesforce expands AIforce with partners and a December-GA MCP Server</title>
+      <link>https://itbusinesstoday.com/tech/computing/salesforce-aiforce-expands-with-new-ai-partners-and-mcp-server/</link>
+      <guid isPermaLink="true">https://itbusinesstoday.com/tech/computing/salesforce-aiforce-expands-with-new-ai-partners-and-mcp-server/</guid>
+      <category>agent frameworks</category>
+      <description>Salesforce expanded its AIforce ecosystem with new partners and a new MCP Server that gives AI agents one governed entry point to Salesforce data and processes.</description>
+      <pubDate>Wed, 09 Dec 2026 12:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Red Hat AI 3.6 puts autonomous agents under enterprise control</title>
+      <link>https://dev.to/paullovelace/red-hat-ai-36-puts-autonomous-agents-under-enterprise-control-p2b</link>
+      <guid isPermaLink="true">https://dev.to/paullovelace/red-hat-ai-36-puts-autonomous-agents-under-enterprise-control-p2b</guid>
+      <category>agent frameworks</category>
+      <description>Red Hat announced AI 3.6, which sandboxes autonomous agents with delegated identities and adds a generally available gateway that screens MCP traffic.</description>
+      <pubDate>Wed, 09 Dec 2026 12:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Nasuni and AWS launch AI Activate for governed file access via Bedrock AgentCore</title>
+      <link>https://digestai.news/story/nasuni-and-aws-launch-ai-activate-for-governed-file-access-via-bedrock</link>
+      <guid isPermaLink="true">https://digestai.news/story/nasuni-and-aws-launch-ai-activate-for-governed-file-access-via-bedrock</guid>
+      <category>file-governance</category>
+      <description>Nasuni and AWS launched AI Activate, giving AI agents governed, read-only access to enterprise files through Bedrock AgentCore without copying or moving them.</description>
+      <pubDate>Wed, 09 Dec 2026 12:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Twin is Meta's first public WhatsApp AI-provider enforcement — and more notices are expected</title>
+      <link>https://www.nenotechnology.com/blog/whatsapp-ai-chatbot-rules-business-compliance</link>
+      <guid isPermaLink="true">https://www.nenotechnology.com/blog/whatsapp-ai-chatbot-rules-business-compliance</guid>
+      <category>WhatsApp/Meta dev</category>
+      <description>Meta gave AI assistant Twin until January 4 to stop free-form WhatsApp messages outside the EEA, Brazil and Türkiye, in the first public enforcement of its AI provider rules.</description>
+      <pubDate>Wed, 09 Dec 2026 12:20:00 -0500</pubDate>
+    </item>
     <item>
       <title>Instinct × DoorDash: text your agent to order delivery</title>
       <link>https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/</link>
@@ -67,7 +107,7 @@
       <link>https://www.pymnts.com/news/investment-tracker/2026/obin-raises-35-million-for-agentic-financial-solutions/</link>
       <guid isPermaLink="true">https://www.pymnts.com/news/investment-tracker/2026/obin-raises-35-million-for-agentic-financial-solutions/</guid>
       <category>agent-startup funding</category>
-      <description>Obin raises $28M Series A, $35M total for governed AI agents in finance</description>
+      <description>Obin raised $28 million in Series A funding, $35 million total, to build governed AI agents for financial institutions, led by Peak XV Partners with a strategic investment from New York Life.</description>
       <pubDate>Tue, 08 Dec 2026 21:20:00 -0500</pubDate>
     </item>
     <item>
@@ -75,7 +115,7 @@
       <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/</link>
       <guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/</guid>
       <category>model APIs</category>
-      <description>Google DeepMind launches Nano Banana 3 with object-level edits and editable SVG export</description>
+      <description>Google launched Nano Banana 3, its most precise image model yet, with object-level edits, layered images and editable vector exports through the Gemini API.</description>
       <pubDate>Tue, 08 Dec 2026 21:20:00 -0500</pubDate>
     </item>
     <item>
@@ -83,7 +123,7 @@
       <link>https://news-brief.com/us/news/github-copilot-fusion-goes-live-and-tops-coding-agent-index-b211c2cbf0ea4631</link>
       <guid isPermaLink="true">https://news-brief.com/us/news/github-copilot-fusion-goes-live-and-tops-coding-agent-index-b211c2cbf0ea4631</guid>
       <category>agent frameworks</category>
-      <description>GitHub Copilot Fusion goes GA, tops coding-agent index at a third of Claude Code's cost</description>
+      <description>GitHub made Copilot Fusion generally available on all Copilot plans; it routes coding work across models and tops the independent coding agent index at about a third of Claude Code's cost per task.</description>
       <pubDate>Tue, 08 Dec 2026 21:20:00 -0500</pubDate>
     </item>
     <item>
@@ -91,7 +131,7 @@
       <link>https://www.morningstar.com/news/pr-newswire/20261208fl15322/idmworks-brings-ai-to-the-mainframe-with-identityforge-access-intelligence-now-mcp-enabled</link>
       <guid isPermaLink="true">https://www.morningstar.com/news/pr-newswire/20261208fl15322/idmworks-brings-ai-to-the-mainframe-with-identityforge-access-intelligence-now-mcp-enabled</guid>
       <category>file-governance</category>
-      <description>IDMWORKS adds MCP server to bring mainframe access data to AI assistants</description>
+      <description>IDMWORKS added a Model Context Protocol server so approved AI assistants can answer mainframe access questions in plain English, read-only, without exposing credentials.</description>
       <pubDate>Tue, 08 Dec 2026 21:20:00 -0500</pubDate>
     </item>
     <item>
@@ -171,7 +211,7 @@
       <link>https://www.hpcwire.com/aiwire/2026/12/08/concept-raises-18m-led-by-andreessen-horowitz-to-build-company-aligned-ai-agents/</link>
       <guid isPermaLink="true">https://www.hpcwire.com/aiwire/2026/12/08/concept-raises-18m-led-by-andreessen-horowitz-to-build-company-aligned-ai-agents/</guid>
       <category>agent-startup funding</category>
-      <description>Concept raises $18M seed led by a16z, launches Operator — a company-aligned agent</description>
+      <description>Concept came out of stealth with $18 million in seed funding led by Andreessen Horowitz and launched Operator, an AI agent that learns a company's priorities and takes on work without being asked.</description>
       <pubDate>Tue, 08 Dec 2026 15:20:00 -0500</pubDate>
     </item>
     <item>
@@ -179,7 +219,7 @@
       <link>https://www.prnewswire.com/news-releases/immuta-introduces-autonomous-authorization-to-give-ai-agents-the-right-data-for-the-right-person-at-the-moment-they-need-it-302957431.html</link>
       <guid isPermaLink="true">https://www.prnewswire.com/news-releases/immuta-introduces-autonomous-authorization-to-give-ai-agents-the-right-data-for-the-right-person-at-the-moment-they-need-it-302957431.html</guid>
       <category>agent governance</category>
-      <description>Immuta launches Autonomous Authorization for AI agents to access enterprise data on behalf of people</description>
+      <description>Immuta launched Autonomous Authorization, letting AI agents access enterprise data on behalf of people through delegated, temporary access instead of acting as the person.</description>
       <pubDate>Tue, 08 Dec 2026 15:20:00 -0500</pubDate>
     </item>
     <item>
@@ -187,7 +227,7 @@
       <link>https://www.ontologyrepository.com/blog/news-salesforce-agent-memory-knowledge-graph</link>
       <guid isPermaLink="true">https://www.ontologyrepository.com/blog/news-salesforce-agent-memory-knowledge-graph</guid>
       <category>agent frameworks</category>
-      <description>Salesforce makes Agent Identity generally available and ships knowledge-graph-backed Agent Memory</description>
+      <description>Salesforce made Agent Identity generally available and shipped Agent Memory, a knowledge-graph layer that lets AI agents share what they learn across sessions.</description>
       <pubDate>Tue, 08 Dec 2026 15:20:00 -0500</pubDate>
     </item>
     <item>
@@ -195,7 +235,7 @@
       <link>https://windowsforum.com/news/optery-mcp-server-brings-employee-data-exposure-tracking-to-copilot-and-ai-agents.455920/</link>
       <guid isPermaLink="true">https://windowsforum.com/news/optery-mcp-server-brings-employee-data-exposure-tracking-to-copilot-and-ai-agents.455920/</guid>
       <category>agent frameworks</category>
-      <description>Optery launches MCP server bringing employee data-exposure tracking to Copilot and AI agents</description>
+      <description>Optery launched an MCP server that brings employee data-exposure tracking into Microsoft Copilot, Claude, ChatGPT and Google Gemini.</description>
       <pubDate>Tue, 08 Dec 2026 15:20:00 -0500</pubDate>
     </item>
     <item>
@@ -203,7 +243,7 @@
       <link>https://techbullion.com/x-pay-the-payment-layer-for-ai-agents-opens-the-xpay-community-sale-on-8-december/</link>
       <guid isPermaLink="true">https://techbullion.com/x-pay-the-payment-layer-for-ai-agents-opens-the-xpay-community-sale-on-8-december/</guid>
       <category>agentic commerce rails</category>
-      <description>X Pay opens XPAY community sale today on Sonar by Echo</description>
+      <description>X Pay opened its XPAY community token sale today, running December 8-15 on Sonar by Echo; the x402 payment layer has handled over 1.2 million paid API requests since September.</description>
       <pubDate>Tue, 08 Dec 2026 12:20:00 -0500</pubDate>
     </item>
     <item>
@@ -211,7 +251,7 @@
       <link>https://powerads.group/news/whatsapp-business-api-ai-providers-twin-30-day-notice/</link>
       <guid isPermaLink="true">https://powerads.group/news/whatsapp-business-api-ai-providers-twin-30-day-notice/</guid>
       <category>WhatsApp/Meta dev</category>
-      <description>Meta tells AI assistant Twin to quit WhatsApp API by January 4</description>
+      <description>Meta told AI assistant startup Twin to stop free-form WhatsApp Business messages by January 4, 2027, except in the EEA, Brazil and Turkiye, enforcing its AI Provider rules.</description>
       <pubDate>Tue, 08 Dec 2026 12:20:00 -0500</pubDate>
     </item>
     <item>
@@ -219,7 +259,7 @@
       <link>https://kdcube.tech/news/industry/ai/2026-12-08-news</link>
       <guid isPermaLink="true">https://kdcube.tech/news/industry/ai/2026-12-08-news</guid>
       <category>agent governance</category>
-      <description>Google extends agent governance to GKE; AWS previews per-agent identities for Bedrock AgentCore</description>
+      <description>Google extended agent governance to GKE clusters and AWS previewed per-agent identities for Bedrock AgentCore, putting policy enforcement in the runtime data plane.</description>
       <pubDate>Tue, 08 Dec 2026 12:20:00 -0500</pubDate>
     </item>
     <item>
@@ -227,7 +267,7 @@
       <link>https://www.blinkops.com/blog/mcp-security-checklist?comet_token_override=631336937403369839629926725542346324191014285104</link>
       <guid isPermaLink="true">https://www.blinkops.com/blog/mcp-security-checklist?comet_token_override=631336937403369839629926725542346324191014285104</guid>
       <category>agent frameworks</category>
-      <description>Critical command-injection flaw disclosed in mcp-server-git, fixed in 2026.12.5</description>
+      <description>A critical command-injection flaw was disclosed in the official mcp-server-git package; the fix is version 2026.12.5, and older versions should be updated.</description>
       <pubDate>Tue, 08 Dec 2026 12:20:00 -0500</pubDate>
     </item>
     <item>
@@ -235,7 +275,7 @@
       <link>https://techstartups.com/2026/12/08/startup-funding-news-today-december-8-2026-viktor-navi-georgiamune-kora-security-nox-metals-rayneo-more/</link>
       <guid isPermaLink="true">https://techstartups.com/2026/12/08/startup-funding-news-today-december-8-2026-viktor-navi-georgiamune-kora-security-nox-metals-rayneo-more/</guid>
       <category>agent-startup funding</category>
-      <description>Viktor raises $100M Series B at $2B valuation to build AI agents for entire businesses</description>
+      <description>Viktor raised $100 million at a $2 billion valuation to build AI agents that work across an entire business, connecting to the tools companies already use.</description>
       <pubDate>Tue, 08 Dec 2026 09:20:00 -0500</pubDate>
     </item>
     <item>
@@ -243,7 +283,7 @@
       <link>https://www.thesaasnews.com/news/indices-raises-3m-pre-seed/</link>
       <guid isPermaLink="true">https://www.thesaasnews.com/news/indices-raises-3m-pre-seed/</guid>
       <category>agent-startup funding</category>
-      <description>Indices raises $3M pre-seed for web-agent infrastructure</description>
+      <description>Indices raised $3 million to build infrastructure that lets AI web agents interact with the web more reliably, led by Root Ventures.</description>
       <pubDate>Tue, 08 Dec 2026 09:20:00 -0500</pubDate>
     </item>
     <item>
@@ -251,7 +291,7 @@
       <link>https://kleyr.ai/blog/agentic-commerce-timeline</link>
       <guid isPermaLink="true">https://kleyr.ai/blog/agentic-commerce-timeline</guid>
       <category>agentic commerce rails</category>
-      <description>Kleyr maps the agentic-commerce timeline: 42 milestones from MCP to ChatGPT Wallet</description>
+      <description>A new timeline tracks 42 milestones in agentic commerce, from the Model Context Protocol to ChatGPT Wallet, showing what has actually shipped for agents that pay.</description>
       <pubDate>Mon, 07 Dec 2026 21:20:00 -0500</pubDate>
     </item>
     <item>
@@ -259,7 +299,7 @@
       <link>https://www.martinilabs.com/ai-agents-hold-wallets-machine-payments/</link>
       <guid isPermaLink="true">https://www.martinilabs.com/ai-agents-hold-wallets-machine-payments/</guid>
       <category>agentic commerce rails</category>
-      <description>AI agents now hold wallets and pay in stablecoins — but most x402 volume still isn't agents</description>
+      <description>AI agents now hold stablecoin wallets and pay for APIs and data in fractions of a cent — but researchers found only a small share of x402 payments are genuinely made by agents.</description>
       <pubDate>Mon, 07 Dec 2026 21:20:00 -0500</pubDate>
     </item>
     <item>
@@ -267,7 +307,7 @@
       <link>https://dev.to/llm9to5/arc-week-one-465-of-agent-nanopayments-one-new-seller-at-36day-94-scripted-1ccm</link>
       <guid isPermaLink="true">https://dev.to/llm9to5/arc-week-one-465-of-agent-nanopayments-one-new-seller-at-36day-94-scripted-1ccm</guid>
       <category>agentic commerce rails</category>
-      <description>Arc week one: $465 of agent nanopayments, one seller at $36/day, 94% scripted</description>
+      <description>The first week of agent payments on Circle's Arc chain totaled $465, with one seller earning most of it and 94% of payments following fixed micro-prices.</description>
       <pubDate>Mon, 07 Dec 2026 21:20:00 -0500</pubDate>
     </item>
     <item>
@@ -275,7 +315,7 @@
       <link>https://www.reuters.com/business/nvidia-openai-microsoft-form-consortium-make-ai-agents-interoperable-bloomberg-2026-12-07/</link>
       <guid isPermaLink="true">https://www.reuters.com/business/nvidia-openai-microsoft-form-consortium-make-ai-agents-interoperable-bloomberg-2026-12-07/</guid>
       <category>agent frameworks</category>
-      <description>Nvidia, OpenAI and Microsoft form consortium to make AI agents interoperable</description>
+      <description>Nvidia, OpenAI, Microsoft and Notion are forming a consortium to make AI agents interoperable, backing shared standards so agents can exchange data across systems.</description>
       <pubDate>Mon, 07 Dec 2026 18:20:00 -0500</pubDate>
     </item>
     <item>
@@ -283,7 +323,7 @@
       <link>https://www.morningstar.com/news/pr-newswire/20261207io12451/sprinto-launches-mcp-to-run-grc-workflows-inside-claude-chatgpt-and-other-ai-assistants</link>
       <guid isPermaLink="true">https://www.morningstar.com/news/pr-newswire/20261207io12451/sprinto-launches-mcp-to-run-grc-workflows-inside-claude-chatgpt-and-other-ai-assistants</guid>
       <category>file-governance</category>
-      <description>Sprinto launches MCP to run GRC workflows inside Claude, ChatGPT and other AI assistants</description>
+      <description>Sprinto launched an MCP integration that lets teams run compliance and security workflows from inside Claude, ChatGPT and other AI assistants.</description>
       <pubDate>Mon, 07 Dec 2026 18:20:00 -0500</pubDate>
     </item>
     <item>
@@ -291,7 +331,7 @@
       <link>https://industrialfront.com/hesper-ai-funding-afore-capital/</link>
       <guid isPermaLink="true">https://industrialfront.com/hesper-ai-funding-afore-capital/</guid>
       <category>agent-startup funding</category>
-      <description>Hesper AI raises $1.5M pre-seed to automate insurance claims with AI agents</description>
+      <description>Hesper AI raised $1.5 million to build AI agents that automate insurance claims processing, led by Afore Capital with backing from Y Combinator.</description>
       <pubDate>Mon, 07 Dec 2026 18:20:00 -0500</pubDate>
     </item>
     <item>
@@ -299,7 +339,7 @@
       <link>https://www.theconsumernewsnetwork.com/agp-article/961127449-aica-data-opens-product-data-platform-to-ai-assistants-with-mcp</link>
       <guid isPermaLink="true">https://www.theconsumernewsnetwork.com/agp-article/961127449-aica-data-opens-product-data-platform-to-ai-assistants-with-mcp</guid>
       <category>file-governance</category>
-      <description>AICA Data opens product-data platform to AI assistants with MCP</description>
+      <description>AICA Data added MCP access to its product-data platform, letting AI assistants classify spare parts and flag duplicate records without replacing existing systems.</description>
       <pubDate>Mon, 07 Dec 2026 18:20:00 -0500</pubDate>
     </item>
     <item>
@@ -307,7 +347,7 @@
       <link>https://theaiinsider.tech/2026/12/07/the-ai-insider-funding-pulse-5/</link>
       <guid isPermaLink="true">https://theaiinsider.tech/2026/12/07/the-ai-insider-funding-pulse-5/</guid>
       <category>agent-startup funding</category>
-      <description>AI funding pulse: Nuvacore raises $200M+ for agent CPUs; KERNEL takes $60M for agent browsers</description>
+      <description>Nuvacore raised over $200 million to design CPUs for AI agents, and KERNEL took $60 million for cloud browsers that let agents browse and buy with a verified identity.</description>
       <pubDate>Mon, 07 Dec 2026 15:20:00 -0500</pubDate>
     </item>
     <item>
@@ -315,7 +355,7 @@
       <link>https://coinmarketcap.com/academy/article/blackrock-says-ai-agents-will-drive-next-wave-of-stablecoin-demand</link>
       <guid isPermaLink="true">https://coinmarketcap.com/academy/article/blackrock-says-ai-agents-will-drive-next-wave-of-stablecoin-demand</guid>
       <category>agentic commerce rails</category>
-      <description>BlackRock: AI agents will drive the next wave of stablecoin demand</description>
+      <description>BlackRock says AI agents will drive the next wave of stablecoin demand, with stablecoin transaction volume topping $11 trillion in 2025.</description>
       <pubDate>Mon, 07 Dec 2026 15:20:00 -0500</pubDate>
     </item>
     <item>
@@ -323,7 +363,7 @@
       <link>https://coinmarketcap.com/academy/article/ai-agents-x402-payments-138-million-chainalysis</link>
       <guid isPermaLink="true">https://coinmarketcap.com/academy/article/ai-agents-x402-payments-138-million-chainalysis</guid>
       <category>agentic commerce rails</category>
-      <description>Chainalysis: AI agents made 138M x402 payments on Base in a year</description>
+      <description>AI agents made more than 138 million x402 payments on Base in a year, and repeat funding shows they are becoming regular participants in the on-chain economy.</description>
       <pubDate>Mon, 07 Dec 2026 15:20:00 -0500</pubDate>
     </item>
     <item>
@@ -331,7 +371,7 @@
       <link>https://crypto.news/what-a-million-ai-payments-on-the-xrp-ledger-mean-for-xrp-demand/</link>
       <guid isPermaLink="true">https://crypto.news/what-a-million-ai-payments-on-the-xrp-ledger-mean-for-xrp-demand/</guid>
       <category>agentic commerce rails</category>
-      <description>XRP Ledger AI-agent payments reach ~17.06M in Dec 7 snapshot</description>
+      <description>AI-agent payments on the XRP Ledger reached about 17 million, with agents paying for model requests in RLUSD through x402.</description>
       <pubDate>Mon, 07 Dec 2026 15:20:00 -0500</pubDate>
     </item>
     <item>
@@ -339,7 +379,7 @@
       <link>https://swadeshisync.com/december-2026-ai-breakthroughs-2/</link>
       <guid isPermaLink="true">https://swadeshisync.com/december-2026-ai-breakthroughs-2/</guid>
       <category>model APIs</category>
-      <description>Voice goes full-duplex: OpenAI GPT-Live 1.1 and Google Gemini 4 Live ship</description>
+      <description>OpenAI's GPT-Live 1.1 listens while it speaks at five cents a minute, and Google's Gemini 4 Live cuts voice response time by more than three times.</description>
       <pubDate>Mon, 07 Dec 2026 15:20:00 -0500</pubDate>
     </item>
     <item>
@@ -347,7 +387,7 @@
       <link>http://softwr.com/news/supabase-agent-native-governance-rebuild-2026</link>
       <guid isPermaLink="true">http://softwr.com/news/supabase-agent-native-governance-rebuild-2026</guid>
       <category>file-governance</category>
-      <description>Supabase rebuilds for agent-native workloads as agents provision ~60% of new databases</description>
+      <description>Supabase says about 60% of new databases on its platform are now created by AI agents, and it is rebuilding its infrastructure around agent workloads.</description>
       <pubDate>Mon, 07 Dec 2026 15:20:00 -0500</pubDate>
     </item>
     <item>
@@ -365,46 +405,6 @@
       <category>agentic commerce rails</category>
       <description>x402 agent payments settled $13.5 million in the 30 days to December 6, up from $8.1 million the month before, with Base carrying 69% of the volume.</description>
       <pubDate>Mon, 07 Dec 2026 12:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Best payments tools for AI agents compared: Coinbase x402, PayAI, Crossmint and more</title>
-      <link>https://bestagentstack.com/payments-for-ai-agents.html</link>
-      <guid isPermaLink="true">https://bestagentstack.com/payments-for-ai-agents.html</guid>
-      <category>agentic commerce rails</category>
-      <description>A new comparison of agent payment tools finds Coinbase's x402 Facilitator the best overall, with the first 1,000 transactions a month free, and PayAI the best agent-native alternative with no percentage fee.</description>
-      <pubDate>Mon, 07 Dec 2026 12:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Mastercard opens Agent Pay for Machines to developers in early access</title>
-      <link>https://coinmarketcap.com/academy/article/mastercard-agent-pay-machines-early-access</link>
-      <guid isPermaLink="true">https://coinmarketcap.com/academy/article/mastercard-agent-pay-machines-early-access</guid>
-      <category>agentic commerce rails</category>
-      <description>Mastercard opens Agent Pay for Machines to developers in early access</description>
-      <pubDate>Mon, 07 Dec 2026 09:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Microsoft Entra Agent ID goes GA and an MCP firewall enters public preview</title>
-      <link>https://techmandan.blog/posts/stop-letting-ai-agents-borrow-human-tokens</link>
-      <guid isPermaLink="true">https://techmandan.blog/posts/stop-letting-ai-agents-borrow-human-tokens</guid>
-      <category>agent governance</category>
-      <description>Microsoft made Entra Agent ID lifecycle policies generally available and previewed an MCP firewall that inspects agent tool calls at the network edge.</description>
-      <pubDate>Mon, 07 Dec 2026 09:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>OpenAI open-sources mcpfs, mounting MCP servers as a read-only filesystem</title>
-      <link>https://aibacon.net/posts/openai-mcpfs-mounts-mcp-servers-as-filesystem-dec-1.html</link>
-      <guid isPermaLink="true">https://aibacon.net/posts/openai-mcpfs-mounts-mcp-servers-as-filesystem-dec-1.html</guid>
-      <category>file-governance</category>
-      <description>OpenAI open-sources mcpfs, mounting MCP servers as a read-only filesystem</description>
-      <pubDate>Mon, 07 Dec 2026 09:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Managed AI agent platforms compared as hosted runtimes get real pricing</title>
-      <link>https://techailatest.news/ai-agents/managed-ai-agent-platforms-compared-explained</link>
-      <guid isPermaLink="true">https://techailatest.news/ai-agents/managed-ai-agent-platforms-compared-explained</guid>
-      <category>agent frameworks</category>
-      <description>Managed AI agent platforms compared as hosted runtimes get real pricing</description>
-      <pubDate>Mon, 07 Dec 2026 09:20:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
