@@ -5,7 +5,23 @@
     <link>https://frijolito.app</link>
     <description>Public social news updates from Frijolito's 3-hour digest: agent startups, agent payments, files, WhatsApp/Meta, and model APIs. Short post-ready updates with source links, refreshed every 3 hours, daytime ET.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 12:20:00 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 15:20:00 -0500</lastBuildDate>
+    <item>
+      <title>UK regulator opens probe into Meta blocking rival AI agents on WhatsApp</title>
+      <link>https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp</link>
+      <guid isPermaLink="true">https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp</guid>
+      <category>WhatsApp/Meta dev</category>
+      <description>The UK competition regulator opened an investigation into Meta over blocking rival AI agents on WhatsApp and may order access restored while it investigates.</description>
+      <pubDate>Wed, 09 Dec 2026 15:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Minds by Animoca Brands raises $5M seed to scale portable personal AI agents</title>
+      <link>https://www.unite.ai/minds-raises-us-5m-seed-at-us-88-88m-valuation-cap-to-scale-ai-agents/</link>
+      <guid isPermaLink="true">https://www.unite.ai/minds-raises-us-5m-seed-at-us-88-88m-valuation-cap-to-scale-ai-agents/</guid>
+      <category>agent-startup funding</category>
+      <description>Animoca Brands' Minds raised $5 million to build personal AI agents that work inside messaging apps and can move between services.</description>
+      <pubDate>Wed, 09 Dec 2026 15:20:00 -0500</pubDate>
+    </item>
     <item>
       <title>Google's Gemini Agent will run OpenAI and Anthropic models alongside Gemini</title>
       <link>https://cryptobriefing.com/google-gemini-agent-openai-anthropic-models/</link>
@@ -389,22 +405,6 @@
       <category>file-governance</category>
       <description>Supabase says about 60% of new databases on its platform are now created by AI agents, and it is rebuilding its infrastructure around agent workloads.</description>
       <pubDate>Mon, 07 Dec 2026 15:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>OpenAI announces GPT-6.2 Cyber, a security model for authorized defensive work</title>
-      <link>https://www.advanceintelligence.ai/story/2026-12-01-08</link>
-      <guid isPermaLink="true">https://www.advanceintelligence.ai/story/2026-12-01-08</guid>
-      <category>model APIs</category>
-      <description>OpenAI announced GPT-6.2 Cyber, a security-focused model for authorized defensive work, in early access via the API, Codex and Amazon Bedrock, with up to $25 million in AWS credits for eligible security teams.</description>
-      <pubDate>Mon, 07 Dec 2026 12:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>x402 settled $13.5M in 30 days to Dec 6, up from $8.1M the month before</title>
-      <link>https://castlelabs.io/research/topics/ai</link>
-      <guid isPermaLink="true">https://castlelabs.io/research/topics/ai</guid>
-      <category>agentic commerce rails</category>
-      <description>x402 agent payments settled $13.5 million in the 30 days to December 6, up from $8.1 million the month before, with Base carrying 69% of the volume.</description>
-      <pubDate>Mon, 07 Dec 2026 12:20:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
