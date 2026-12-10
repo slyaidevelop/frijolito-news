@@ -5,7 +5,55 @@
     <link>https://frijolito.app</link>
     <description>Public social news updates from Frijolito's 3-hour digest: agent startups, agent payments, files, WhatsApp/Meta, and model APIs. Short post-ready updates with source links, refreshed every 3 hours, daytime ET.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 15:20:00 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 18:20:00 -0500</lastBuildDate>
+    <item>
+      <title>Valkai raises $250M+ at $1.5B valuation for AI agents inside pharma</title>
+      <link>https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/</guid>
+      <category>agent-startup funding</category>
+      <description>AI drug-discovery startup Valkai raised more than $250 million at a $1.5 billion valuation to put AI agents to work on pharma trials and regulatory paperwork.</description>
+      <pubDate>Wed, 09 Dec 2026 18:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Stripe lets AI agents pay for tools with Link balances via Tempo's Mercator</title>
+      <link>https://cryptonews.net/news/market/33871736/</link>
+      <guid isPermaLink="true">https://cryptonews.net/news/market/33871736/</guid>
+      <category>agentic commerce rails</category>
+      <description>Stripe now lets AI agents pay for tools using a customer's Link balance, with per-app spending limits and payments as small as one cent.</description>
+      <pubDate>Wed, 09 Dec 2026 18:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Zo raises $20M Series A and launches Zo Cloud, a shared workspace for multi-agent teams</title>
+      <link>https://dealannouncements.com/articles/decibel-and-lightspeed-back-zo-s-20m-series-a-for-multi-agent-cloud</link>
+      <guid isPermaLink="true">https://dealannouncements.com/articles/decibel-and-lightspeed-back-zo-s-20m-series-a-for-multi-agent-cloud</guid>
+      <category>agent-startup funding</category>
+      <description>Brooklyn startup Zo raised a $20 million Series A and launched Zo Cloud, a shared workspace where multiple AI agents work together under human supervision.</description>
+      <pubDate>Wed, 09 Dec 2026 18:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Curium emerges from stealth with $9M seed to help brands get recommended by AI agents</title>
+      <link>https://www.pymnts.com/startups/2026/curium-raises-9-million-to-help-brands-get-recommended-by-ai/</link>
+      <guid isPermaLink="true">https://www.pymnts.com/startups/2026/curium-raises-9-million-to-help-brands-get-recommended-by-ai/</guid>
+      <category>agent-startup funding</category>
+      <description>Curium raised $9 million to help brands show up in recommendations from AI search and shopping agents.</description>
+      <pubDate>Wed, 09 Dec 2026 18:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>PitCrew brings governed AI agents to Claude and ChatGPT for financial-services firms</title>
+      <link>https://www.morningstar.com/news/pr-newswire/20261209ph15087/pitcrew-brings-governed-ai-agents-to-claude-and-chatgpt</link>
+      <guid isPermaLink="true">https://www.morningstar.com/news/pr-newswire/20261209ph15087/pitcrew-brings-governed-ai-agents-to-claude-and-chatgpt</guid>
+      <category>agent governance</category>
+      <description>PitCrew now lets financial-services firms run governed AI agents directly inside Claude and ChatGPT, under each firm's own rules and approvals.</description>
+      <pubDate>Wed, 09 Dec 2026 18:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>x402 Inc. launches EDINET402 alpha: pay-per-call Japanese corporate filings over x402</title>
+      <link>https://newportexchange.org/news/japanese-ai-payment-service-adds-polygon-jpyc-payments-with-default-15-jpyc-cap</link>
+      <guid isPermaLink="true">https://newportexchange.org/news/japanese-ai-payment-service-adds-polygon-jpyc-payments-with-default-15-jpyc-cap</guid>
+      <category>agentic commerce rails</category>
+      <description>x402 Inc. launched EDINET402, letting AI assistants buy Japanese corporate filing data for fractions of a cent per call using the x402 protocol.</description>
+      <pubDate>Wed, 09 Dec 2026 18:20:00 -0500</pubDate>
+    </item>
     <item>
       <title>UK regulator opens probe into Meta blocking rival AI agents on WhatsApp</title>
       <link>https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp</link>
@@ -357,54 +405,6 @@
       <category>file-governance</category>
       <description>AICA Data added MCP access to its product-data platform, letting AI assistants classify spare parts and flag duplicate records without replacing existing systems.</description>
       <pubDate>Mon, 07 Dec 2026 18:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>AI funding pulse: Nuvacore raises $200M+ for agent CPUs; KERNEL takes $60M for agent browsers</title>
-      <link>https://theaiinsider.tech/2026/12/07/the-ai-insider-funding-pulse-5/</link>
-      <guid isPermaLink="true">https://theaiinsider.tech/2026/12/07/the-ai-insider-funding-pulse-5/</guid>
-      <category>agent-startup funding</category>
-      <description>Nuvacore raised over $200 million to design CPUs for AI agents, and KERNEL took $60 million for cloud browsers that let agents browse and buy with a verified identity.</description>
-      <pubDate>Mon, 07 Dec 2026 15:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>BlackRock: AI agents will drive the next wave of stablecoin demand</title>
-      <link>https://coinmarketcap.com/academy/article/blackrock-says-ai-agents-will-drive-next-wave-of-stablecoin-demand</link>
-      <guid isPermaLink="true">https://coinmarketcap.com/academy/article/blackrock-says-ai-agents-will-drive-next-wave-of-stablecoin-demand</guid>
-      <category>agentic commerce rails</category>
-      <description>BlackRock says AI agents will drive the next wave of stablecoin demand, with stablecoin transaction volume topping $11 trillion in 2025.</description>
-      <pubDate>Mon, 07 Dec 2026 15:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Chainalysis: AI agents made 138M x402 payments on Base in a year</title>
-      <link>https://coinmarketcap.com/academy/article/ai-agents-x402-payments-138-million-chainalysis</link>
-      <guid isPermaLink="true">https://coinmarketcap.com/academy/article/ai-agents-x402-payments-138-million-chainalysis</guid>
-      <category>agentic commerce rails</category>
-      <description>AI agents made more than 138 million x402 payments on Base in a year, and repeat funding shows they are becoming regular participants in the on-chain economy.</description>
-      <pubDate>Mon, 07 Dec 2026 15:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>XRP Ledger AI-agent payments reach ~17.06M in Dec 7 snapshot</title>
-      <link>https://crypto.news/what-a-million-ai-payments-on-the-xrp-ledger-mean-for-xrp-demand/</link>
-      <guid isPermaLink="true">https://crypto.news/what-a-million-ai-payments-on-the-xrp-ledger-mean-for-xrp-demand/</guid>
-      <category>agentic commerce rails</category>
-      <description>AI-agent payments on the XRP Ledger reached about 17 million, with agents paying for model requests in RLUSD through x402.</description>
-      <pubDate>Mon, 07 Dec 2026 15:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Voice goes full-duplex: OpenAI GPT-Live 1.1 and Google Gemini 4 Live ship</title>
-      <link>https://swadeshisync.com/december-2026-ai-breakthroughs-2/</link>
-      <guid isPermaLink="true">https://swadeshisync.com/december-2026-ai-breakthroughs-2/</guid>
-      <category>model APIs</category>
-      <description>OpenAI's GPT-Live 1.1 listens while it speaks at five cents a minute, and Google's Gemini 4 Live cuts voice response time by more than three times.</description>
-      <pubDate>Mon, 07 Dec 2026 15:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Supabase rebuilds for agent-native workloads as agents provision ~60% of new databases</title>
-      <link>http://softwr.com/news/supabase-agent-native-governance-rebuild-2026</link>
-      <guid isPermaLink="true">http://softwr.com/news/supabase-agent-native-governance-rebuild-2026</guid>
-      <category>file-governance</category>
-      <description>Supabase says about 60% of new databases on its platform are now created by AI agents, and it is rebuilding its infrastructure around agent workloads.</description>
-      <pubDate>Mon, 07 Dec 2026 15:20:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
