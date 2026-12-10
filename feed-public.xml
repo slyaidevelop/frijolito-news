@@ -5,7 +5,23 @@
     <link>https://frijolito.app</link>
     <description>Public social news updates from Frijolito's 3-hour digest: agent startups, agent payments, files, WhatsApp/Meta, and model APIs. Short post-ready updates with source links, refreshed every 3 hours, daytime ET.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 18:20:00 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 21:20:00 -0500</lastBuildDate>
+    <item>
+      <title>LeapXpert Platform 4.0 brings governed AI agents into WhatsApp and SMS client chats</title>
+      <link>https://thefinrate.com/leapxpert-platform-4-ai-agents-client-communications/</link>
+      <guid isPermaLink="true">https://thefinrate.com/leapxpert-platform-4-ai-agents-client-communications/</guid>
+      <category>WhatsApp/Meta dev</category>
+      <description>LeapXpert launched Platform 4.0, bringing governed AI agents into live client chats on WhatsApp and SMS, with approvals and audit records built in.</description>
+      <pubDate>Wed, 09 Dec 2026 21:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>IntelliGRC launches MCP server for governed AI assistants across client tenants</title>
+      <link>https://www.wcia.com/business/press-releases/cision/20261208PH14900/intelligrc-launches-mcp-server-giving-msps-and-mssps-a-controlled-way-to-use-ai-assistants-across-every-client-tenant/</link>
+      <guid isPermaLink="true">https://www.wcia.com/business/press-releases/cision/20261208PH14900/intelligrc-launches-mcp-server-giving-msps-and-mssps-a-controlled-way-to-use-ai-assistants-across-every-client-tenant/</guid>
+      <category>agent governance</category>
+      <description>IntelliGRC launched an MCP server that lets managed service providers ask compliance questions in plain language and make approved changes across client accounts.</description>
+      <pubDate>Wed, 09 Dec 2026 21:20:00 -0500</pubDate>
+    </item>
     <item>
       <title>Valkai raises $250M+ at $1.5B valuation for AI agents inside pharma</title>
       <link>https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/</link>
@@ -388,22 +404,6 @@
       <guid isPermaLink="true">https://www.morningstar.com/news/pr-newswire/20261207io12451/sprinto-launches-mcp-to-run-grc-workflows-inside-claude-chatgpt-and-other-ai-assistants</guid>
       <category>file-governance</category>
       <description>Sprinto launched an MCP integration that lets teams run compliance and security workflows from inside Claude, ChatGPT and other AI assistants.</description>
-      <pubDate>Mon, 07 Dec 2026 18:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Hesper AI raises $1.5M pre-seed to automate insurance claims with AI agents</title>
-      <link>https://industrialfront.com/hesper-ai-funding-afore-capital/</link>
-      <guid isPermaLink="true">https://industrialfront.com/hesper-ai-funding-afore-capital/</guid>
-      <category>agent-startup funding</category>
-      <description>Hesper AI raised $1.5 million to build AI agents that automate insurance claims processing, led by Afore Capital with backing from Y Combinator.</description>
-      <pubDate>Mon, 07 Dec 2026 18:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>AICA Data opens product-data platform to AI assistants with MCP</title>
-      <link>https://www.theconsumernewsnetwork.com/agp-article/961127449-aica-data-opens-product-data-platform-to-ai-assistants-with-mcp</link>
-      <guid isPermaLink="true">https://www.theconsumernewsnetwork.com/agp-article/961127449-aica-data-opens-product-data-platform-to-ai-assistants-with-mcp</guid>
-      <category>file-governance</category>
-      <description>AICA Data added MCP access to its product-data platform, letting AI assistants classify spare parts and flag duplicate records without replacing existing systems.</description>
       <pubDate>Mon, 07 Dec 2026 18:20:00 -0500</pubDate>
     </item>
   </channel>
