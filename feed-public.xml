@@ -5,7 +5,39 @@
     <link>https://frijolito.app</link>
     <description>Public social news updates from Frijolito's 3-hour digest: agent startups, agent payments, files, WhatsApp/Meta, and model APIs. Short post-ready updates with source links, refreshed every 3 hours, daytime ET.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 15:20:00 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 18:20:00 -0500</lastBuildDate>
+    <item>
+      <title>Meta bans Instinct from WhatsApp in the US and most other countries from Dec 14</title>
+      <link>https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/</link>
+      <guid isPermaLink="true">https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/</guid>
+      <category>WhatsApp/Meta dev</category>
+      <description>Meta is blocking rival AI assistant Instinct from WhatsApp in the US and most other countries from December 14, as the UK regulator opens an investigation into the block.</description>
+      <pubDate>Thu, 10 Dec 2026 18:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Perplexity Agent API adds a real Chromium browser</title>
+      <link>https://aiincontext.com/articles/perplexity-s-agent-api-now-drives-a-real-browser-and-it-costs-more</link>
+      <guid isPermaLink="true">https://aiincontext.com/articles/perplexity-s-agent-api-now-drives-a-real-browser-and-it-costs-more</guid>
+      <category>model APIs</category>
+      <description>Perplexity added a full Chromium browser to its Agent API, so agents can now fill in forms and click through web pages instead of just searching them.</description>
+      <pubDate>Thu, 10 Dec 2026 18:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Google ADK ships decision models: 205 ms routing at $0.027 per 1,000 calls</title>
+      <link>https://geminipulse.com/articles/adk-decision-models-classifier-api.html</link>
+      <guid isPermaLink="true">https://geminipulse.com/articles/adk-decision-models-classifier-api.html</guid>
+      <category>agent frameworks</category>
+      <description>Google shipped decision models for its Agent Development Kit that handle agent routing in 205 milliseconds at $0.027 per 1,000 calls.</description>
+      <pubDate>Thu, 10 Dec 2026 18:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Zo raises $20M Series A and launches Zo Cloud, a shared workspace for multi-agent teams</title>
+      <link>https://emergent.sh/news/zo-cloud-launches-20m-run-multi-agent</link>
+      <guid isPermaLink="true">https://emergent.sh/news/zo-cloud-launches-20m-run-multi-agent</guid>
+      <category>agent-startup funding</category>
+      <description>Brooklyn startup Zo raised a $20 million Series A and launched Zo Cloud, a shared workspace where multiple AI agents work together under human supervision.</description>
+      <pubDate>Thu, 10 Dec 2026 18:20:00 -0500</pubDate>
+    </item>
     <item>
       <title>Aqua Security expands Secure AI to govern agents and MCP connections at runtime</title>
       <link>https://massachusettsweekly.com/article/961637135-aqua-security-delivers-ai-governance-visibility-and-control-at-runtime</link>
@@ -373,38 +405,6 @@
       <category>no-code ecosystem</category>
       <description>Anything, a vibe-coding app builder that raised $11 million at a $100 million valuation, is shutting down its editor on December 11 and hosting on January 4.</description>
       <pubDate>Tue, 08 Dec 2026 18:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Concept raises $18M seed led by a16z, launches Operator — a company-aligned agent</title>
-      <link>https://www.hpcwire.com/aiwire/2026/12/08/concept-raises-18m-led-by-andreessen-horowitz-to-build-company-aligned-ai-agents/</link>
-      <guid isPermaLink="true">https://www.hpcwire.com/aiwire/2026/12/08/concept-raises-18m-led-by-andreessen-horowitz-to-build-company-aligned-ai-agents/</guid>
-      <category>agent-startup funding</category>
-      <description>Concept came out of stealth with $18 million in seed funding led by Andreessen Horowitz and launched Operator, an AI agent that learns a company's priorities and takes on work without being asked.</description>
-      <pubDate>Tue, 08 Dec 2026 15:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Immuta launches Autonomous Authorization for AI agents to access enterprise data on behalf of people</title>
-      <link>https://www.prnewswire.com/news-releases/immuta-introduces-autonomous-authorization-to-give-ai-agents-the-right-data-for-the-right-person-at-the-moment-they-need-it-302957431.html</link>
-      <guid isPermaLink="true">https://www.prnewswire.com/news-releases/immuta-introduces-autonomous-authorization-to-give-ai-agents-the-right-data-for-the-right-person-at-the-moment-they-need-it-302957431.html</guid>
-      <category>agent governance</category>
-      <description>Immuta launched Autonomous Authorization, letting AI agents access enterprise data on behalf of people through delegated, temporary access instead of acting as the person.</description>
-      <pubDate>Tue, 08 Dec 2026 15:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Salesforce makes Agent Identity generally available and ships knowledge-graph-backed Agent Memory</title>
-      <link>https://www.ontologyrepository.com/blog/news-salesforce-agent-memory-knowledge-graph</link>
-      <guid isPermaLink="true">https://www.ontologyrepository.com/blog/news-salesforce-agent-memory-knowledge-graph</guid>
-      <category>agent frameworks</category>
-      <description>Salesforce made Agent Identity generally available and shipped Agent Memory, a knowledge-graph layer that lets AI agents share what they learn across sessions.</description>
-      <pubDate>Tue, 08 Dec 2026 15:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Optery launches MCP server bringing employee data-exposure tracking to Copilot and AI agents</title>
-      <link>https://windowsforum.com/news/optery-mcp-server-brings-employee-data-exposure-tracking-to-copilot-and-ai-agents.455920/</link>
-      <guid isPermaLink="true">https://windowsforum.com/news/optery-mcp-server-brings-employee-data-exposure-tracking-to-copilot-and-ai-agents.455920/</guid>
-      <category>agent frameworks</category>
-      <description>Optery launched an MCP server that brings employee data-exposure tracking into Microsoft Copilot, Claude, ChatGPT and Google Gemini.</description>
-      <pubDate>Tue, 08 Dec 2026 15:20:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
