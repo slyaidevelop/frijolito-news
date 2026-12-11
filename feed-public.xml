@@ -1,11 +1,43 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
   <channel>
     <title>Frijolito Public News Updates</title>
     <link>https://frijolito.app</link>
     <description>Public social news updates from Frijolito's 3-hour digest: agent startups, agent payments, files, WhatsApp/Meta, and model APIs. Short post-ready updates with source links, refreshed every 3 hours, daytime ET.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 09:20:00 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 12:20:00 -0500</lastBuildDate>
+    <item>
+      <title>Instinct rolls out its own app and US RCS ahead of Dec 14 WhatsApp removal</title>
+      <link>https://www.tradingview.com/news/seekingalpha:dd0f65141094b:0-ai-startup-instinct-expands-beyond-whatsapp-as-restrictions-loom/</link>
+      <guid isPermaLink="true">https://www.tradingview.com/news/seekingalpha:dd0f65141094b:0-ai-startup-instinct-expands-beyond-whatsapp-as-restrictions-loom/</guid>
+      <category>WhatsApp/Meta + Instinct ecosystem</category>
+      <description>Instinct launched its own Android app, an early-access iOS version and US RCS access ahead of WhatsApp removing it on December 14 in most markets.</description>
+      <pubDate>Fri, 11 Dec 2026 12:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>GitLab 19.6 adds MCP governance: per-tool allow/ask/deny and audit events</title>
+      <link>https://www.infoq.com/news/2026/12/gitlab-19-6-ai-governance/</link>
+      <guid isPermaLink="true">https://www.infoq.com/news/2026/12/gitlab-19-6-ai-governance/</guid>
+      <category>file-governance / MCP</category>
+      <description>GitLab 19.6 lets admins set allow, ask or deny per MCP tool for external AI agents, with audit events recording what agents do.</description>
+      <pubDate>Fri, 11 Dec 2026 12:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>MCP servers get real identity checks in Microsoft's agent-governance-toolkit</title>
+      <link>https://repojournal.com/showcase/agent-security/2026-12-11/mcp-servers-get-real-identity-checks-agent-scan-gets-real-exit-codes</link>
+      <guid isPermaLink="true">https://repojournal.com/showcase/agent-security/2026-12-11/mcp-servers-get-real-identity-checks-agent-scan-gets-real-exit-codes</guid>
+      <category>agent governance</category>
+      <description>Microsoft's agent-governance toolkit now actually verifies MCP servers — fetching their identity document, checking its signature and running a challenge — instead of just logging them as connected.</description>
+      <pubDate>Fri, 11 Dec 2026 12:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Codex CLI ships stable rust-v0.177.1 on Dec 11 amid a 99-release December</title>
+      <link>https://www.aiagentsinfo.com/reports/ai-coding-agent-releases-december-2026-codex-claude-code-gemini-cli</link>
+      <guid isPermaLink="true">https://www.aiagentsinfo.com/reports/ai-coding-agent-releases-december-2026-codex-claude-code-gemini-cli</guid>
+      <category>model APIs / agent frameworks</category>
+      <description>OpenAI's Codex CLI shipped its latest stable build on December 11, capping 99 December releases so far versus 8 for Claude Code and 17 for Gemini CLI.</description>
+      <pubDate>Fri, 11 Dec 2026 12:20:00 -0500</pubDate>
+    </item>
     <item>
       <title>Conduct raises $100M Series B at $1.35B valuation, led by ICONIQ</title>
       <link>https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/</link>
@@ -373,38 +405,6 @@
       <category>model APIs</category>
       <description>Anthropic updated its usage policy to bar using Claude to develop new ways to break widely used cryptography, with safeguards now live for all customers.</description>
       <pubDate>Wed, 09 Dec 2026 09:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Obin raises $28M Series A, $35M total for governed AI agents in finance</title>
-      <link>https://www.pymnts.com/news/investment-tracker/2026/obin-raises-35-million-for-agentic-financial-solutions/</link>
-      <guid isPermaLink="true">https://www.pymnts.com/news/investment-tracker/2026/obin-raises-35-million-for-agentic-financial-solutions/</guid>
-      <category>agent-startup funding</category>
-      <description>Obin raised $28 million in Series A funding, $35 million total, to build governed AI agents for financial institutions, led by Peak XV Partners with a strategic investment from New York Life.</description>
-      <pubDate>Tue, 08 Dec 2026 21:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Google DeepMind launches Nano Banana 3 with object-level edits and editable SVG export</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/</link>
-      <guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/</guid>
-      <category>model APIs</category>
-      <description>Google launched Nano Banana 3, its most precise image model yet, with object-level edits, layered images and editable vector exports through the Gemini API.</description>
-      <pubDate>Tue, 08 Dec 2026 21:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>GitHub Copilot Fusion goes GA, tops coding-agent index at a third of Claude Code's cost</title>
-      <link>https://news-brief.com/us/news/github-copilot-fusion-goes-live-and-tops-coding-agent-index-b211c2cbf0ea4631</link>
-      <guid isPermaLink="true">https://news-brief.com/us/news/github-copilot-fusion-goes-live-and-tops-coding-agent-index-b211c2cbf0ea4631</guid>
-      <category>agent frameworks</category>
-      <description>GitHub made Copilot Fusion generally available on all Copilot plans; it routes coding work across models and tops the independent coding agent index at about a third of Claude Code's cost per task.</description>
-      <pubDate>Tue, 08 Dec 2026 21:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>IDMWORKS adds MCP server to bring mainframe access data to AI assistants</title>
-      <link>https://www.morningstar.com/news/pr-newswire/20261208fl15322/idmworks-brings-ai-to-the-mainframe-with-identityforge-access-intelligence-now-mcp-enabled</link>
-      <guid isPermaLink="true">https://www.morningstar.com/news/pr-newswire/20261208fl15322/idmworks-brings-ai-to-the-mainframe-with-identityforge-access-intelligence-now-mcp-enabled</guid>
-      <category>file-governance</category>
-      <description>IDMWORKS added a Model Context Protocol server so approved AI assistants can answer mainframe access questions in plain English, read-only, without exposing credentials.</description>
-      <pubDate>Tue, 08 Dec 2026 21:20:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
