@@ -5,7 +5,47 @@
     <link>https://frijolito.app</link>
     <description>Public social news updates from Frijolito's 3-hour digest: agent startups, agent payments, files, WhatsApp/Meta, and model APIs. Short post-ready updates with source links, refreshed every 3 hours, daytime ET.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 18:20:00 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 21:20:00 -0500</lastBuildDate>
+    <item>
+      <title>Claude Duet leaves research preview, opens to 150+ countries with no waitlist</title>
+      <link>https://9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries/</link>
+      <guid isPermaLink="true">https://9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries/</guid>
+      <category>agent frameworks</category>
+      <description>Anthropic dropped the waitlist for Claude Duet, its proactive work agent, opening it to paying subscribers in more than 150 countries.</description>
+      <pubDate>Thu, 10 Dec 2026 21:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Exa raises $500M Series D at $7B valuation for its AI-agent search engine</title>
+      <link>https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/</guid>
+      <category>agent-startup funding</category>
+      <description>Exa raised $500 million at a $7 billion valuation to expand its search engine built for AI agents beyond the web into flights, finance and other structured data.</description>
+      <pubDate>Thu, 10 Dec 2026 21:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Keeper launches Developer Center to govern AI agent access inside the Vault</title>
+      <link>https://www.prnewswire.com/news-releases/keeper-security-launches-developer-center-to-govern-ai-agent-access-and-centralize-integrations-within-the-keeper-vault-302962753.html</link>
+      <guid isPermaLink="true">https://www.prnewswire.com/news-releases/keeper-security-launches-developer-center-to-govern-ai-agent-access-and-centralize-integrations-within-the-keeper-vault-302962753.html</guid>
+      <category>file-governance</category>
+      <description>Keeper launched a Developer Center that lets AI agents connect to its password vault through governed, least-privilege access instead of seeing full credentials.</description>
+      <pubDate>Thu, 10 Dec 2026 21:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Arcjet ships shadow-AI discovery, MCP server governance and Poppy agent identity checks</title>
+      <link>https://www.prnewswire.com/news-releases/arcjet-announces-local-first-shadow-ai-discovery-mcp-server-governance-and-personal-agent-identification-functionality-302963371.html</link>
+      <guid isPermaLink="true">https://www.prnewswire.com/news-releases/arcjet-announces-local-first-shadow-ai-discovery-mcp-server-governance-and-personal-agent-identification-functionality-302963371.html</guid>
+      <category>file-governance</category>
+      <description>Arcjet released tools to discover shadow AI on company devices, govern MCP servers, and verify the identity of personal AI agents.</description>
+      <pubDate>Thu, 10 Dec 2026 21:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Google AI Ultra pilot puts Gemini 4 inside third-party coding agents</title>
+      <link>https://aisidaily.com/daily/ai-daily-2026-12-10/</link>
+      <guid isPermaLink="true">https://aisidaily.com/daily/ai-daily-2026-12-10/</guid>
+      <category>model APIs</category>
+      <description>Google is letting AI Ultra subscribers use Gemini 4 inside third-party coding agents like Amp, OpenCode and OpenClaw through January 9.</description>
+      <pubDate>Thu, 10 Dec 2026 21:20:00 -0500</pubDate>
+    </item>
     <item>
       <title>Meta bans Instinct from WhatsApp in the US and most other countries from Dec 14</title>
       <link>https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/</link>
@@ -364,46 +404,6 @@
       <guid isPermaLink="true">https://www.finanzwire.com/press-release/x-pay-raises-2m-from-everwood-capital-uob-venture-management-nox-ventures-planetarium-labs-and-hyper88-jMHFSG98aWK</guid>
       <category>agentic commerce rails</category>
       <description>X Pay raised over $2 million to build payment infrastructure for AI agents and APIs using the x402 protocol, with settlement in USDC.</description>
-      <pubDate>Tue, 08 Dec 2026 18:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>OpenAI, NVIDIA, Microsoft and Notion launch Interoperable Context for portable agent skills</title>
-      <link>https://medium.com/@soobinfan.gamelab/openai-and-three-partners-launch-interoperable-context-for-ai-agents-latest-comparison-of-e26e6daa5896</link>
-      <guid isPermaLink="true">https://medium.com/@soobinfan.gamelab/openai-and-three-partners-launch-interoperable-context-for-ai-agents-latest-comparison-of-e26e6daa5896</guid>
-      <category>agent frameworks</category>
-      <description>OpenAI, NVIDIA, Microsoft and Notion launched Interoperable Context, a joint effort to let agent skills and plugins move between products.</description>
-      <pubDate>Tue, 08 Dec 2026 18:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>OpenAI ships GPT-6.1 Terra; Anthropic tests Claude Auto router for Enterprise</title>
-      <link>https://felipeferreira.net/2026/12/08/daily-news-2026-12-08/</link>
-      <guid isPermaLink="true">https://felipeferreira.net/2026/12/08/daily-news-2026-12-08/</guid>
-      <category>model APIs</category>
-      <description>OpenAI released GPT-6.1 Terra, a cheaper mid-size model built for computer use, and Anthropic is testing a Claude router that picks the model for each chat.</description>
-      <pubDate>Tue, 08 Dec 2026 18:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Microsoft Agent Framework adds host allowlists and isolated MCP sessions in December releases</title>
-      <link>https://windowsforum.com/news/microsoft-agent-framework-breaking-changes-net-host-allowlists-and-isolated-mcp-sessions.455963/</link>
-      <guid isPermaLink="true">https://windowsforum.com/news/microsoft-agent-framework-breaking-changes-net-host-allowlists-and-isolated-mcp-sessions.455963/</guid>
-      <category>agent frameworks</category>
-      <description>Microsoft's Agent Framework December releases require explicit host allowlists for HTTP calls and isolate MCP sessions per invocation.</description>
-      <pubDate>Tue, 08 Dec 2026 18:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Reddit plans an MCP server for authorized third-party agents</title>
-      <link>https://stocktwits.com/news-articles/markets/equity/reddit-wants-ai-agents-on-its-platform-here-s-how-ceo-huffman-plans-to-keep-them-in-check/cN50LaZR9uM</link>
-      <guid isPermaLink="true">https://stocktwits.com/news-articles/markets/equity/reddit-wants-ai-agents-on-its-platform-here-s-how-ceo-huffman-plans-to-keep-them-in-check/cN50LaZR9uM</guid>
-      <category>agent frameworks</category>
-      <description>Reddit plans to build an MCP server so authorized third-party agents can interact with the platform transparently, including buying ads.</description>
-      <pubDate>Tue, 08 Dec 2026 18:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Anything shuts down its app builder; editor off Dec 11, hosting ends Jan 4</title>
-      <link>https://bsky.app/profile/keithfawcett.bsky.social/post/3n46e7ievlb2a</link>
-      <guid isPermaLink="true">https://bsky.app/profile/keithfawcett.bsky.social/post/3n46e7ievlb2a</guid>
-      <category>no-code ecosystem</category>
-      <description>Anything, a vibe-coding app builder that raised $11 million at a $100 million valuation, is shutting down its editor on December 11 and hosting on January 4.</description>
       <pubDate>Tue, 08 Dec 2026 18:20:00 -0500</pubDate>
     </item>
   </channel>
