@@ -1,11 +1,43 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <rss version="2.0">
   <channel>
     <title>Frijolito Public News Updates</title>
     <link>https://frijolito.app</link>
     <description>Public social news updates from Frijolito's 3-hour digest: agent startups, agent payments, files, WhatsApp/Meta, and model APIs. Short post-ready updates with source links, refreshed every 3 hours, daytime ET.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 12:20:00 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 15:20:00 -0500</lastBuildDate>
+    <item>
+      <title>Google opens UCP checkout in YouTube ads across US mobile and TV</title>
+      <link>https://fairsonline.org/google-opens-ucp-checkout-youtube-ads-across-us-mobile-tv</link>
+      <guid isPermaLink="true">https://fairsonline.org/google-opens-ucp-checkout-youtube-ads-across-us-mobile-tv</guid>
+      <category>agentic commerce rails</category>
+      <description>Google made UCP checkout generally available in YouTube ads in the US on mobile and TV, and Shopify is extending it to eligible merchants in the US, Canada and Australia.</description>
+      <pubDate>Fri, 11 Dec 2026 15:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Postman ships Skills over MCP, single-request monitors and OAuth 2.0 token fetching</title>
+      <link>https://blog.postman.com/whats-new-in-postman-skills-over-mcp-monitors-oauth-2-0/</link>
+      <guid isPermaLink="true">https://blog.postman.com/whats-new-in-postman-skills-over-mcp-monitors-oauth-2-0/</guid>
+      <category>model APIs / MCP</category>
+      <description>Postman now supports Skills over MCP, so developers can browse, fetch and verify skills published by MCP servers in the app, Agent Mode and CLI.</description>
+      <pubDate>Fri, 11 Dec 2026 15:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>ContextPath raises $6.5M led by DIG Ventures to keep agent workflows current</title>
+      <link>https://genznewz.com/contextpath-ai-agents-raise-65m-to-keep-workflows-current</link>
+      <guid isPermaLink="true">https://genznewz.com/contextpath-ai-agents-raise-65m-to-keep-workflows-current</guid>
+      <category>agent-startup funding</category>
+      <description>ContextPath raised $6.5 million for AI agents that learn how a company actually works and keep automation current as processes change.</description>
+      <pubDate>Fri, 11 Dec 2026 15:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Audit of 12 major open-source MCP servers finds SKILL.md supply-chain habit to fix</title>
+      <link>https://www.lokha.today/post/we-audited-12-major-open-source-mcp-servers-what-passed-what-broke-and-the-skill</link>
+      <guid isPermaLink="true">https://www.lokha.today/post/we-audited-12-major-open-source-mcp-servers-what-passed-what-broke-and-the-skill</guid>
+      <category>file-governance / MCP</category>
+      <description>An audit of 12 major open-source MCP servers found most scored A+, but flagged a curl-to-shell install line inside an agent skill file as a supply-chain risk.</description>
+      <pubDate>Fri, 11 Dec 2026 15:20:00 -0500</pubDate>
+    </item>
     <item>
       <title>Instinct rolls out its own app and US RCS ahead of Dec 14 WhatsApp removal</title>
       <link>https://www.tradingview.com/news/seekingalpha:dd0f65141094b:0-ai-startup-instinct-expands-beyond-whatsapp-as-restrictions-loom/</link>
@@ -372,38 +404,6 @@
       <guid isPermaLink="true">https://markets.financialcontent.com/stocks/article/gnwcq-2026-12-9-encore-raises-7m-to-help-ai-coding-agents-safely-ship-to-production-in-your-own-cloud</guid>
       <category>agent-startup funding</category>
       <description>Encore raised about $7 million and released an open-source Cloud SDK so AI coding agents can safely ship software to a team's own cloud.</description>
-      <pubDate>Wed, 09 Dec 2026 09:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Inco AI raises $45M seed to use AI agents to speed up AI inference</title>
-      <link>https://tickline.news/story/2026-12-09-inco-ai-raises-45-million-to-speed-up-ai-inference.html</link>
-      <guid isPermaLink="true">https://tickline.news/story/2026-12-09-inco-ai-raises-45-million-to-speed-up-ai-inference.html</guid>
-      <category>agent-startup funding</category>
-      <description>Inco AI raised $45 million to use AI agents to make other AI run faster and cheaper.</description>
-      <pubDate>Wed, 09 Dec 2026 09:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Gojiberry raises $4M seed for an AI sales agent that hit $5M ARR in year one</title>
-      <link>https://www.globenewswire.com/news-release/2026/12/09/3418166/0/en/gojiberry-raises-4m-after-using-its-own-ai-sales-agent-to-hit-5m-arr-and-4-000-customers-in-its-first-year.html</link>
-      <guid isPermaLink="true">https://www.globenewswire.com/news-release/2026/12/09/3418166/0/en/gojiberry-raises-4m-after-using-its-own-ai-sales-agent-to-hit-5m-arr-and-4-000-customers-in-its-first-year.html</guid>
-      <category>agent-startup funding</category>
-      <description>Gojiberry raised $4 million in seed funding for its AI sales agent, which helped the startup reach $5 million in annual revenue in its first year.</description>
-      <pubDate>Wed, 09 Dec 2026 09:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Where the x402 money on Base actually went: 77% of dollars to one gift-card seller</title>
-      <link>https://dev.to/agenticfinancegraph/where-the-x402-money-on-base-went-last-week-and-what-follows-a-big-payment-1n6l</link>
-      <guid isPermaLink="true">https://dev.to/agenticfinancegraph/where-the-x402-money-on-base-went-last-week-and-what-follows-a-big-payment-1n6l</guid>
-      <category>agentic commerce rails</category>
-      <description>An independent ledger of x402 payments on Base found 1.31 million payments worth $132,000 in six days, but 77% of the dollars went to a single gift-card seller.</description>
-      <pubDate>Wed, 09 Dec 2026 09:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Anthropic bars Claude from developing new ways to break widely used cryptography</title>
-      <link>https://felipeferreira.net/2026/12/09/daily-news-2026-12-09/</link>
-      <guid isPermaLink="true">https://felipeferreira.net/2026/12/09/daily-news-2026-12-09/</guid>
-      <category>model APIs</category>
-      <description>Anthropic updated its usage policy to bar using Claude to develop new ways to break widely used cryptography, with safeguards now live for all customers.</description>
       <pubDate>Wed, 09 Dec 2026 09:20:00 -0500</pubDate>
     </item>
   </channel>
