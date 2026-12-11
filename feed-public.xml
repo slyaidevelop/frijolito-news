@@ -1,11 +1,43 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <rss version="2.0">
   <channel>
     <title>Frijolito Public News Updates</title>
     <link>https://frijolito.app</link>
     <description>Public social news updates from Frijolito's 3-hour digest: agent startups, agent payments, files, WhatsApp/Meta, and model APIs. Short post-ready updates with source links, refreshed every 3 hours, daytime ET.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 21:20:00 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 09:20:00 -0500</lastBuildDate>
+    <item>
+      <title>Conduct raises $100M Series B at $1.35B valuation, led by ICONIQ</title>
+      <link>https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/</guid>
+      <category>agent-startup funding</category>
+      <description>Conduct raised $100 million at a $1.35 billion valuation for its AI platform that helps large companies understand and change their core business software.</description>
+      <pubDate>Fri, 11 Dec 2026 09:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>AWS expands AgentCore Payments to AI shopping: in-chat checkout via Stripe, PayPal and Amazon Pay</title>
+      <link>https://ibsintelligence.com/ibsi-news/aws-expands-agentcore-payments-to-support-ai-powered-shopping/</link>
+      <guid isPermaLink="true">https://ibsintelligence.com/ibsi-news/aws-expands-agentcore-payments-to-support-ai-powered-shopping/</guid>
+      <category>agentic commerce rails</category>
+      <description>AWS expanded AgentCore Payments so AI shopping agents can take payment inside the chat through Stripe, PayPal or Amazon Pay.</description>
+      <pubDate>Fri, 11 Dec 2026 09:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>OpenAI shuts off GPT-5 and o3 families in the API today, Dec 11</title>
+      <link>https://bitwidth.ai/articles/ai-news-dec-11-2026</link>
+      <guid isPermaLink="true">https://bitwidth.ai/articles/ai-news-dec-11-2026</guid>
+      <category>model APIs</category>
+      <description>OpenAI is shutting off the GPT-5 and o3 model families in its API today, so apps still pinned to those snapshots need to migrate.</description>
+      <pubDate>Fri, 11 Dec 2026 09:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Miami-based Sunflower raises $4.2M seed and launches its AI email app on iPhone</title>
+      <link>https://www.finsmes.com/2026/12/sunflower-raises-4-2m-in-funding.html</link>
+      <guid isPermaLink="true">https://www.finsmes.com/2026/12/sunflower-raises-4-2m-in-funding.html</guid>
+      <category>agent-startup funding</category>
+      <description>Miami-based Sunflower raised $4.2 million and launched its AI email app for iPhone, with an in-app assistant and on-device email storage.</description>
+      <pubDate>Fri, 11 Dec 2026 09:20:00 -0500</pubDate>
+    </item>
     <item>
       <title>Claude Duet leaves research preview, opens to 150+ countries with no waitlist</title>
       <link>https://9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries/</link>
@@ -373,38 +405,6 @@
       <category>file-governance</category>
       <description>IDMWORKS added a Model Context Protocol server so approved AI assistants can answer mainframe access questions in plain English, read-only, without exposing credentials.</description>
       <pubDate>Tue, 08 Dec 2026 21:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Reflexivity raises $52M Series C led by LSEG to bring AI agents to trading floors</title>
-      <link>https://www.morningstar.com/news/dow-jones/202612081519/lseg-backs-startup-reflexivity-in-push-to-bring-ai-agents-to-trading-floors-update</link>
-      <guid isPermaLink="true">https://www.morningstar.com/news/dow-jones/202612081519/lseg-backs-startup-reflexivity-in-push-to-bring-ai-agents-to-trading-floors-update</guid>
-      <category>agent-startup funding</category>
-      <description>London Stock Exchange Group led a $52 million Series C in Reflexivity, an AI startup building research agents for trading desks and institutional investors.</description>
-      <pubDate>Tue, 08 Dec 2026 18:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Formal raises $35M Series A from a16z to enforce least-privilege access for AI agents</title>
-      <link>https://aiweekly.co/alerts/formal-lands-35m-from-a16z-to-fence-in-ai-agent-access</link>
-      <guid isPermaLink="true">https://aiweekly.co/alerts/formal-lands-35m-from-a16z-to-fence-in-ai-agent-access</guid>
-      <category>agent-startup funding</category>
-      <description>Formal raised a $35 million Series A led by Andreessen Horowitz for a proxy that enforces least-privilege access for AI agents; customers include Cursor, Notion and Lovable.</description>
-      <pubDate>Tue, 08 Dec 2026 18:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Mecka raises $126M Series C at $1.4B valuation two months after last round</title>
-      <link>https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/</guid>
-      <category>agent-startup funding</category>
-      <description>Robotics data startup Mecka raised a $126 million Series C at a $1.4 billion valuation, just two months after its previous round.</description>
-      <pubDate>Tue, 08 Dec 2026 18:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>X Pay raises $2M+ to build x402 payment infrastructure for AI agents and APIs</title>
-      <link>https://www.finanzwire.com/press-release/x-pay-raises-2m-from-everwood-capital-uob-venture-management-nox-ventures-planetarium-labs-and-hyper88-jMHFSG98aWK</link>
-      <guid isPermaLink="true">https://www.finanzwire.com/press-release/x-pay-raises-2m-from-everwood-capital-uob-venture-management-nox-ventures-planetarium-labs-and-hyper88-jMHFSG98aWK</guid>
-      <category>agentic commerce rails</category>
-      <description>X Pay raised over $2 million to build payment infrastructure for AI agents and APIs using the x402 protocol, with settlement in USDC.</description>
-      <pubDate>Tue, 08 Dec 2026 18:20:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
