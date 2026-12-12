@@ -5,7 +5,39 @@
     <link>https://frijolito.app</link>
     <description>Public social news updates from Frijolito's 3-hour digest: agent startups, agent payments, files, WhatsApp/Meta, and model APIs. Short post-ready updates with source links, refreshed every 3 hours, daytime ET.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 15:20:00 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 18:20:00 -0500</lastBuildDate>
+    <item>
+      <title>OpenAI launches GPT-6.3 Astra with persistent mode that can work for more than a day</title>
+      <link>https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/</link>
+      <guid isPermaLink="true">https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/</guid>
+      <category>model APIs</category>
+      <description>OpenAI launched GPT-6.3 Astra, a flagship model with a persistent mode that can work on one problem for more than a day and native audio and video processing.</description>
+      <pubDate>Fri, 11 Dec 2026 18:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Concept raises $18M led by a16z, launches Operator, a company-aligned agent</title>
+      <link>https://theaiinsider.tech/2026/12/11/concept-raises-18m-led-by-andreessen-horowitz-to-build-company-aligned-ai-agents/</link>
+      <guid isPermaLink="true">https://theaiinsider.tech/2026/12/11/concept-raises-18m-led-by-andreessen-horowitz-to-build-company-aligned-ai-agents/</guid>
+      <category>agent-startup funding</category>
+      <description>Concept raised $18 million led by Andreessen Horowitz and launched Operator, an AI agent onboarded like a new hire to learn a company's goals and priorities.</description>
+      <pubDate>Fri, 11 Dec 2026 18:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Delightful AI raises $12.5M seed to turn private records into AI training environments</title>
+      <link>https://dailyartifact.ai/story/delightful-ai-raises-12-5m-seed-to-turn-private-records-into-ai-training-1zvtt</link>
+      <guid isPermaLink="true">https://dailyartifact.ai/story/delightful-ai-raises-12-5m-seed-to-turn-private-records-into-ai-training-1zvtt</guid>
+      <category>agent-startup funding / file-governance</category>
+      <description>Delightful AI raised $12.5 million to convert unpublished scientific and clinical records into simulated environments for training AI systems.</description>
+      <pubDate>Fri, 11 Dec 2026 18:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Zo Computer raises $20M Series A, launches Zo Cloud shared human+agent workspace</title>
+      <link>https://www.alleywatch.com/2026/12/zo-computer-ai-agents-cloud-multi-agent-workspace-access-control-autonomous-software-infrastructure-rob-cheung/</link>
+      <guid isPermaLink="true">https://www.alleywatch.com/2026/12/zo-computer-ai-agents-cloud-multi-agent-workspace-access-control-autonomous-software-infrastructure-rob-cheung/</guid>
+      <category>agent infrastructure / file-governance</category>
+      <description>Zo Computer raised $20 million and launched Zo Cloud, where people and AI agents share compute, files and services under one permission system.</description>
+      <pubDate>Fri, 11 Dec 2026 18:20:00 -0500</pubDate>
+    </item>
     <item>
       <title>Google opens UCP checkout in YouTube ads across US mobile and TV</title>
       <link>https://fairsonline.org/google-opens-ucp-checkout-youtube-ads-across-us-mobile-tv</link>
@@ -373,38 +405,6 @@
       <category>file-governance</category>
       <description>Nasuni and AWS launched AI Activate, giving AI agents governed, read-only access to enterprise files through Bedrock AgentCore without copying or moving them.</description>
       <pubDate>Wed, 09 Dec 2026 12:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Twin is Meta's first public WhatsApp AI-provider enforcement — and more notices are expected</title>
-      <link>https://www.nenotechnology.com/blog/whatsapp-ai-chatbot-rules-business-compliance</link>
-      <guid isPermaLink="true">https://www.nenotechnology.com/blog/whatsapp-ai-chatbot-rules-business-compliance</guid>
-      <category>WhatsApp/Meta dev</category>
-      <description>Meta gave AI assistant Twin until January 4 to stop free-form WhatsApp messages outside the EEA, Brazil and Türkiye, in the first public enforcement of its AI provider rules.</description>
-      <pubDate>Wed, 09 Dec 2026 12:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Instinct × DoorDash: text your agent to order delivery</title>
-      <link>https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/</guid>
-      <category>Base44/Instinct ecosystem</category>
-      <description>Instinct partnered with DoorDash so you can text your AI agent to order restaurant meals, groceries and retail deliveries after a one-time account link.</description>
-      <pubDate>Wed, 09 Dec 2026 09:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>White Circle raises $60M Series A at $500M valuation for real-time agent supervision</title>
-      <link>https://siliconangle.com/2026/12/08/ai-agent-safety-startup-white-circle-closes-60m-investment/</link>
-      <guid isPermaLink="true">https://siliconangle.com/2026/12/08/ai-agent-safety-startup-white-circle-closes-60m-investment/</guid>
-      <category>agent-startup funding</category>
-      <description>White Circle raised a $60 million Series A at a $500 million valuation to build real-time supervision for AI agents, led by DST Global Partners.</description>
-      <pubDate>Wed, 09 Dec 2026 09:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Encore raises ~$7M Seed+ and ships open-source Cloud SDK for safe agent deployments</title>
-      <link>https://markets.financialcontent.com/stocks/article/gnwcq-2026-12-9-encore-raises-7m-to-help-ai-coding-agents-safely-ship-to-production-in-your-own-cloud</link>
-      <guid isPermaLink="true">https://markets.financialcontent.com/stocks/article/gnwcq-2026-12-9-encore-raises-7m-to-help-ai-coding-agents-safely-ship-to-production-in-your-own-cloud</guid>
-      <category>agent-startup funding</category>
-      <description>Encore raised about $7 million and released an open-source Cloud SDK so AI coding agents can safely ship software to a team's own cloud.</description>
-      <pubDate>Wed, 09 Dec 2026 09:20:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
