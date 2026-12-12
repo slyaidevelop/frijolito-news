@@ -5,7 +5,39 @@
     <link>https://frijolito.app</link>
     <description>Public social news updates from Frijolito's 3-hour digest: agent startups, agent payments, files, WhatsApp/Meta, and model APIs. Short post-ready updates with source links, refreshed every 3 hours, daytime ET.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 18:20:00 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 21:20:00 -0500</lastBuildDate>
+    <item>
+      <title>Stripe reports 99x agent payment growth, adds Checkout built for AI agents</title>
+      <link>https://pivotnews.ai/five/stripe-reports-99x-agent-payment-growth-adds-checkout</link>
+      <guid isPermaLink="true">https://pivotnews.ai/five/stripe-reports-99x-agent-payment-growth-adds-checkout</guid>
+      <category>agentic commerce rails</category>
+      <description>Stripe says agentic payments volume grew 99x since September and introduced a Checkout built for AI agents that uses tool calls instead of scraping web pages.</description>
+      <pubDate>Fri, 11 Dec 2026 21:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>SandBase raises multimillion-dollar seed for AI agent infrastructure</title>
+      <link>https://pulse2.com/sandbase-raises-multimillion-dollar-seed-funding-to-expand-ai-agent-platform-with-access-to-over-2000-models-and-apis/</link>
+      <guid isPermaLink="true">https://pulse2.com/sandbase-raises-multimillion-dollar-seed-funding-to-expand-ai-agent-platform-with-access-to-over-2000-models-and-apis/</guid>
+      <category>agent-startup funding</category>
+      <description>SandBase raised a multimillion-dollar seed round for its AI agent platform, which gives developers one API key for more than 2,000 models and APIs plus cloud sandboxes.</description>
+      <pubDate>Fri, 11 Dec 2026 21:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>What your agent reads can become a command: poisoned reads in December</title>
+      <link>https://ideas.paasup.io/global/poisonedreadsen/</link>
+      <guid isPermaLink="true">https://ideas.paasup.io/global/poisonedreadsen/</guid>
+      <category>file-governance / agent security</category>
+      <description>Three December cases show data an AI agent merely reads — logs, error messages, a web file — carrying hidden instructions aimed at the agent.</description>
+      <pubDate>Fri, 11 Dec 2026 21:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>x402 census: 104 listed tools support the agent payment protocol</title>
+      <link>https://satohub.ai/standards/x402</link>
+      <guid isPermaLink="true">https://satohub.ai/standards/x402</guid>
+      <category>agentic commerce rails</category>
+      <description>A Dec 11 census counts 104 tools supporting x402, the payment protocol that lets AI agents pay for APIs and data in stablecoins.</description>
+      <pubDate>Fri, 11 Dec 2026 21:20:00 -0500</pubDate>
+    </item>
     <item>
       <title>OpenAI launches GPT-6.3 Astra with persistent mode that can work for more than a day</title>
       <link>https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/</link>
@@ -373,38 +405,6 @@
       <category>agent-startup funding</category>
       <description>Animoca Brands' Minds raised $5 million to build personal AI agents that work inside messaging apps and can move between services.</description>
       <pubDate>Wed, 09 Dec 2026 15:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Google's Gemini Agent will run OpenAI and Anthropic models alongside Gemini</title>
-      <link>https://cryptobriefing.com/google-gemini-agent-openai-anthropic-models/</link>
-      <guid isPermaLink="true">https://cryptobriefing.com/google-gemini-agent-openai-anthropic-models/</guid>
-      <category>model APIs</category>
-      <description>Google's Gemini Agent will now run OpenAI and Anthropic models alongside Gemini, with OpenAI models entering preview next week.</description>
-      <pubDate>Wed, 09 Dec 2026 12:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Salesforce expands AIforce with partners and a December-GA MCP Server</title>
-      <link>https://itbusinesstoday.com/tech/computing/salesforce-aiforce-expands-with-new-ai-partners-and-mcp-server/</link>
-      <guid isPermaLink="true">https://itbusinesstoday.com/tech/computing/salesforce-aiforce-expands-with-new-ai-partners-and-mcp-server/</guid>
-      <category>agent frameworks</category>
-      <description>Salesforce expanded its AIforce ecosystem with new partners and a new MCP Server that gives AI agents one governed entry point to Salesforce data and processes.</description>
-      <pubDate>Wed, 09 Dec 2026 12:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Red Hat AI 3.6 puts autonomous agents under enterprise control</title>
-      <link>https://dev.to/paullovelace/red-hat-ai-36-puts-autonomous-agents-under-enterprise-control-p2b</link>
-      <guid isPermaLink="true">https://dev.to/paullovelace/red-hat-ai-36-puts-autonomous-agents-under-enterprise-control-p2b</guid>
-      <category>agent frameworks</category>
-      <description>Red Hat announced AI 3.6, which sandboxes autonomous agents with delegated identities and adds a generally available gateway that screens MCP traffic.</description>
-      <pubDate>Wed, 09 Dec 2026 12:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Nasuni and AWS launch AI Activate for governed file access via Bedrock AgentCore</title>
-      <link>https://digestai.news/story/nasuni-and-aws-launch-ai-activate-for-governed-file-access-via-bedrock</link>
-      <guid isPermaLink="true">https://digestai.news/story/nasuni-and-aws-launch-ai-activate-for-governed-file-access-via-bedrock</guid>
-      <category>file-governance</category>
-      <description>Nasuni and AWS launched AI Activate, giving AI agents governed, read-only access to enterprise files through Bedrock AgentCore without copying or moving them.</description>
-      <pubDate>Wed, 09 Dec 2026 12:20:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
